@@ -1,0 +1,83 @@
+{
+ "type": "changes",
+ "run": "2026-11-29T07",
+ "items": [
+  {
+   "diff_id": "leadmagic-2026-11-29T07",
+   "kind": "price_increase",
+   "why": "Credit top-up rates rose (Essential $0.024 → $0.030, Growth $0.020 → $0.022) and each plan now has a minimum top-up purchase.",
+   "detail": "line",
+   "record": {
+    "group": "up",
+    "delta": "+25%",
+    "short": "Essential top-ups go from $0.024 → $0.030 per credit and Growth from $0.020 → $0.022, with new minimum purchases of 5,000 and 20,000 credits.",
+    "pattern": "Price increase",
+    "seg": "B2B",
+    "ai": false,
+    "planLevel": "all",
+    "reach": 2
+   },
+   "promo": null
+  },
+  {
+   "diff_id": "kinsta-2026-11-29T07",
+   "kind": "noise",
+   "why": "Only the rotating customer testimonials changed; no pricing change.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "diff_id": "awesomic-2026-11-29T07",
+   "kind": "promo",
+   "why": "The 25% off Black Friday offer on Graphic Pack and All-in-One was removed; list prices are unchanged.",
+   "detail": "line",
+   "record": null,
+   "promo": {
+    "kind": "ended",
+    "text": "25% off Black Friday on Graphic Pack ($1,799 → $1,349 per month) and All-in-One ($3,219 → $2,414 per month) ended"
+   }
+  },
+  {
+   "diff_id": "airwallex-2026-11-29T07",
+   "kind": "non_software",
+   "why": "Only the indicative USD Yield interest rates moved slightly (for example 3.50% → 3.52%); no software price change.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "diff_id": "cartesia-2026-11-29T07",
+   "kind": "wording",
+   "why": "The Ink per-hour figure in the FAQ changed from $0.39 to $0.40 while the 3 credits per second rate is unchanged, so this looks like a rounding edit.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "diff_id": "claila-2026-11-29T07",
+   "kind": "wording",
+   "why": "The example list of included AI models changed (Grok 4.7 replaced by Gemini 4 Carbon); no price or limit change.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "diff_id": "archbee-2026-11-29T07",
+   "kind": "free_plan",
+   "why": "Archbee added a free Starter plan ($0, 1 team member, 1 project, up to 3 spaces); the FAQ previously said no free offering was available.",
+   "detail": "line",
+   "record": {
+    "group": "down",
+    "delta": "New free plan",
+    "short": "Archbee added a $0 Starter plan with 1 team member and up to 3 spaces, where before it only offered a 14-day trial and paid plans from $49.",
+    "pattern": "Free plans as funnels",
+    "seg": "B2B",
+    "ai": false,
+    "planLevel": "free",
+    "reach": 2
+   },
+   "promo": null
+  }
+ ]
+}

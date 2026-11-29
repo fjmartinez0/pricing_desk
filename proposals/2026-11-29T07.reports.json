@@ -1,0 +1,25 @@
+{
+ "type": "reports",
+ "run": "2026-11-29T07",
+ "items": [
+  {
+   "report_id": "coderabbit:2026-W49",
+   "company": "coderabbit",
+   "new_company": null,
+   "kind": "metering",
+   "why": "CodeRabbit Agent on-demand billing moves from $0.40 per agent minute to credits at $1 each, rolling out gradually by organization.",
+   "detail": "line",
+   "record": {
+    "group": "pack",
+    "delta": "Minutes → credits",
+    "short": "CodeRabbit Agent on-demand billing moves from $0.40 per agent minute to credits at $1 each, with credits used varying by task and a gradual rollout.",
+    "pattern": "New billing units",
+    "seg": "B2B",
+    "ai": true,
+    "planLevel": "add-on",
+    "reach": 1
+   },
+   "promo": null
+  }
+ ]
+}

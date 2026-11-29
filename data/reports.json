@@ -98933,6 +98933,45 @@
    },
    "outcome": "dropped (price_reveal)",
    "decided_run": "2026-11-28T07"
+  },
+  {
+   "report_id": "coderabbit:2026-W49",
+   "ps_slug": "coderabbit",
+   "week": "2026-W49",
+   "change_date": "2026-11-29",
+   "urls": [
+    "https://pricingsaas.com/companies/coderabbit/diffs/2026D333"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/coderabbit__2026D333.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/coderabbit-moved-its-agent-to-credit-based-billing.txt"
+   ],
+   "title": "CodeRabbit: Agent moves from $0.40/min to $1 credit-based billing — Nov 29, 2026 · PricingSaaS Pulse",
+   "first_seen_run": "2026-11-29T07",
+   "status": "decided",
+   "attempts": 0,
+   "waits": 1,
+   "company": "coderabbit",
+   "decision": {
+    "kind": "metering",
+    "why": "CodeRabbit Agent on-demand billing moves from $0.40 per agent minute to credits at $1 each, rolling out gradually by organization.",
+    "detail": "line",
+    "record": {
+     "group": "pack",
+     "delta": "Minutes → credits",
+     "short": "CodeRabbit Agent on-demand billing moves from $0.40 per agent minute to credits at $1 each, with credits used varying by task and a gradual rollout.",
+     "pattern": "New billing units",
+     "seg": "B2B",
+     "ai": true,
+     "planLevel": "add-on",
+     "reach": 1
+    },
+    "promo": null
+   },
+   "outcome": null,
+   "decided_run": "2026-11-29T07"
   }
  ]
 }

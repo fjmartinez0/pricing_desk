@@ -38425,7 +38425,8 @@
    "first_seen": "2026-11-22T20",
    "found_via": [],
    "articles": [
-    "https://pricingsaas.com/news/article/coderabbit-stripped-change-stack-chat-and-agent-access-from-essentials"
+    "https://pricingsaas.com/news/article/coderabbit-stripped-change-stack-chat-and-agent-access-from-essentials",
+    "https://pricingsaas.com/news/article/coderabbit-moved-its-agent-to-credit-based-billing"
    ],
    "fetched_at": "2026-11-22T21:19:41-05:00",
    "file": "data/pricingsaas/pages/diffs/coderabbit__2026D325.txt",
@@ -41743,7 +41744,8 @@
    "first_seen": "2026-11-25T07",
    "found_via": [],
    "articles": [
-    "https://pricingsaas.com/news/article/perplexity-cut-its-max-plan-signup-bonus"
+    "https://pricingsaas.com/news/article/perplexity-cut-its-max-plan-signup-bonus",
+    "https://pricingsaas.com/news/article/coderabbit-moved-its-agent-to-credit-based-billing"
    ],
    "fetched_at": "2026-11-25T07:48:08-05:00",
    "file": "data/pricingsaas/pages/diffs/perplexity__2026D329.txt",
@@ -42046,7 +42048,8 @@
    "first_seen": "2026-11-28T07",
    "found_via": [],
    "articles": [
-    "https://pricingsaas.com/news/article/attio-added-higher-ask-attio-credit-counts"
+    "https://pricingsaas.com/news/article/attio-added-higher-ask-attio-credit-counts",
+    "https://pricingsaas.com/news/article/coderabbit-moved-its-agent-to-credit-based-billing"
    ],
    "fetched_at": "2026-11-28T07:44:15-05:00",
    "file": "data/pricingsaas/pages/diffs/attio__2026D332.txt",
@@ -42091,6 +42094,37 @@
    "file": "data/pricingsaas/pages/diffs/slack__2026D329.txt",
    "title": "Slack reveals Enterprise+ price: $45 per user/month billed annually — Nov 25, 2026 · PricingSaaS Pulse",
    "report_id": "slack:2026-W49"
+  },
+  "https://pricingsaas.com/news/article/coderabbit-moved-its-agent-to-credit-based-billing": {
+   "type": "article",
+   "status": "fetched",
+   "first_seen": "2026-11-29T07",
+   "found_via": [
+    "news"
+   ],
+   "fetched_at": "2026-11-29T07:45:02-05:00",
+   "file": "data/pricingsaas/pages/articles/coderabbit-moved-its-agent-to-credit-based-billing.txt",
+   "title": "CodeRabbit moved its Agent to credit-based billing",
+   "published": "2026-11-29T07:09:39.176863+00:00",
+   "diffs": [
+    "https://pricingsaas.com/companies/coderabbit/diffs/2026D333",
+    "https://pricingsaas.com/companies/coderabbit/diffs/2026D325",
+    "https://pricingsaas.com/companies/attio/diffs/2026D332",
+    "https://pricingsaas.com/companies/perplexity/diffs/2026D329"
+   ]
+  },
+  "https://pricingsaas.com/companies/coderabbit/diffs/2026D333": {
+   "type": "diff",
+   "status": "fetched",
+   "first_seen": "2026-11-29T07",
+   "found_via": [],
+   "articles": [
+    "https://pricingsaas.com/news/article/coderabbit-moved-its-agent-to-credit-based-billing"
+   ],
+   "fetched_at": "2026-11-29T07:45:02-05:00",
+   "file": "data/pricingsaas/pages/diffs/coderabbit__2026D333.txt",
+   "title": "CodeRabbit: Agent moves from $0.40/min to $1 credit-based billing — Nov 29, 2026 · PricingSaaS Pulse",
+   "report_id": "coderabbit:2026-W49"
   }
  }
 }
