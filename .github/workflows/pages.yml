@@ -1,4 +1,7 @@
 # Second gate: validate again, build the page from site/template.html + data/desk.json, deploy to Pages.
+# Two jobs, as GitHub documents for deploy-pages (D59): with upload and deploy in one job, deploy sometimes
+# asked for the artifact before GitHub listed it ("No artifacts named github-pages were found", 25 and
+# 30 Nov 2026), and a re-run of that job can find two. The deploy also retries once after a minute.
 name: publish
 on:
   push:
@@ -10,13 +13,10 @@ permissions:
   id-token: write
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false   # let a deployment that has started finish; the next push deploys after it
 jobs:
-  deploy:
+  build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v6
         with:
@@ -35,5 +35,20 @@ jobs:
         with:
           path: _site
           include-hidden-files: true   # v5 leaves out dotfiles by default; keeps .nojekyll
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url || steps.retry.outputs.page_url }}
+    steps:
       - id: deployment
+        uses: actions/deploy-pages@v5
+        continue-on-error: true
+      - name: Wait a minute before retrying
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 60
+      - id: retry
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v5

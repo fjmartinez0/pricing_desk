@@ -73,6 +73,12 @@ Lines saying "unknown or already decided report_id" are expected: later runs dec
   few old stories were found. To retry, delete that week from `data/edition_backfill.json`. To rewrite a week
   again, add it to `EDITION_BACKFILL` in `common.py`.
 
+## Email: "Run failed: publish" (D59)
+The Mac's run is fine; GitHub couldn't publish the page, so the site shows the previous data. Open the run
+(link in the email, or Actions → publish). If the failed job is **deploy** after one retry, tap
+**⋯ → Re-run all jobs**; the next run's push publishes anyway. If the failed job is **build**, the step
+name says why (Validate, Unit tests, Build page): that is ours to fix.
+
 ## Alert: "Pricing Desk: Mac mini silent" (D57)
 A scheduled run (07:00 or 19:00) had 3 hours to finish and didn't. The alert names it. On the Mac mini:
 ```
