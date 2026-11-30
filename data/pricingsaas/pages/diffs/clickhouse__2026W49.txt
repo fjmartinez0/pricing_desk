@@ -1,0 +1,82 @@
+Skip to content
+Sign in
+⌘K
+Sign inGet started
+Home/ClickHouse/All changes/Replicas added
+C
+ClickHouse
+Product changeFeature changeNov 23 → Nov 30, 2026 UTC
+ClickHouse reworks plans: Scale adds replicas, Enterprise adds SCIM/JWT
+Detected Nov 29, 2026, 9:12 PM ETData & Analytics
+The changeReplicas added
+Before · Nov 23 UTCNot listed
+After · Nov 30 UTCreplicas
+added
+1 change2 capturesNov 23 → Nov 30, 2026 UTC
+What happened
+Between the Nov 23, 2026 and Nov 30, 2026 captures of ClickHouse's pricing page, Pulse recorded one change: Plan feature lists reworked: Basic availability zone became 1 replica; Scale gains replicas, warehouses, backup schedule; Enterprise adds SCIM/JWT, release channels, CMEK, custom profiles. Pulse files it as a product change (feature change). The current page lists Basic at $25.30 Storage - per TB + $0.22 Compute - per unit/hr, Scale at $25.30 Storage - per TB + $0.30 Compute - per unit/hr and Enterprise at $25.30 Storage - per TB + $0.39 Compute - per unit/hr.
+It lands 14 days after ClickHouse's previous change, "ClickHouse slashes AWS compute+storage 55%, Postgres hits GA" (Nov 15, 2026). Before that Pulse recorded "ClickHouse hides starting prices on plan cards, drops Basic's $53 entry point" (Oct 11, 2026) and "ClickHouse adds headline plan prices from $53 to $571 per month" (Oct 4, 2026). ClickHouse has been tracked since 2026-05-15.
+In the same window Splunk, Datadog and Elastic also changed their Data & Analytics pricing pages. Those moves are listed further down, and the Pulse Agent can compare them side by side.
+Show more
+ScaleFeature
+Added
+Not listed→replicas
+Plan
+Field
+Before
+After
+Change
+Scale
+Feature
+Not listed
+replicas
+Added
+Values as written on ClickHouse's public pricing page in the two captures Pulse compared; where the page states no number, the cells give the wording before and after.
+Evidence
+The two captures Pulse compared
+Full-page captures of ClickHouse's pricing page (clickhouse.com) from Nov 23, 2026 and Nov 30, 2026; the change is marked near the top of the page, where replicas now appears.
+Nov 23, 2026 UTCReplicas not listed
+Nov 30, 2026 UTCreplicas
+Sign in to see the evidence
+The two full-page captures with this change marked up are free with an account.
+Sign up freeLog in
+ClickHouse, the last 90 days
+Full history
+Dates are the day each change was detected, Eastern time.
+Nov 29, 2026Feature changeClickHouse reworks plans: Scale adds replicas, Enterprise adds SCIM/JWT This change
+Nov 15, 2026Price decreaseClickHouse slashes AWS compute+storage 55%, Postgres hits GA
+Oct 11, 2026Price hiddenClickHouse hides starting prices on plan cards, drops Basic's $53 entry point
+Oct 4, 2026Price revealedClickHouse adds headline plan prices from $53 to $571 per month
+Across Data & Analytics in the same window
+All Data & Analytics changes
+SplunkNov 23Splunk scraps Observability tiers for $95 Essentials, $150 Premier editions
+DatadogNov 2Datadog drops Confluent Cloud from Kafka Console support
+ElasticSep 14Elastic splits out new Elasticsearch Vector Database product tile
+Questions about this change
+Did ClickHouse raise prices in November 2026?
+No list-price increase was recorded between Nov 23, 2026 and Nov 30, 2026 UTC. The change Pulse detected was a product change: feature change.
+What changed on ClickHouse's pricing page between Nov 23, 2026 and Nov 30, 2026 UTC?
+Scale feature added: replicas. Pulse compared the captures it took on Nov 23, 2026 and Nov 30, 2026 UTC; the before/after table above lists each item as written on the page.
+How often does ClickHouse change its pricing?
+Pulse recorded 3 other pricing-page changes for ClickHouse in the 90 days before this one; the previous change was "ClickHouse slashes AWS compute+storage 55%, Postgres hits GA" on Nov 15, 2026; ClickHouse has been tracked since 2026-05-15.
+ClickHouse plans today
+All plans
+Basic
+$25.30 Storage - per TB + $0.22 Compute - per unit/hr
+Scale
+$25.30 Storage - per TB + $0.30 Compute - per unit/hr
+Enterprise
+$25.30 Storage - per TB + $0.39 Compute - per unit/hr
+Tracked alongside
+E
+Elastic
+S
+Splunk
+D
+Datadog
+N
+New Relic
+G
+Grafana
+Q
+Quest Software
