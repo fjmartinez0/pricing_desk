@@ -214,7 +214,7 @@ Status flow:
 | `seed_registry.py` | setup | desk.json → registry.json | Idempotent; adds missing companies + watchlist URLs |
 | `capture.py` | 2 | registry, capture_state → snapshots, backlog, `proposals/<run>.input.json`, `.run/diffs/` | State machine (§4.2) |
 | `pricingsaas_capture.py` | 2b | PricingSaaS /news (browser, "Load more"), weekly reviews, articles, diff pages → `data/pricingsaas/`, `data/reports.json` | Also reads `/feed` (every row of the latest weekly batch → `data/pricingsaas/feed/<period>.json`, D48). `--review WEEK…` backfill, `--feed-file saved.html` import (takes the run lock), `--max-fetches`, `--no-browser`, `--dry-run`; never fails the run |
-| `prepare_reports.py` | 3 | reports.json → `proposals/<run>.reports_input.<n>.json` (up to `REPORTS_PARTS` parts of `REPORTS_BATCH`) | Exit 10 = nothing to do; adds registry guess and existing records; `--merge` joins the answered parts into `<run>.reports_input.json` / `<run>.reports.json` (D48) |
+| `prepare_reports.py` | 3 | reports.json → `proposals/<run>.reports_input.<n>.json` (up to `REPORTS_PARTS` parts of `REPORTS_BATCH`) | Exit 10 = nothing to do; adds registry guess and our records for that company from the week before, the week and the week after (D58); `--merge` joins the answered parts into `<run>.reports_input.json` / `<run>.reports.json` (D48) |
 | `prepare_registry.py` | 3 | registry → `.run/registry_todo_<run>.json` | Exit 10 = nothing to do |
 | `close_week.py` | 3 | desk → `.run/edition_due_<run>.json` (`week`, `mode` due/backfill), `.run/week_stats_<run>.json`, `.run/news_window_<run>.json` | Exit 10 = nothing to write; else the due edition or one catch-up (D56); `--force-week` for tests |
 | `run_agent.sh` | 3 | prompt template → proposal | Fills `{{TODAY}} {{WEEKDAY}} {{RUN}} {{INPUT_FILE}} {{OUTPUT_FILE}} {{WEEK}} {{WEEK_LABEL}} {{STATS_FILE}}`; agent may write only `./proposals/**` |
@@ -230,6 +230,8 @@ Status flow:
 | `build_site.py` | CI | template + desk → `_site/` | `--out preview.html`; injects `updated_at` (meta.json) and `backfill` (reports.json, PricingSaaS feed lists) |
 | `add_company.py` | manual | registry | Add or fix companies, force browser, change status |
 | `run_daily.sh` | all | — | Lock file, steps (network, browser and agent steps under `limit.py`, D57), stash on failed validation, commit and push, failure alerts |
+| `watchdog_check.py` | CI | meta.json → ntfy | Alerts when a scheduled run had 3 h to finish and none came (D57); `--dry-run` |
+| `remove_record.py` | manual | desk, reports, checks.jsonl | `ID… --why "…"`: removes published records and their links in every edition, marks the report (D58); `--dry-run` |
 | `limit.py` | all | — | `limit.py SECONDS cmd…`: runs a step with a time limit, stops its whole process tree on expiry, exit 124 (D57) |
 | `install_mac.sh` | setup | plist → `~/Library/LaunchAgents` | `--run-now` kicks a run |
 

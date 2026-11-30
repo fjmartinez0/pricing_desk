@@ -191,6 +191,12 @@ def week_range_label(label: str) -> str:
     return f"{short_date(start)}–{short_date(end)}"
 
 
+def adjacent_weeks(label: str) -> list[str]:
+    """The week before, the week and the week after (ISO weeks)."""
+    start = week_start(label)
+    return [week_label(start + dt.timedelta(days=7 * k)) for k in (-1, 0, 1)]
+
+
 def week_key(label: str) -> tuple[int, int]:
     year, week = label.split("-W")
     return int(year), int(week)

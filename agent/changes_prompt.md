@@ -13,7 +13,9 @@ so follow the rules exactly.
   `diff_file`, `unstable` (and `alt_file` when unstable).
 - The diff file shows what changed; the before/after files are the full page text.
 - `data/registry.json`: company name, tier, category, segment.
-- `data/desk.json`: existing records (check `changes[]` for the same company to avoid duplicates).
+- `data/desk.json`: existing records (check `changes[]` for the same company to avoid duplicates, in this
+  week and the weeks either side, including records with `src` "PricingSaaS report": if one already
+  covers this change, the kind is `duplicate`).
 
 You may use WebFetch **only on the company's own website** to find the company's own stated reason
 (a blog post, changelog or announcement). Never use aggregator sites (PricingSaaS, G2, Capterra…) as evidence.
@@ -50,6 +52,24 @@ Separate: `promo` (a limited-time discount or offer added, changed or ended). Fi
 `{"kind": "new" | "changed" | "ended", "text": "15% off Pro yearly until 31 Oct"}` and leave `record` null.
 
 For dropped kinds, `record` and `promo` are null.
+
+### Before you choose `noise`, `wording` or `new_feature` (D58)
+These three drop the change, so check the **whole** diff first. One diff can hold several changes; the
+kind is set by the most important one, and a kept change is never hidden by a wording change next to it.
+Not noise or wording if any of these changed:
+- a number (price, credits, limits, seats, retention, fees), even inside a long sentence;
+- a cell in a plan comparison table: a value removed or replaced on one plan is usually `feature_move` or
+  `limit_change`. Slack, 24 Nov 2026: "Consumption based" disappeared from the Free and Pro Slackbot cells
+  in the same diff as the Enterprise+ relabel; the relabel is wording, the cells are a `feature_move`;
+- an availability label: COMING SOON, BETA, NEW, "included", "not included", "add-on". Page text puts a badge
+  on its own line next to what it labels; if a badge next to a plan name disappears, the plan launched
+  (`plan_change`). Canopy, mid-Nov 2026: "COMING SOON" before "Premium" went away;
+- where a feature sits: a feature named in a paid add-on's list that now appears in a base plan's
+  description has moved (`feature_move`). Clerk, 22 Nov 2026: linking SSO connections to Organizations
+  left the Enhanced B2B add-on list and joined the SSO description.
+`noise` is only for layout, order, cookie or testimonial text and rendering differences; `wording` only for
+copy that changes no number, label, plan or feature placement. When unsure, keep the change and say why in
+`caveat`.
 
 ### record (for kept kinds)
 `detail` is `"card"` for companies with tier 1 or 2 in the registry, `"line"` for tier 3

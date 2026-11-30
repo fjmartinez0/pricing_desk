@@ -552,7 +552,7 @@ class Reports(unittest.TestCase):
             r = self.merge()
         self.assertEqual(len(r["added"]), 1)                     # our capture never saw it: published + problem
         problems = (common.RUN / f"problems_{common.run_id()}.jsonl").read_text()
-        self.assertIn("didn't record", problems)
+        self.assertIn("published as a reported record", problems)
 
     def test_our_own_record_wins(self):
         snap = ap.SNAPSHOTS / "atlassian"
@@ -739,6 +739,68 @@ class RunLimits(unittest.TestCase):
             srv.shutdown()
             bc.BROWSER_PAGE_LIMIT_SEC, bc.allowed_by_robots = limit, robots
             shutil.rmtree(site)
+
+class Watchdog(unittest.TestCase):
+    """D57: the check is right whenever GitHub runs it."""
+
+    def test_missed_run_by_schedule_not_by_age(self):
+        import watchdog_check as w
+        t = lambda d, h, m=0: dt.datetime(2026, 11, d, h, m, tzinfo=w.TZ)
+        last = t(22, 21, 26)                                  # Sun 22 Nov, the 20:00 manual run
+        self.assertIsNone(w.missed_run(last, t(23, 7, 2)))    # the late check of 23 Nov: 07:00 run still going
+        self.assertIsNone(w.missed_run(t(23, 8, 12), t(23, 21, 30)))   # 07:00 run done; 19:00 still within grace
+        self.assertIsNone(w.missed_run(t(23, 20, 15), t(24, 3)))       # 19:00 run done, checked late at night
+        self.assertEqual(w.missed_run(t(23, 8, 12), t(23, 22, 30)), t(23, 19))   # 19:00 run never came
+        self.assertEqual(w.missed_run(t(18, 19, 57), t(20, 12)), t(20, 7))      # the outage of 19–22 Nov
+
+class ReportsAcrossWeeks(unittest.TestCase):
+    """D58: duplicates one week apart, honest "missed" alerts, removing records by hand."""
+
+    def test_adjacent_weeks_cross_the_year(self):
+        self.assertEqual(common.adjacent_weeks("2026-W48"), ["2026-W47", "2026-W48", "2026-W49"])
+        self.assertEqual(common.adjacent_weeks("2026-W01"), ["2025-W52", "2026-W01", "2026-W02"])
+
+    def test_missed_alert_says_what_our_capture_saw(self):
+        tmp = Path(tempfile.mkdtemp())
+        old, ap.PROPOSALS = ap.PROPOSALS, tmp
+        try:
+            r = {"decision": {"kind": "plan_change"}, "week": "2026-W48", "change_date": "2026-11-16"}
+            self.assertIn("saw no change on https://x/pricing", ap.missed_message(r, "Canopy", "canopy", "https://x/pricing"))
+            common.save_json(tmp / "2026-11-10T07.changes.json",            # before the window: ignored
+                             {"items": [{"diff_id": "canopy-2026-11-10T07", "kind": "noise", "why": "old"}]})
+            common.save_json(tmp / "2026-11-17T07.changes.json",
+                             {"items": [{"diff_id": "canopy-2026-11-17T07", "kind": "noise", "why": "Bullets reordered."},
+                                        {"diff_id": "canopyx-2026-11-17T07", "kind": "noise", "why": "other company"}]})
+            common.save_json(tmp / "2026-11-23T07.changes.json",
+                             {"items": [{"diff_id": "canopy-2026-11-23T07", "kind": "wording", "why": "later"}]})
+            msg = ap.missed_message(r, "Canopy", "canopy", None)
+            self.assertIn("saw the page change on 17 Nov", msg)
+            self.assertIn("judged it noise (“Bullets reordered.”) (1 later change also dropped)", msg)
+        finally:
+            ap.PROPOSALS = old
+            shutil.rmtree(tmp)
+
+    def test_remove_record_cleans_every_edition(self):
+        import remove_record
+        desk = common.load_json(common.DESK)
+        week = desk["current_week"]
+        mine = [c for c in desk["changes"] if c["week"] == week][:3]
+        ids = [c["id"] for c in mine]
+        desk["patterns"] = [{"t": "T", "p": "p", "ids": ids, "points": [{"id": i, "text": "x"} for i in ids]}]
+        desk.setdefault("editions", {})[week] = {"week": week, "format": 2, "news": desk["news"],
+                                                  "patterns": [dict(desk["patterns"][0])], "stats_analysis": [],
+                                                  "news_trends": []}
+        reports = {"reports": [{"report_id": "r1", "status": "done", "outcome": f"added {ids[0]}"}]}
+        done = remove_record.remove(desk, reports, [ids[0]], "duplicate", record_check=False)
+        self.assertEqual(len(done), 1)
+        self.assertNotIn(ids[0], {c["id"] for c in desk["changes"]})
+        self.assertEqual(desk["patterns"][0]["ids"], ids[1:])
+        self.assertEqual([p["id"] for p in desk["editions"][week]["patterns"][0]["points"]], ids[1:])
+        self.assertTrue(reports["reports"][0]["outcome"].startswith(f"removed by hand ({ids[0]})"))
+        remove_record.remove(desk, reports, [ids[1]], "x", record_check=False)
+        self.assertEqual(desk["patterns"], [])                       # one bullet left: not a pattern any more
+        with self.assertRaises(SystemExit):
+            remove_record.remove(desk, reports, ["no-such-id"], "x", record_check=False)
 
 class Site(unittest.TestCase):
     def test_template_and_data(self):

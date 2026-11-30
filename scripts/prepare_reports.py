@@ -17,7 +17,7 @@ from __future__ import annotations
 import sys
 
 from apply_proposals import slugify
-from common import (DESK, PROPOSALS, REGISTRY, REPORTS, REPORTS_BATCH, REPORTS_PARTS, RUN, load_json, log,
+from common import (DESK, PROPOSALS, adjacent_weeks, REGISTRY, REPORTS, REPORTS_BATCH, REPORTS_PARTS, RUN, load_json, log,
                     report_problem, run_id, save_json)
 
 NOTHING = 10
@@ -92,8 +92,10 @@ def main(argv: list[str] | None = None) -> int:
     out = []
     for r in batch:
         guess = guess_company(r["ps_slug"], r.get("title") or "", companies)
-        existing = [{"id": c["id"], "short": c.get("short"), "src": c.get("src")} for c in desk["changes"]
-                    if guess and c.get("company") == guess and c["week"] == r["week"]]
+        near = adjacent_weeks(r["week"])          # D58: we date a change by when we last saw the old page,
+        existing = [{"id": c["id"], "week": c["week"], "short": c.get("short"), "src": c.get("src")}   # PricingSaaS
+                    for c in desk["changes"]                                                       # by when it noticed
+                    if guess and c.get("company") == guess and c["week"] in near]
         out.append({"report_id": r["report_id"], "week": r["week"], "change_date": r.get("change_date"),
                     "urls": r["urls"], "files": r["files"], "article_files": r["article_files"],
                     "title": r.get("title"), "registry_guess": guess,

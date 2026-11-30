@@ -427,6 +427,39 @@ def record_report(desk: dict, registry: dict, r: dict, taken: set[str], result: 
     return f"added {rec['id']}"
 
 
+def capture_verdicts(slug: str, since: dt.date) -> list[dict]:
+    """What the change agent decided about this company's captured page changes since a date, newest first
+    (from proposals/<run>.changes.json). D58: lets a "missed" alert say whether we saw the change."""
+    out = []
+    for f in sorted(PROPOSALS.glob("*.changes.json"), reverse=True):
+        try:
+            day = dt.date.fromisoformat(f.name[:10])
+        except ValueError:
+            continue
+        if day < since:
+            break
+        for it in (load_json(f, {}) or {}).get("items", []):
+            if str(it.get("diff_id", "")).startswith(f"{slug}-20"):
+                out.append({"day": day, "kind": it.get("kind"), "why": it.get("why") or ""})
+    return out
+
+
+def missed_message(r: dict, name: str, slug: str, url: str | None) -> str:
+    """The problem text when a PricingSaaS report at a company we capture is published as a reported record."""
+    kind, week = r["decision"]["kind"].replace("_", " "), r["week"]
+    head = f"PricingSaaS reported a {kind} at {name} ({week}); published as a reported record. "
+    changed = dt.date.fromisoformat(r["change_date"]) if r.get("change_date") else week_start(week)
+    seen = [v for v in capture_verdicts(slug, changed - dt.timedelta(days=3)) if v["kind"] in DROP_KINDS]
+    if seen:
+        v = seen[-1]                                   # the earliest: closest to when PricingSaaS saw it
+        why = v["why"] if len(v["why"]) <= 120 else v["why"][:117] + "…"
+        more = f" ({len(seen) - 1} later change{'s' if len(seen) > 2 else ''} also dropped)" if len(seen) > 1 else ""
+        return (head + f"Our capture saw the page change on {v['day']:%d %b} but the change agent judged it "
+                f"{v['kind'].replace('_', ' ')} (“{why}”){more}. Compare the two and say which is right.")
+    return (head + f"Our capture saw no change on {url or 'its pricing page'}: PricingSaaS may read another page "
+            "or a test variant, or our ignore_patterns hide it.")
+
+
 def apply_reports(desk: dict, registry: dict, proposal, result: dict, handed: set[str] | None = None) -> None:
     """Record the agent's decisions on PricingSaaS reports, then publish every decided report that is ready.
 
@@ -498,9 +531,7 @@ def apply_reports(desk: dict, registry: dict, proposal, result: dict, handed: se
             if r.get("waits", 0) < REPORT_WAIT_RUNS:
                 r["waits"] = r.get("waits", 0) + 1
                 continue
-            report_problem(f"PricingSaaS reported a {kind.replace('_', ' ')} at {companies[slug]['name']} ({week}) that "
-                           f"our capture didn't record; published as a reported record. Check its pricing URL and "
-                           f"ignore_patterns.", "merge")
+            report_problem(missed_message(r, companies[slug]["name"], slug, companies[slug].get("url")), "merge")
         try:
             outcome = record_report(desk, registry, r, taken, result)
             touched.add(week)

@@ -11,7 +11,8 @@ and, if it is kept, write the record. Python code checks everything you write.
 - `{{INPUT_FILE}}`: `reports[]`, each with `report_id`, `week`, `change_date`, `urls` (PricingSaaS diff pages),
   `files` (their saved text: **your evidence**), `article_files` (PricingSaaS articles about the same change),
   `registry_guess` / `registry_name` (our best match in the registry, may be null or wrong) and
-  `existing_records` (records we already have for that company and week).
+  `existing_records` (records we already have for that company in that week and the weeks either side,
+  each with its `week`).
 - `data/registry.json`: the companies we track (slug, name, domains, tier).
 - `data/desk.json`: all records, if you need more context.
 
@@ -56,7 +57,11 @@ allowed value). Differences for reports:
 3. `stated` / `statedUrl`: only the company's own words on the company's own site, never PricingSaaS's
    words. Usually null.
 4. `read`: our inference, as usual. Don't copy PricingSaaS's sentences; write your own.
-5. **Duplicates:** if `existing_records` already cover this change, `kind` is `duplicate`.
+5. **Duplicates:** if `existing_records` already cover this change, `kind` is `duplicate`, **even when the
+   record is in the week before or after**: our capture dates a change by the last time it saw the old page,
+   PricingSaaS by when it noticed, so the same change often lands one week apart (Clueso's free credits and
+   Claila's Pro price, Nov 2026). Compare what changed, not the week. A different change at the same company
+   is not a duplicate.
    Two reports about the same change (a day page and a week page) → keep one, mark the other `duplicate`.
 6. PricingSaaS calls many things "changes". Apply the keep rule strictly: prices shown for the first time are
    `price_reveal`, prices removed are `price_hidden`, a new model or product added to a price list without

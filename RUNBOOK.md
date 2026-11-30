@@ -23,10 +23,18 @@ Common problems:
 - **`Agent wrote no change proposal`**: Claude failed or hit limits. The changes stay in
   `data/backlog.json` and are retried; check `claude auth status` if it repeats.
 - **`Edition not published: …`**: retried every run until it succeeds; the reason says which check failed.
-- **`PricingSaaS reported a … at <Company> (week) that our capture didn't record`**: we capture that company
-  but missed a change PricingSaaS saw. Compare its PricingSaaS diff page (link on the record) with our latest
-  snapshot in `data/snapshots/<slug>/`: wrong URL (`--url`), prices rendered by JavaScript (`--browser`), or an
-  `ignore_patterns` entry hiding the change.
+- **`PricingSaaS reported a … at <Company> (week); published as a reported record.`** We capture that company
+  and our own record didn't come. The rest of the alert says which case (D58):
+  - **"Our capture saw the page change on <date> but the change agent judged it <kind> (…)"**: we saw it and
+    dropped it. Compare the PricingSaaS diff page (link on the record) with our snapshots in
+    `data/snapshots/<slug>/`. If PricingSaaS is right, the record stays; note the case so the change prompt
+    can be tightened (`agent/changes_prompt.md`, "Before you choose noise…"). If we were right, remove it:
+    `pdpy scripts/remove_record.py <id> --why "…"`.
+  - **"Our capture saw no change on <url>"**: PricingSaaS may read another page or a test variant, or we
+    miss it: wrong URL (`--url`), prices rendered by JavaScript (`--browser`), or an `ignore_patterns` entry.
+    If our page shows the claim is wrong (Raycast, Nov 2026), remove the record the same way.
+- **Duplicate cards** (the same change in two weeks): `pdpy scripts/remove_record.py <id of the reported one>
+  --why "duplicate of <our id>"`, then validate, commit, push.
 - **`pricingsaas.com robots.txt blocks our user agent`**: PricingSaaS reading stops; our own captures go on.
 - **`PricingSaaS briefings not read …`**: the browser failed on `/news`; the first page is read without it.
 - **`validate` failure**: the run's changes are stashed (`git stash list`), nothing is published.
@@ -66,7 +74,7 @@ Lines saying "unknown or already decided report_id" are expected: later runs dec
   again, add it to `EDITION_BACKFILL` in `common.py`.
 
 ## Alert: "Pricing Desk: Mac mini silent" (D57)
-No run committed in 8 hours. On the Mac mini:
+A scheduled run (07:00 or 19:00) had 3 hours to finish and didn't. The alert names it. On the Mac mini:
 ```
 launchctl list | grep pricing_desk
 ```
