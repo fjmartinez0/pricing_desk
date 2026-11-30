@@ -47417,6 +47417,35 @@
    },
    "detail": "line",
    "score": 25.0
+  },
+  {
+   "id": "coderabbit-2026w49",
+   "week": "2026-W49",
+   "rank": 51,
+   "co": "CodeRabbit",
+   "company": "coderabbit",
+   "tier": 3,
+   "group": "pack",
+   "delta": "$0.40/min → $1/credit",
+   "short": "CodeRabbit Agent pay-as-you-go moves from $0.40 per agent minute to credits worth $1 each, with about 1 credit for a Slack question.",
+   "pattern": "New billing units",
+   "seg": "B2B",
+   "ai": true,
+   "planLevel": "add-on",
+   "reach": 1,
+   "magnitude": null,
+   "seen": "2026-11-23",
+   "seenLabel": "23–29 Nov",
+   "when": "29 Nov",
+   "src": "Pricing Desk capture",
+   "url": "https://www.coderabbit.ai/pricing",
+   "evidence": {
+    "before": "data/snapshots/coderabbit/2026-11-27T19.txt",
+    "after": "data/snapshots/coderabbit/2026-11-29T19.txt",
+    "diff": "coderabbit-2026-11-29T19"
+   },
+   "detail": "line",
+   "score": 12.5
   }
  ],
  "categories": [
@@ -62017,6 +62046,15 @@
    "co": "Awesomic",
    "kind": "ended",
    "text": "25% off Black Friday on Graphic Pack ($1,799 → $1,349 per month) and All-in-One ($3,219 → $2,414 per month) ended",
+   "src": "Pricing Desk capture"
+  },
+  {
+   "id": "on1-promo-2026w49-3",
+   "week": "2026-W49",
+   "company": "on1",
+   "co": "ON1",
+   "kind": "changed",
+   "text": "Black Friday prices replaced by Cyber Monday prices; Cyber Week Sale ends Dec 4th",
    "src": "Pricing Desk capture"
   }
  ],
