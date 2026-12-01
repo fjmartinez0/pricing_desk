@@ -1,0 +1,42 @@
+Skip to content
+Sign in
+⌘K
+Sign inGet started
+Back
+Pricing briefing
+H
+Huggingface
+PRICE DECREASE
+Hugging Face cut its GCP CPU inference prices
+By Rob Litterst, Co-founder, PricingSaaS
+Published Dec 1, 2026
+Huggingface cut its GCP Sapphire Rapids inference prices by about a third.
+See before and after
+Enlarge
+Huggingface’s pricing page · Change detected Dec 1, 2026
+What changed
+Hugging Face cut the hourly rate for its GCP CPU Inference Endpoints on Intel Sapphire Rapids, from $0.05 to $0.03, $0.10 to $0.07, $0.20 to $0.13, and $0.40 to $0.27, according to Hugging Face's pricing page as of Dec 1, 2026. The matching monthly rates fell from $36 to $24, $72 to $48, $144 to $96, and $288 to $193, according to Hugging Face's pricing page as of Dec 1, 2026, which now puts GCP pricing in line with Hugging Face's existing AWS Sapphire Rapids rates.
+Why it matters
+For a product leader running inference workloads, this closes a cross-cloud pricing gap: GCP CPU inference was priced above AWS for the same Sapphire Rapids hardware, and now matches it, per Hugging Face's pricing page as of Dec 1, 2026. If your team has been defaulting to AWS for Hugging Face inference on price alone, it's worth rechecking that assumption.
+Watch whether this coexists with Hugging Face's other direction on pricing: Pulse tracked a 10x Enterprise seat-price hike, from $50 to $500 per user monthly, on Nov 21, 2026, ten days before this cut — a split between cheap compute and pricier seats worth tracking in your own packaging.
+In context
+Per Pulse's pattern lens, Hugging Face has made 3 hardware-tier price cuts in its tracked history: AWS A100 Inference Endpoints down 37.5% on Jul 6, 2025, GCP A100 pricing down 40% on Feb 1, 2025, and Spaces hardware down 3% on Jul 1, 2024 — so this GCP Sapphire Rapids cut fits an established pattern rather than a one-off. It also lands just ten days after Pulse tracked Hugging Face raising Enterprise seat pricing 10x, from $50 to $500 per user monthly, on Nov 21, 2026, underscoring a split strategy: compute gets cheaper while collaboration seats get pricier. Pulse tracked 150 price cuts across 117 companies in the last 180 days — about 3.5% of all 4,273 changes it saw — so this is a routine move in a market where cuts remain uncommon, not a headline-grabbing one. The deeper read for a product leader: Hugging Face's margin story increasingly runs through seats and Enterprise tiers, not raw compute pricing, which is worth copying if your own infra costs are a smaller lever than your seat price.
+Common questions
+Should we expect Huggingface to add more instance types to this GCP tier now that pricing lines up with AWS?
+The record doesn't say — Pulse's pattern lens tracks price and feature changes, not roadmap plans, so that's worth a direct question to Huggingface rather than an assumption from the pricing page alone.
+Could similar cross-cloud pricing gaps exist elsewhere in Huggingface's rate card?
+Possibly — worth comparing Huggingface's GCP and AWS rates line by line for other hardware types, since this cut shows the two weren't kept in sync before now.
+Sources
+Pulse: Huggingface pricing changes, Dec 1, 2026pricingsaas.com/companies/huggingface/diffs/2026D335
+Huggingface pricing pagehuggingface.co/pricing
+Keep exploring
+All changes from HuggingfaceAll pricing news
+S
+Suno
+Suno launched a Black Friday sale on annual plans
+P
+Pika
+Pika ended its Unlimited Wan video promo on the Fancy plan
+T
+Together
+Together raised H100 and H200 preemptible GPU rates

@@ -1,0 +1,464 @@
+{
+ "type": "reports",
+ "run": "2026-12-01T07",
+ "items": [
+  {
+   "report_id": "xai:2026-W50",
+   "company": "xai",
+   "new_company": null,
+   "kind": "feature_move",
+   "why": "Premium's ad-free scrolling was downgraded to fewer ads and Faster Chat dropped; Super lost 1080p video and faster replies; Ultra gained ad-free, with no price change.",
+   "detail": "line",
+   "record": {
+    "group": "up",
+    "delta": "Perks cut",
+    "short": "xAI downgraded Premium's ad-free scrolling to fewer ads, removed 1080p video and faster replies from Super, and moved ad-free to Ultra; prices stay at $30, $100 and $200.",
+    "pattern": "AI moves between tiers",
+    "seg": "B2C",
+    "ai": true,
+    "planLevel": "mid",
+    "reach": 3
+   },
+   "promo": null
+  },
+  {
+   "report_id": "wisprflow:2026-W50",
+   "company": "wispr-flow",
+   "new_company": null,
+   "kind": "plan_change",
+   "why": "The Growth plan's single per-user price became two seat types, Limited $18 and Full $26, both billed annually; the headline $18 is unchanged and MCP was added to Pro.",
+   "detail": "card",
+   "record": {
+    "group": "pack",
+    "delta": "$18 / $26",
+    "short": "Wispr Flow's Growth plan now sells a Limited seat at $18 and a Full seat at $26 per person per month billed annually, instead of one per-user price.",
+    "pattern": "Unbundling",
+    "seg": "Both",
+    "ai": true,
+    "planLevel": "mid",
+    "reach": 2,
+    "plan": "Growth",
+    "deltaSub": "Limited / Full seat, monthly billed annually",
+    "headline": "Wispr Flow split its Growth plan into a $18 Limited seat and a $26 Full seat, chosen through a new seat picker.",
+    "rows": [
+     [
+      "Growth, per person per month, billed annually",
+      "One per-user price",
+      "Limited $18 / Full $26"
+     ]
+    ],
+    "who": "Teams on Growth; Enterprise shows the same Limited and Full seat labels with its price still unlisted.",
+    "stated": null,
+    "statedUrl": null,
+    "read": "A cheaper light seat next to a pricier full seat lets Wispr Flow charge more to heavy users without moving the headline $18. Which seat the picker steers new teams toward will decide the effective price.",
+    "caveat": "The earlier single per-user price is not quoted in the saved text; the source says headline prices were unchanged and the current page lists Growth at $18. What separates a Limited seat from a Full seat is not described.",
+    "model": "Seat",
+    "modelBefore": "Seat",
+    "modelAfter": "Seat",
+    "appliesTo": "unknown",
+    "magnitude": null
+   },
+   "promo": null
+  },
+  {
+   "report_id": "runwayml:2026-W50",
+   "company": "runway",
+   "new_company": null,
+   "kind": "promo",
+   "why": "The 25% off Kling 4.0 promotion ended as advertised; Kling 4.0 1080p went from 89 back to 118 credits per 5s.",
+   "detail": "line",
+   "record": null,
+   "promo": {
+    "kind": "ended",
+    "text": "25% off Kling 4.0 ended; 1080p back from 89 to 118 credits per 5s on Standard, Pro and Max"
+   }
+  },
+  {
+   "report_id": "retool:2026-W50",
+   "company": "retool",
+   "new_company": null,
+   "kind": "limit_change",
+   "why": "Monthly AI credits cut from 1,000 to 500 on Team and from 3,000 to 1,000 on Business.",
+   "detail": "line",
+   "record": {
+    "group": "up",
+    "delta": "−50% / −67%",
+    "short": "Retool cut monthly AI credits from 1,000 → 500 on Team and from 3,000 → 1,000 on Business.",
+    "pattern": "Limits tighten",
+    "seg": "B2B",
+    "ai": true,
+    "planLevel": "mid",
+    "reach": 2
+   },
+   "promo": null
+  },
+  {
+   "report_id": "postman:2026-W50",
+   "company": "postman",
+   "new_company": null,
+   "kind": "limit_change",
+   "why": "The Free plan's Postman AI credits doubled from 50 to 100 per month.",
+   "detail": "line",
+   "record": {
+    "group": "down",
+    "delta": "+100%",
+    "short": "Postman doubled the Free plan's AI credits from 50 → 100 per month.",
+    "pattern": "Limits loosen",
+    "seg": "B2B",
+    "ai": true,
+    "planLevel": "free",
+    "reach": 2
+   },
+   "promo": null
+  },
+  {
+   "report_id": "openart:2026-W50",
+   "company": "openart",
+   "new_company": null,
+   "kind": "promo",
+   "why": "The promo banner changed from Black Friday to Cyber Monday and the up-to-40% annual savings now also cover the Business plan.",
+   "detail": "line",
+   "record": null,
+   "promo": {
+    "kind": "changed",
+    "text": "Cyber Monday replaces Black Friday: up to 40% off annual plans, now also on Business"
+   }
+  },
+  {
+   "report_id": "mindsdb:2026-W50",
+   "company": "mindsdb",
+   "new_company": null,
+   "kind": "plan_change",
+   "why": "MindsHub added Plus at $7.50/month and Pro at $25/month subscription plans with usage limits, and reframed the Free plan allowance; the existing record is a different change (Jev price).",
+   "detail": "line",
+   "record": {
+    "group": "pack",
+    "delta": "$7.50 / $25",
+    "short": "MindsDB added two subscription plans, Plus at $7.50 and Pro at $25 per month, next to pay-as-you-go and Free.",
+    "pattern": "New tier",
+    "seg": "Both",
+    "ai": true,
+    "planLevel": "mid",
+    "reach": 2
+   },
+   "promo": null
+  },
+  {
+   "report_id": "manus:2026-W50",
+   "company": null,
+   "new_company": {
+    "name": "Manus",
+    "category": "AI & Machine Learning",
+    "segment": "Both",
+    "pricing_urls": [
+     "https://manus.im/pricing"
+    ],
+    "domains": [
+     "manus.im"
+    ],
+    "source_url": "https://pricingsaas.com/companies/manus/diffs/2026D335",
+    "why": "reported by PricingSaaS"
+   },
+   "kind": "promo",
+   "why": "The Black Friday offer of 33% off Max annual ended and the annual savings claim fell from up to 33% to 17%.",
+   "detail": "line",
+   "record": null,
+   "promo": {
+    "kind": "ended",
+    "text": "Black Friday 33% off Max annual ended; annual savings claim now 17%"
+   }
+  },
+  {
+   "report_id": "huggingface:2026-W50",
+   "company": "hugging-face",
+   "new_company": null,
+   "kind": "price_cut",
+   "why": "Inference Endpoints Intel Sapphire Rapids (GCP) CPU hourly prices fell about 33%, to match the AWS rates.",
+   "detail": "line",
+   "record": {
+    "group": "down",
+    "delta": "−30% to −40%",
+    "short": "Hugging Face cut Inference Endpoints Intel Sapphire Rapids (GCP) CPU hourly prices: $0.05 → $0.03, $0.10 → $0.07, $0.20 → $0.13 and $0.40 → $0.27.",
+    "pattern": "Price cut",
+    "seg": "Both",
+    "ai": true,
+    "planLevel": "add-on",
+    "reach": 1
+   },
+   "promo": null
+  },
+  {
+   "report_id": "groq:2026-W50",
+   "company": "groq",
+   "new_company": null,
+   "kind": "price_increase",
+   "why": "GPT OSS 120B input price rose from $0.15 to $0.33 per 1M tokens; the 20B increase is reported but the current-plans list still shows the old 20B price, so only 120B is recorded.",
+   "detail": "line",
+   "record": {
+    "group": "up",
+    "delta": "+120%",
+    "short": "Groq raised the GPT OSS 120B input price from $0.15 → $0.33 per 1M tokens.",
+    "pattern": "Price increase",
+    "seg": "B2B",
+    "ai": true,
+    "planLevel": "all",
+    "reach": 2
+   },
+   "promo": null
+  },
+  {
+   "report_id": "framer:2026-W50",
+   "company": "framer",
+   "new_company": null,
+   "kind": "promo",
+   "why": "A Cyber Monday banner was added: 50% off the first year of Pro; the existing records are unrelated changes.",
+   "detail": "line",
+   "record": null,
+   "promo": {
+    "kind": "new",
+    "text": "Cyber Monday: 50% off the first year of Pro"
+   }
+  },
+  {
+   "report_id": "coreweave:2026-W50",
+   "company": null,
+   "new_company": {
+    "name": "CoreWeave",
+    "category": "Cloud & DevOps",
+    "segment": "B2B",
+    "pricing_urls": [
+     "https://www.coreweave.com/pricing"
+    ],
+    "domains": [
+     "coreweave.com"
+    ],
+    "source_url": "https://pricingsaas.com/companies/coreweave/diffs/2026D335",
+    "why": "reported by PricingSaaS"
+   },
+   "kind": "price_increase",
+   "why": "On-demand GPU prices rose about 31%: GB200 NVL72 $42.00 to $55.08 per hour and HGX H100 $49.24 to $64.56; regional tables merged into one rate card.",
+   "detail": "line",
+   "record": {
+    "group": "up",
+    "delta": "+31%",
+    "short": "CoreWeave raised on-demand prices: GB200 NVL72 from $42.00 → $55.08 per hour and HGX H100 from $49.24 → $64.56 per hour.",
+    "pattern": "Price increase",
+    "seg": "B2B",
+    "ai": true,
+    "planLevel": "all",
+    "reach": 3
+   },
+   "promo": null
+  },
+  {
+   "report_id": "cognition:2026-W50",
+   "company": "cognition",
+   "new_company": null,
+   "kind": "limit_change",
+   "why": "Pro and Max concurrent sessions rose from 10 to 150 with new Free mode sessions (2 and 4), while Teams went from unlimited to a cap of 150 per user.",
+   "detail": "card",
+   "record": {
+    "group": "pack",
+    "delta": "10 → 150; Teams ≤150",
+    "short": "Devin raised Pro and Max concurrent sessions from 10 → 150 but capped Teams, previously unlimited, at 150 per user.",
+    "pattern": "Limits tighten",
+    "seg": "B2B",
+    "ai": true,
+    "planLevel": "all",
+    "reach": 2,
+    "plan": "Pro, Max, Teams",
+    "deltaSub": "concurrent sessions",
+    "headline": "Devin lifted the concurrent session limit on Pro and Max from 10 to 150 and put a 150 per-user cap on Teams, which had no limit.",
+    "rows": [
+     [
+      "Pro and Max, concurrent sessions",
+      "10",
+      "150"
+     ],
+     [
+      "Teams, concurrent sessions per user",
+      "Unlimited",
+      "150"
+     ],
+     [
+      "Pro / Max, Free mode sessions",
+      "Not offered",
+      "2 / 4"
+     ]
+    ],
+    "who": "Pro, Max and Teams customers running parallel Devin sessions.",
+    "stated": null,
+    "statedUrl": null,
+    "read": "Power users on Pro and Max gain headroom, while Teams loses its open-ended promise. This follows earlier Teams tightening on seats, so Devin seems to be putting ceilings on its larger plan.",
+    "caveat": "Pricing on the page is unchanged (Pro $20, Teams $80, Max $200). The source does not say what Free mode sessions are.",
+    "model": "Hybrid",
+    "modelBefore": "Hybrid",
+    "modelAfter": "Hybrid",
+    "appliesTo": "unknown",
+    "magnitude": null
+   },
+   "promo": null
+  },
+  {
+   "report_id": "captions:2026-W50",
+   "company": "captions",
+   "new_company": null,
+   "kind": "price_increase",
+   "why": "The Max plan price rose from $24.99 to $29.99 per month.",
+   "detail": "line",
+   "record": {
+    "group": "up",
+    "delta": "+20%",
+    "short": "Captions raised the Max plan from $24.99 → $29.99 per month.",
+    "pattern": "Price increase",
+    "seg": "Both",
+    "ai": true,
+    "planLevel": "entry",
+    "reach": 3
+   },
+   "promo": null
+  },
+  {
+   "report_id": "pangea:2026-W49",
+   "company": "crowdstrike",
+   "new_company": null,
+   "kind": "promo",
+   "why": "The saved page is about CrowdStrike (the attached article is Framer's and was ignored): a Black Friday/Cyber Monday promo of 50% off first-year annual pricing for new customers, Nov 23 to Dec 4.",
+   "detail": "line",
+   "record": null,
+   "promo": {
+    "kind": "new",
+    "text": "Black Friday/Cyber Monday: 50% off first-year annual pricing for new customers, Nov 23 to Dec 4"
+   }
+  },
+  {
+   "report_id": "aisdr:2026-W49",
+   "company": null,
+   "new_company": {
+    "name": "AiSDR",
+    "category": "Sales & Customer Relationship Management (CRM)",
+    "segment": "B2B",
+    "pricing_urls": [
+     "https://aisdr.com/pricing/"
+    ],
+    "domains": [
+     "aisdr.com"
+    ],
+    "source_url": "https://pricingsaas.com/companies/aisdr/diffs/2026W49",
+    "why": "reported by PricingSaaS"
+   },
+   "kind": "promo",
+   "why": "A Black Friday Double promotion was added: plans bought by Dec 1 get twice the leads.",
+   "detail": "line",
+   "record": null,
+   "promo": {
+    "kind": "new",
+    "text": "Black Friday Double: monthly and annual plans bought by Dec 1 get twice the leads"
+   }
+  },
+  {
+   "report_id": "aikido:2026-W49",
+   "company": "aikido-security",
+   "new_company": null,
+   "kind": "promo",
+   "why": "A Black Friday + Cyber Monday banner offers 50% off Network Pentests; Runtime Sensors added to the Pro feature list is a new feature, and the existing W48 records are different changes.",
+   "detail": "line",
+   "record": null,
+   "promo": {
+    "kind": "new",
+    "text": "Black Friday + Cyber Monday: 50% off Network Pentests"
+   }
+  },
+  {
+   "report_id": "ahrefs:2026-W49",
+   "company": "ahrefs",
+   "new_company": null,
+   "kind": "wording",
+   "why": "The $99/mo add-on Traffic Analytics was renamed Traffic Explorer; price and functionality unchanged.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "acumatica:2026-W49",
+   "company": null,
+   "new_company": {
+    "name": "Acumatica",
+    "category": "Business Operations",
+    "segment": "B2B",
+    "pricing_urls": [
+     "https://www.acumatica.com/pricing/"
+    ],
+    "domains": [
+     "acumatica.com"
+    ],
+    "source_url": "https://pricingsaas.com/companies/acumatica/diffs/2026W49",
+    "why": "reported by PricingSaaS"
+   },
+   "kind": "plan_change",
+   "why": "Industry pricing calculators for Construction, Manufacturing and Distribution were replaced by bundled fixed-price Editions; no prices are shown, so only a short line is kept.",
+   "detail": "line",
+   "record": {
+    "group": "pack",
+    "delta": "Editions",
+    "short": "Acumatica replaced its industry pricing calculators with bundled, fixed-price Editions for Construction, Distribution, Manufacturing and General Business; no prices are listed.",
+    "pattern": "Bundling",
+    "seg": "B2B",
+    "ai": false,
+    "planLevel": "all",
+    "reach": 3
+   },
+   "promo": null
+  },
+  {
+   "report_id": "activepieces:2026-W49",
+   "company": "activepieces",
+   "new_company": null,
+   "kind": "free_plan",
+   "why": "Free plan credits now reset monthly instead of daily; the existing W49 record is about AI step costs, a different change.",
+   "detail": "line",
+   "record": {
+    "group": "pack",
+    "delta": "Daily → monthly",
+    "short": "Activepieces changed the Free plan credit reset from daily to monthly, so going over the quota now waits for next month.",
+    "pattern": "Free plans as funnels",
+    "seg": "B2B",
+    "ai": false,
+    "planLevel": "free",
+    "reach": 2
+   },
+   "promo": null
+  },
+  {
+   "report_id": "360dialog:2026-W49",
+   "company": null,
+   "new_company": {
+    "name": "360dialog",
+    "category": "Marketing & Content",
+    "segment": "B2B",
+    "pricing_urls": [
+     "https://360dialog.com/pricing"
+    ],
+    "domains": [
+     "360dialog.com"
+    ],
+    "source_url": "https://pricingsaas.com/companies/360dialog/diffs/2026W49",
+    "why": "reported by PricingSaaS"
+   },
+   "kind": "plan_change",
+   "why": "The Marketplace solution (80 msg/sec throughput, 24/7 support) was removed from the pricing page.",
+   "detail": "line",
+   "record": {
+    "group": "up",
+    "delta": "Plan removed",
+    "short": "360dialog removed its Marketplace solution (80 msg/sec throughput, 24/7 support) from the pricing page; Regular $59, Premium $119 and Scale $500 remain.",
+    "pattern": "Tier consolidation",
+    "seg": "B2B",
+    "ai": false,
+    "planLevel": "top",
+    "reach": 1
+   },
+   "promo": null
+  }
+ ]
+}

@@ -14659,7 +14659,10 @@
    "source": "agent 2026-10-27T19",
    "source_url": "https://agentdeals.dev/reports/2026-10",
    "url_attempts": 0,
-   "notes": "Cut free-tier limits on gpt-oss-safeguard-20b from 30 to 3 requests a minute without an announcement (October)."
+   "notes": "Cut free-tier limits on gpt-oss-safeguard-20b from 30 to 3 requests a minute without an announcement (October).",
+   "ps_slugs": [
+    "groq"
+   ]
   },
   "browser-use": {
    "name": "Browser Use",
@@ -19866,7 +19869,8 @@
    "url_attempts": 0,
    "notes": "reported by PricingSaaS",
    "ps_slugs": [
-    "crowdstrike"
+    "crowdstrike",
+    "pangea"
    ]
   },
   "crelate": {
@@ -43284,7 +43288,7 @@
     "wordpress.com"
    ],
    "capture": "static",
-   "status": "candidate",
+   "status": "active",
    "aiNative": null,
    "ownership": null,
    "hq": null,
@@ -43413,7 +43417,7 @@
     "triplewhale.com"
    ],
    "capture": "static",
-   "status": "candidate",
+   "status": "active",
    "aiNative": null,
    "ownership": null,
    "hq": null,
@@ -43935,10 +43939,14 @@
    "category": "Finance & Accounting",
    "segment": "B2B",
    "watch": false,
-   "pricing_urls": [],
-   "domains": [],
+   "pricing_urls": [
+    "https://www.billdu.com/pricing/"
+   ],
+   "domains": [
+    "billdu.com"
+   ],
    "capture": "static",
-   "status": "needs_url",
+   "status": "candidate",
    "aiNative": null,
    "ownership": null,
    "hq": null,
@@ -43960,10 +43968,14 @@
    "category": "Software Development & Testing",
    "segment": "Both",
    "watch": false,
-   "pricing_urls": [],
-   "domains": [],
+   "pricing_urls": [
+    "https://base44.com/pricing"
+   ],
+   "domains": [
+    "base44.com"
+   ],
    "capture": "static",
-   "status": "needs_url",
+   "status": "candidate",
    "aiNative": null,
    "ownership": null,
    "hq": null,
@@ -43985,10 +43997,14 @@
    "category": "AI & Machine Learning",
    "segment": "B2B",
    "watch": false,
-   "pricing_urls": [],
-   "domains": [],
+   "pricing_urls": [
+    "https://www.atomchat.com/pricing"
+   ],
+   "domains": [
+    "atomchat.com"
+   ],
    "capture": "static",
-   "status": "needs_url",
+   "status": "candidate",
    "aiNative": null,
    "ownership": null,
    "hq": null,
@@ -44035,10 +44051,15 @@
    "category": "Software Development & Testing",
    "segment": "B2B",
    "watch": false,
-   "pricing_urls": [],
-   "domains": [],
+   "pricing_urls": [
+    "https://get.assembla.com/pricing/"
+   ],
+   "domains": [
+    "assembla.com",
+    "get.assembla.com"
+   ],
    "capture": "static",
-   "status": "needs_url",
+   "status": "candidate",
    "aiNative": null,
    "ownership": null,
    "hq": null,
@@ -44060,10 +44081,14 @@
    "category": "Marketing & Content",
    "segment": "B2B",
    "watch": false,
-   "pricing_urls": [],
-   "domains": [],
+   "pricing_urls": [
+    "https://www.asodesk.com/pricing"
+   ],
+   "domains": [
+    "asodesk.com"
+   ],
    "capture": "static",
-   "status": "needs_url",
+   "status": "candidate",
    "aiNative": null,
    "ownership": null,
    "hq": null,
@@ -44110,10 +44135,14 @@
    "category": "Business Operations",
    "segment": "B2B",
    "watch": false,
-   "pricing_urls": [],
-   "domains": [],
+   "pricing_urls": [
+    "https://www.alvys.com/pricing"
+   ],
+   "domains": [
+    "alvys.com"
+   ],
    "capture": "static",
-   "status": "needs_url",
+   "status": "candidate",
    "aiNative": null,
    "ownership": null,
    "hq": null,
@@ -44135,12 +44164,15 @@
    "category": "Finance & Accounting",
    "segment": "B2B",
    "watch": false,
-   "pricing_urls": [],
+   "pricing_urls": [
+    "https://docs.alpaca.markets/docs/about-market-data-api"
+   ],
    "domains": [
-    "alpaca.markets"
+    "alpaca.markets",
+    "docs.alpaca.markets"
    ],
    "capture": "static",
-   "status": "needs_url",
+   "status": "candidate",
    "aiNative": null,
    "ownership": null,
    "hq": null,
@@ -44162,12 +44194,14 @@
    "category": "AI & Machine Learning",
    "segment": "B2B",
    "watch": false,
-   "pricing_urls": [],
+   "pricing_urls": [
+    "https://www.allganize.ai/en/pricing"
+   ],
    "domains": [
     "allganize.ai"
    ],
    "capture": "static",
-   "status": "needs_url",
+   "status": "candidate",
    "aiNative": null,
    "ownership": null,
    "hq": null,
@@ -44181,6 +44215,151 @@
    "notes": "reported by PricingSaaS",
    "ps_slugs": [
     "allganize"
+   ]
+  },
+  "manus": {
+   "name": "Manus",
+   "tier": 3,
+   "category": "AI & Machine Learning",
+   "segment": "Both",
+   "watch": false,
+   "pricing_urls": [
+    "https://manus.im/pricing"
+   ],
+   "domains": [
+    "manus.im"
+   ],
+   "capture": "static",
+   "status": "candidate",
+   "aiNative": null,
+   "ownership": null,
+   "hq": null,
+   "funding": null,
+   "employees": null,
+   "ignore_patterns": [],
+   "added": "2026-12-01",
+   "source": "agent 2026-12-01T07",
+   "source_url": "https://pricingsaas.com/companies/manus/diffs/2026D335",
+   "url_attempts": 0,
+   "notes": "reported by PricingSaaS",
+   "ps_slugs": [
+    "manus"
+   ]
+  },
+  "coreweave": {
+   "name": "CoreWeave",
+   "tier": 3,
+   "category": "Cloud & DevOps",
+   "segment": "B2B",
+   "watch": false,
+   "pricing_urls": [
+    "https://www.coreweave.com/pricing"
+   ],
+   "domains": [
+    "coreweave.com"
+   ],
+   "capture": "static",
+   "status": "candidate",
+   "aiNative": null,
+   "ownership": null,
+   "hq": null,
+   "funding": null,
+   "employees": null,
+   "ignore_patterns": [],
+   "added": "2026-12-01",
+   "source": "agent 2026-12-01T07",
+   "source_url": "https://pricingsaas.com/companies/coreweave/diffs/2026D335",
+   "url_attempts": 0,
+   "notes": "reported by PricingSaaS",
+   "ps_slugs": [
+    "coreweave"
+   ]
+  },
+  "aisdr": {
+   "name": "AiSDR",
+   "tier": 3,
+   "category": "Sales & Customer Relationship Management (CRM)",
+   "segment": "B2B",
+   "watch": false,
+   "pricing_urls": [
+    "https://aisdr.com/pricing/"
+   ],
+   "domains": [
+    "aisdr.com"
+   ],
+   "capture": "static",
+   "status": "candidate",
+   "aiNative": null,
+   "ownership": null,
+   "hq": null,
+   "funding": null,
+   "employees": null,
+   "ignore_patterns": [],
+   "added": "2026-12-01",
+   "source": "agent 2026-12-01T07",
+   "source_url": "https://pricingsaas.com/companies/aisdr/diffs/2026W49",
+   "url_attempts": 0,
+   "notes": "reported by PricingSaaS",
+   "ps_slugs": [
+    "aisdr"
+   ]
+  },
+  "acumatica": {
+   "name": "Acumatica",
+   "tier": 3,
+   "category": "Business Operations",
+   "segment": "B2B",
+   "watch": false,
+   "pricing_urls": [
+    "https://www.acumatica.com/pricing/"
+   ],
+   "domains": [
+    "acumatica.com"
+   ],
+   "capture": "static",
+   "status": "candidate",
+   "aiNative": null,
+   "ownership": null,
+   "hq": null,
+   "funding": null,
+   "employees": null,
+   "ignore_patterns": [],
+   "added": "2026-12-01",
+   "source": "agent 2026-12-01T07",
+   "source_url": "https://pricingsaas.com/companies/acumatica/diffs/2026W49",
+   "url_attempts": 0,
+   "notes": "reported by PricingSaaS",
+   "ps_slugs": [
+    "acumatica"
+   ]
+  },
+  "360dialog": {
+   "name": "360dialog",
+   "tier": 3,
+   "category": "Marketing & Content",
+   "segment": "B2B",
+   "watch": false,
+   "pricing_urls": [
+    "https://360dialog.com/pricing"
+   ],
+   "domains": [
+    "360dialog.com"
+   ],
+   "capture": "static",
+   "status": "candidate",
+   "aiNative": null,
+   "ownership": null,
+   "hq": null,
+   "funding": null,
+   "employees": null,
+   "ignore_patterns": [],
+   "added": "2026-12-01",
+   "source": "agent 2026-12-01T07",
+   "source_url": "https://pricingsaas.com/companies/360dialog/diffs/2026W49",
+   "url_attempts": 0,
+   "notes": "reported by PricingSaaS",
+   "ps_slugs": [
+    "360dialog"
    ]
   }
  }

@@ -1,0 +1,43 @@
+Skip to content
+Sign in
+⌘K
+Sign inGet started
+Back
+Pricing briefing
+G
+Groq
+PRICE INCREASE
+Groq raised GPT OSS 120B and 20B token prices
+By Rob Litterst, Co-founder, PricingSaaS
+Published Dec 1, 2026
+Groq raised input and output token prices for its GPT OSS models.
+See before and after
+Enlarge
+Groq’s pricing page · Change detected Dec 1, 2026
+What changed
+Groq raised its GPT OSS 120B token price from $0.15 to $0.33 per 1M input tokens and from $0.60 to $0.71 per 1M output tokens, per Groq's pricing page as of Dec 1, 2026. GPT OSS 20B's price rose too, from $0.075 to $0.17 per 1M input tokens and $0.30 to $0.36 per 1M output tokens, per Groq's pricing page as of Dec 1, 2026.
+Why it matters
+Groq competes on inference speed and price, so a jump of this size on its two production GPT OSS models changes the math for any team routing high-volume inference through GroqCloud rather than a hyperscaler. A product team metering an AI feature on token cost should re-run its unit economics now, especially for input-heavy workloads, since GPT OSS 120B's input rate more than doubled per Groq's pricing page as of Dec 1, 2026. Watch whether Groq's other production models see similar increases, or whether this is isolated to the GPT OSS family.
+In context
+This is Groq's first price increase since Pulse began tracking the company on Nov 17, 2024, across 9 real changes and 55 logged events — its history runs almost entirely to adding and dropping models [[groq/2025Q3]], not repricing them. The previous change, on Sep 20, 2026, dropped Compound from Featured Models, 72 days before this one [[groq/2026D263]]. Pulse tracked 94 pricing changes at 82 companies raising prices in the last 180 days. Hostman was one of them: Pulse tracked Hostman raising its Bare Metal starting price 73%, from $110 to $190 a month, on Nov 30, 2026 [[hostman/2026W49]] — so Groq's move fits a small but active pattern of infrastructure vendors passing cost increases through to customers rather than holding rates flat to win share.
+Common questions
+How much more would a high-volume GPT OSS 120B workload cost now?
+Multiply your own monthly token volume per model by Groq's new per-1M rates on its pricing page to see the dollar impact — input-heavy workloads feel it most since input prices rose by more than output prices this round.
+Is this a one-off or part of a pattern for Groq?
+Pulse's record shows no prior price increases on Groq's page since tracking began in Nov 2024 — this is the first, so there isn't yet a cadence to point to.
+Should we expect Groq's other models to reprice too?
+The pack doesn't show other production models repricing in this update, so there's nothing in the record yet to confirm a wider pattern beyond what changed here.
+Sources
+Pulse: Groq pricing changes, Dec 1, 2026pricingsaas.com/companies/groq/diffs/2026D335
+Groq pricing pageconsole.groq.com/docs/models
+Keep exploring
+All changes from GroqAll pricing news
+B
+Braintrust
+Braintrust added Patterns to its feature comparison table
+J
+Jasper
+Jasper dropped its Copyscape plagiarism checker
+P
+Perplexity
+Perplexity cut its Max plan signup bonus

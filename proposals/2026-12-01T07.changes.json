@@ -1,0 +1,300 @@
+{
+ "type": "changes",
+ "run": "2026-12-01T07",
+ "items": [
+  {"diff_id": "aircall-2026-12-01T07", "kind": "noise", "why": "Only a customer townhall banner was added at the top of the page; no plan, price or limit changed.", "detail": "line", "record": null, "promo": null},
+  {
+   "diff_id": "anthropic-2026-12-01T07",
+   "kind": "free_plan",
+   "why": "The API FAQ changed from new users receiving free credits to no free tier, no trial and no free credits, with a $5 USD minimum purchase; other edits are a new beta feature row, a “+ tax” note and fast-mode model list changes.",
+   "detail": "card",
+   "record": {
+    "group": "up",
+    "delta": "Free credits ended",
+    "short": "Anthropic’s API FAQ no longer promises free credits to new users; accounts start by buying credits, with a $5 USD minimum.",
+    "pattern": "Free plans as funnels",
+    "seg": "Both",
+    "ai": true,
+    "planLevel": "free",
+    "reach": 2,
+    "plan": "Claude API",
+    "deltaSub": "new-account free credits",
+    "headline": "Anthropic’s pricing FAQ now says the Claude API has no free tier or self-serve trial and that new accounts don’t include free credits, where it used to say new users receive free credits to test the API.",
+    "rows": [
+     ["API free credits for new accounts", "New users receive free credits", "No free credits"],
+     ["Minimum first purchase", "Not stated", "$5 USD"],
+     ["Enterprise evaluation", "Email sales for extended trials", "Contact sales about a trial"]
+    ],
+    "who": "New Claude API accounts; people with a Max, Ultra or Team plan can still claim the monthly API credits their plan includes.",
+    "stated": null,
+    "statedUrl": null,
+    "read": "Removing free test credits raises the cost of trying the API for individual developers and pushes evaluation toward paid credits or a sales conversation. This is our inference; the page gives no reason.",
+    "caveat": "The same diff also adds Claude for Google Workspace (beta) to the paid-plan feature lists, adds “+ tax” to the Enterprise seat price, and removes Opus 4.8 from the fast-mode list while adding Mythos 5.2; none is recorded as a separate change. The FAQ wording may be a clarification of existing policy rather than a new change.",
+    "model": "Usage",
+    "modelBefore": "Usage",
+    "modelAfter": "Usage",
+    "appliesTo": "new",
+    "magnitude": null
+   },
+   "promo": null
+  },
+  {"diff_id": "apollomail-2026-12-01T07", "kind": "noise", "why": "A cookie consent banner was added and a “Calculate my credit needs” call to action became “Need more credits?”; no price or limit changed.", "detail": "line", "record": null, "promo": null},
+  {"diff_id": "bitrise-2026-12-01T07", "kind": "noise", "why": "Line-break and formatting changes in the plan comparison table; all values (concurrency, builds, prices, $250 and $280 per app) are identical.", "detail": "line", "record": null, "promo": null},
+  {"diff_id": "bloomerang-2026-12-01T07", "kind": "price_reveal", "why": "Starting prices appeared for the first time for Bloomerang Fundraising ($40), CRM ($125) and Volunteer ($119) on a page that previously said Contact Sales for Pricing.", "detail": "line", "record": null, "promo": null},
+  {
+   "diff_id": "clarify-2026-12-01T07",
+   "kind": "feature_move",
+   "why": "Free plan now lists Waterfall enrichment and 1 active signal; Starter drops Advanced enrichment, adds Formula fields (up to 5) and Signals (up to 5 active) where Signals said Coming soon, and the “teams up to 3 people” line is gone. Unclear whether Advanced enrichment is the same feature as Waterfall enrichment.",
+   "detail": "line",
+   "record": {
+    "group": "pack",
+    "delta": "Enrichment → Free",
+    "short": "Free now lists Waterfall enrichment and 1 active signal; Starter swaps Advanced enrichment for Formula fields (up to 5) and Signals (up to 5 active), replacing Coming soon.",
+    "pattern": "Bundling",
+    "seg": "B2B",
+    "ai": false,
+    "planLevel": "free",
+    "reach": 2
+   },
+   "promo": null
+  },
+  {"diff_id": "constructconnect-2026-12-01T07", "kind": "promo", "why": "The Black Friday through Cyber Monday 10% off Project Intelligence offer (valid to November 30) was removed, and the Starter plan now shows a 12% discount on annual terms.", "detail": "line", "record": null, "promo": {"kind": "ended", "text": "Black Friday to Cyber Monday 10% off Project Intelligence annual Starter and Pro plans ended; Starter now shows a 12% discount on annual terms"}},
+  {
+   "diff_id": "cursor-2026-12-01T07",
+   "kind": "feature_move",
+   "why": "Premium’s “Ad-free scrolling on most surfaces” became “Fewer ads on most surfaces”, Super now says “Reduced ads on most surfaces”, and only Ultra lists “Ad-free scrolling on most surfaces”; the page is also now branded as Grok plans.",
+   "detail": "card",
+   "record": {
+    "group": "up",
+    "delta": "Ad-free cut",
+    "short": "Premium goes from Ad-free scrolling to Fewer ads on most surfaces; Super gets Reduced ads and only Ultra keeps Ad-free scrolling.",
+    "pattern": "Limits tighten",
+    "seg": "Both",
+    "ai": false,
+    "planLevel": "mid",
+    "reach": 2,
+    "plan": "Premium, Super",
+    "deltaSub": "ad-free scrolling by plan",
+    "headline": "The X benefit of ad-free scrolling moved up the ladder: Premium and Super now list fewer or reduced ads, and only Ultra still lists ad-free scrolling.",
+    "rows": [
+     ["Premium, X features", "Ad-free scrolling on most surfaces", "Fewer ads on most surfaces"],
+     ["Super, X features", "Everything in Premium (ad-free scrolling on most surfaces)", "Reduced ads on most surfaces"],
+     ["Ultra, X features", "Everything in Super", "Ad-free scrolling on most surfaces"]
+    ],
+    "who": "Premium and Super subscribers who value an ad-free X; the page doesn’t say whether current subscribers keep the old benefit.",
+    "stated": null,
+    "statedUrl": null,
+    "read": "Holding ad-free scrolling back for the top tier gives heavy X users a reason to pay for Ultra without changing the headline prices. This is our inference.",
+    "caveat": "The page text is now headed by Grok plans and no longer mentions Cursor or the Teams column, which may be a different rendering of the same page rather than a Cursor change. Prices of the tiers are unchanged. The before text only states the Premium benefit; Super and Ultra are inferred from “Everything in” lines.",
+    "model": "Flat",
+    "modelBefore": "Flat",
+    "modelAfter": "Flat",
+    "appliesTo": "unknown",
+    "magnitude": null
+   },
+   "promo": null
+  },
+  {
+   "diff_id": "datadog-2026-12-01T07",
+   "kind": "became_paid",
+   "why": "Bits Testing autonomous test generation job went from “Free of charge through Nov 30” to ~7 credits per use in the AI Credits consumption table.",
+   "detail": "card",
+   "record": {
+    "group": "up",
+    "delta": "Free → ~7 credits",
+    "short": "Bits Testing autonomous test generation job goes from free through Nov 30 to ~7 credits per job.",
+    "pattern": "AI costs pass through",
+    "seg": "B2B",
+    "ai": true,
+    "planLevel": "add-on",
+    "reach": 1,
+    "plan": "AI Credits",
+    "deltaSub": "credits per test generation job",
+    "headline": "Datadog ended the free period for Bits Testing’s autonomous test generation, which now consumes about 7 credits per use.",
+    "rows": [
+     ["Bits Testing, autonomous test generation job", "Free of charge through Nov 30", "~7 credits"]
+    ],
+    "who": "Customers using Bits Testing under Datadog’s AI Credits model.",
+    "stated": null,
+    "statedUrl": null,
+    "read": "The free period was time-limited from the start, so this looks like a planned introductory offer ending rather than a new charge. It makes test generation a metered AI cost from December.",
+    "caveat": "The page shows an estimated credits-per-use figure. The same diff adds a new priced product, Datadog Apps ($20 per monthly active user), which is not recorded here, and removes the Storage Management section from the page; whether that product was retired is unclear.",
+    "model": "Usage",
+    "modelBefore": "Usage",
+    "modelAfter": "Usage",
+    "appliesTo": "all",
+    "magnitude": null
+   },
+   "promo": null
+  },
+  {"diff_id": "expressvpn-2026-12-01T07", "kind": "promo", "why": "The banner changed from the Black Friday Sale to a Cyber Monday Sale, still saving up to 81% on VPN protection.", "detail": "line", "record": null, "promo": {"kind": "changed", "text": "Cyber Monday Sale replaces the Black Friday Sale: save up to 81% on VPN protection, ends soon"}},
+  {"diff_id": "intercom-2026-12-01T07", "kind": "duplicate", "why": "The Early Stage startup discount moving from 93% to 96% off (example Essential price $65 → $30 a month) is already recorded as intercom-promo-2026w49.", "detail": "card", "record": null, "promo": null},
+  {"diff_id": "moodle-2026-12-01T07", "kind": "noise", "why": "Only the USD, CAD and INR renderings moved by small amounts while the AUD billing prices are unchanged, which points to currency conversion differences.", "detail": "card", "record": null, "promo": null},
+  {"diff_id": "mercury-2026-12-01T07", "kind": "non_software", "why": "Treasury yield moved from 4.31% to 4.36%, an interest rate rather than a software price.", "detail": "line", "record": null, "promo": null},
+  {
+   "diff_id": "hugging-face-2026-12-01T07",
+   "kind": "price_cut",
+   "why": "Intel Sapphire Rapids GCP CPU inference endpoint prices fell across all four sizes, e.g. $0.05 → $0.03 and $0.40 → $0.27 per hour.",
+   "detail": "line",
+   "record": {
+    "group": "down",
+    "delta": "−30% to −40%",
+    "short": "Intel Sapphire Rapids CPU endpoints on GCP: the 2GB size goes $0.05 → $0.03 per hour and the 16GB size $0.40 → $0.27.",
+    "pattern": "Price cut",
+    "seg": "Both",
+    "ai": true,
+    "planLevel": "add-on",
+    "reach": 1
+   },
+   "promo": null
+  },
+  {"diff_id": "wingspan-2026-12-01T07", "kind": "price_hidden", "why": "The W-2 employee through the employer-of-record partner option changed from 22.00% of W-2 collections to Contact sales for price; the rest is a re-labelled add-ons menu.", "detail": "line", "record": null, "promo": null},
+  {
+   "diff_id": "postman-2026-12-01T07",
+   "kind": "limit_change",
+   "why": "Postman AI credits on the first (Free) plan column went from 50 to 100 a month.",
+   "detail": "line",
+   "record": {
+    "group": "down",
+    "delta": "50 → 100",
+    "short": "Free plan Postman AI credits per month double from 50 → 100.",
+    "pattern": "Limits loosen",
+    "seg": "B2B",
+    "ai": true,
+    "planLevel": "free",
+    "reach": 2
+   },
+   "promo": null
+  },
+  {"diff_id": "klenty-2026-12-01T07", "kind": "promo", "why": "The Black Friday banner (up to 20% off annual plans) and the Was prices were removed; Starter shows $50 (was $40), Growth $70 (was $56) and Plus $99 (was $89), and the savings label went from up to 30% to up to 20%.", "detail": "line", "record": null, "promo": {"kind": "ended", "text": "Black Friday up to 20% off annual plans ended: Starter back to $50, Growth $70, Plus $99 per month billed annually"}},
+  {
+   "diff_id": "katana-manufacturing-erp-2026-12-01T07",
+   "kind": "limit_change",
+   "why": "Inventory locations changed from Unlimited to Multiple in the plan comparison table, and the Free and custom plan summaries now say multiple locations instead of unlimited.",
+   "detail": "line",
+   "record": {
+    "group": "up",
+    "delta": "Unlimited → Multiple",
+    "short": "Inventory locations go from Unlimited to Multiple across the comparison table, and the Free plan summary changes from unlimited inventory locations to multiple locations.",
+    "pattern": "Limits tighten",
+    "seg": "B2B",
+    "ai": false,
+    "planLevel": "all",
+    "reach": 2
+   },
+   "promo": null
+  },
+  {
+   "diff_id": "clueso-2026-12-01T07",
+   "kind": "plan_change",
+   "why": "A new Education plan at $35/mo billed yearly was added; separately a Thanksgiving Sale shows Solo at $30 (full price $50) and Business at $75 (full price $150).",
+   "detail": "line",
+   "record": {
+    "group": "pack",
+    "delta": "New tier",
+    "short": "New Education plan at $35/mo billed yearly with unlimited members and exports, 3,000 shared AI credits a month and exports up to 2K.",
+    "pattern": "New tier",
+    "seg": "B2B",
+    "ai": false,
+    "planLevel": "mid",
+    "reach": 1
+   },
+   "promo": {"kind": "new", "text": "Thanksgiving Sale: up to 50% off annual plans; Solo $30/mo (full price $50) and Business $75/mo (full price $150), billed yearly"}
+  },
+  {"diff_id": "pulumi-2026-12-01T07", "kind": "noise", "why": "Only the GitHub star counter in the header changed from 25.9K to 26K.", "detail": "line", "record": null, "promo": null},
+  {"diff_id": "huntress-2026-12-01T07", "kind": "new_feature", "why": "A new Managed ESPM product at $6.00 per endpoint per month was added; other edits are copy fixes and a customer counter.", "detail": "line", "record": null, "promo": null},
+  {"diff_id": "quriobot-2026-12-01T07", "kind": "noise", "why": "The $1 moves ($30 → $29, $157 → $156, $546 → $545) reverse the previous run’s $1 moves, which looks like currency rounding; already recorded in earlier weeks. Other edits are copy.", "detail": "line", "record": null, "promo": null},
+  {"diff_id": "composio-2026-12-01T07", "kind": "wording", "why": "Enterprise copy and button changed (Contact sales → Book an enterprise demo), SOC 2 and ISO certifications and BYOC wording were added, and FAQ answers were extended; Free $0 and Standard $18 per seat are unchanged.", "detail": "line", "record": null, "promo": null},
+  {"diff_id": "airwallex-2026-12-01T07", "kind": "noise", "why": "Only the as-of date in the Yield rate footnote moved from November 29 to November 30.", "detail": "line", "record": null, "promo": null},
+  {"diff_id": "adalo-2026-12-01T07", "kind": "promo", "why": "The first-month price for new Builder customers dropped from $30 to $21; the Builder list price stays at $65 a month.", "detail": "line", "record": null, "promo": {"kind": "changed", "text": "New Builder customers’ first month now $21 instead of $30, then $65 per month"}},
+  {"diff_id": "clicktime-2026-12-01T07", "kind": "new_feature", "why": "A ClickTime AI section was added (Connections, Smart Matching and Auto-Import as add-ons, Ask Ellie and Ellie dashboards as Limited); it is new capability and no existing price changed. Plan cells were empty in the text.", "detail": "line", "record": null, "promo": null},
+  {
+   "diff_id": "captions-2026-12-01T07",
+   "kind": "price_increase",
+   "why": "The Max plan went from $24.99/mo to $29.99/mo.",
+   "detail": "line",
+   "record": {
+    "group": "up",
+    "delta": "+20%",
+    "short": "Max plan goes from $24.99 to $29.99 a month.",
+    "pattern": "Price increase",
+    "seg": "B2C",
+    "ai": true,
+    "planLevel": "mid",
+    "reach": 2
+   },
+   "promo": null
+  },
+  {
+   "diff_id": "teachworks-2026-12-01T07",
+   "kind": "metering",
+   "why": "FAQ now says student lessons are counted daily for billing and cancelled lessons are excluded only if cancelled before the daily count; it used to exclude all cancelled lessons.",
+   "detail": "line",
+   "record": {
+    "group": "up",
+    "delta": "Daily lesson count",
+    "short": "Lessons are now counted daily for billing, and cancelled lessons are excluded only if cancelled before the daily count, where all cancelled lessons used to be excluded.",
+    "pattern": "Billing terms",
+    "seg": "B2B",
+    "ai": false,
+    "planLevel": "all",
+    "reach": 3
+   },
+   "promo": null
+  },
+  {"diff_id": "narrative-2026-12-01T07", "kind": "promo", "why": "The banner changed from “Lock in for 12 months and get 6 free” (ended Nov 30) to Cyber Week: 30% off every plan, monthly or yearly, ending Dec 7.", "detail": "line", "record": null, "promo": {"kind": "changed", "text": "Cyber Week: 30% off every plan, monthly or yearly, ends Dec 7 (replaces the 12 months plus 6 free offer that ended Nov 30)"}},
+  {"diff_id": "bonusly-2026-12-01T07", "kind": "new_feature", "why": "An External recognition feature (customers and guests thank your team via QR code or link) was added to the page; no price or plan changed.", "detail": "line", "record": null, "promo": null},
+  {"diff_id": "askcody-2026-12-01T07", "kind": "noise", "why": "Only site navigation menu entries (features, industries, departments) were added to the page text.", "detail": "line", "record": null, "promo": null},
+  {"diff_id": "heyorca-2026-12-01T07", "kind": "wording", "why": "One marketing sentence about mixing and matching plans per client was removed; no plan, price or limit text changed in the diff.", "detail": "line", "record": null, "promo": null},
+  {
+   "diff_id": "canvy-2026-12-01T07",
+   "kind": "promo",
+   "why": "The 50% off limited-time offer moved from Pro to Plus: Plus now shows €7/mo and €89/yr against normal €15 and €180, and Pro is back to €32/mo and €384/yr.",
+   "detail": "line",
+   "record": null,
+   "promo": {"kind": "changed", "text": "50% off limited-time offer moved from Pro to Plus: Plus €7/mo or €89/yr (normal €15 and €180); Pro back to €32/mo; yearly saving now up to 61%"}
+  },
+  {"diff_id": "nango-2026-12-01T07", "kind": "noise", "why": "Only the GitHub star counter changed from 13.3k to 13.4k.", "detail": "line", "record": null, "promo": null},
+  {
+   "diff_id": "courier-2026-12-01T07",
+   "kind": "limit_change",
+   "why": "The Business plan log retention now shows 90 days where the comparison table listed only 30 days and 1 year before; the rest is copy and renamed features, and per-send prices are unchanged.",
+   "detail": "line",
+   "record": {
+    "group": "down",
+    "delta": "90 days",
+    "short": "Log retention now lists 90 days for the middle plan, between 30 days on Developer and 1 year on Enterprise; the table showed no middle value before.",
+    "pattern": "Limits loosen",
+    "seg": "B2B",
+    "ai": false,
+    "planLevel": "mid",
+    "reach": 2
+   },
+   "promo": null
+  },
+  {"diff_id": "boomi-2026-12-01T07", "kind": "wording", "why": "Navigation menu items were renamed and reordered (AI Infrastructure → Agent Management, Integration & Automation → Integration & Orchestration) and an Autopilot early-access banner was added; no price or plan changed.", "detail": "line", "record": null, "promo": null},
+  {"diff_id": "apptoto-2026-12-01T07", "kind": "noise", "why": "A template placeholder line about additional calendars included at no charge appeared in the page text; it is a rendering artifact with no readable number.", "detail": "line", "record": null, "promo": null},
+  {
+   "diff_id": "videodatabase-2026-12-01T07",
+   "kind": "free_plan",
+   "why": "The Free: $0 plan (browse, search and save with filters) is no longer listed; Pro at $79/month is now the first plan on the page.",
+   "detail": "line",
+   "record": {
+    "group": "up",
+    "delta": "Free plan removed",
+    "short": "The Free plan ($0, browse, search and save) is gone; Pro at $79/month is now the lowest plan listed.",
+    "pattern": "Free plans as funnels",
+    "seg": "B2B",
+    "ai": false,
+    "planLevel": "free",
+    "reach": 2
+   },
+   "promo": null
+  },
+  {"diff_id": "vendorrisk-2026-12-01T07", "kind": "trial", "why": "A new FAQ says a 30-day full-access trial is available after an intro call and demo; that is trial terms, not a price change.", "detail": "line", "record": null, "promo": null},
+  {"diff_id": "fingercheck-2026-12-01T07", "kind": "noise", "why": "Only an SMS Terms link was added to the footer.", "detail": "line", "record": null, "promo": null},
+  {"diff_id": "dropified-2026-12-01T07", "kind": "promo", "why": "The Black Friday offer (2 years for $500, up to 5 stores, ends Cyber Monday) was removed; the Annual plan is $500/year again (about $42/mo) and the nav menu was added.", "detail": "line", "record": null, "promo": {"kind": "ended", "text": "Black Friday Buy 1 Year, Get 1 Year Free (2 years for $500, up to 5 stores) ended; Annual back to $500/year"}},
+  {"diff_id": "assemblyai-2026-12-01T07", "kind": "noise", "why": "Only navigation menu text changed (Blurt moved under apps, segments and benchmark entries added).", "detail": "line", "record": null, "promo": null},
+  {"diff_id": "aftershoot-2026-12-01T07", "kind": "noise", "why": "Only the seats-left counter on the existing Cyber Monday 20% offer moved from 174 to 126.", "detail": "line", "record": null, "promo": null}
+ ]
+}
