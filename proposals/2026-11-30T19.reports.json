@@ -1,0 +1,1908 @@
+{
+ "type": "reports",
+ "run": "2026-11-30T19",
+ "items": [
+  {
+   "report_id": "zerabooks:2026-W49",
+   "company": null,
+   "new_company": {
+    "name": "ZeraBooks",
+    "category": "Finance & Accounting",
+    "segment": "B2B",
+    "pricing_urls": [],
+    "domains": [],
+    "source_url": "https://pricingsaas.com/companies/zerabooks/diffs/2026W49",
+    "why": "reported by PricingSaaS"
+   },
+   "kind": "support",
+   "why": "A free setup and catch-up card was replaced by a paid bookkeeping service from $100/month; this is a service offering, not a change to the software plans ($79, $179, $449).",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "yoco:2026-W49",
+   "company": null,
+   "new_company": {
+    "name": "Yoco",
+    "category": "Finance & Accounting",
+    "segment": "B2B",
+    "pricing_urls": [],
+    "domains": [],
+    "source_url": "https://pricingsaas.com/companies/yoco/diffs/2026W49",
+    "why": "reported by PricingSaaS"
+   },
+   "kind": "non_software",
+   "why": "Hero banner now advertises the Neo Touch card machine at 50% off (R649) for Black Friday; it is a hardware offer and card rates did not change.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "wpumbrella:2026-W49",
+   "company": "wp-umbrella",
+   "new_company": null,
+   "kind": "promo",
+   "why": "Black Friday 20% promo ended (1.59€ per site back to 1.99€) and a Cyber Monday half-price security audit banner replaced it.",
+   "detail": "line",
+   "record": null,
+   "promo": {
+    "kind": "changed",
+    "text": "Black Friday 20% promo ended (1.59€ per site back to 1.99€); Cyber Monday half-price security audit banner added"
+   }
+  },
+  {
+   "report_id": "workable:2026-W49",
+   "company": "workable",
+   "new_company": null,
+   "kind": "support",
+   "why": "An implementation services section (Self-guided, Managed, Bespoke onboarding with a Talk to Sales button) was added; no plan price or limit changed.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "wordpress:2026-W49",
+   "company": null,
+   "new_company": {
+    "name": "WordPress.com",
+    "category": "Marketing & Content",
+    "segment": "Both",
+    "pricing_urls": [
+     "https://wordpress.com/pricing/"
+    ],
+    "domains": [
+     "wordpress.com"
+    ],
+    "source_url": "https://pricingsaas.com/companies/wordpress/diffs/2026W49",
+    "why": "reported by PricingSaaS"
+   },
+   "kind": "promo",
+   "why": "New Black Friday offer of 25% off annual and multi-year plans until December 1; the free ChatGPT site banner was removed. List prices unchanged.",
+   "detail": "line",
+   "record": null,
+   "promo": {
+    "kind": "new",
+    "text": "25% off annual and multi-year plans until December 1 with code BFWPCOM2026"
+   }
+  },
+  {
+   "report_id": "wizcommerce:2026-W49",
+   "company": "wizcommerce",
+   "new_company": null,
+   "kind": "new_feature",
+   "why": "Plan comparison now lists unlimited Approver Seats on all plans and relabels the Seats row as Creator Seats; no price or existing seat count changed.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "wingspan:2026-W49",
+   "company": "wingspan",
+   "new_company": null,
+   "kind": "wording",
+   "why": "Plan labels renamed ('Just need payouts?' to 'Just need payments?', Custom to 'Need something different?'); prices unchanged and distinct from the W48 pricing-model change.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "whereby.page2:2026-W49",
+   "company": "whereby",
+   "new_company": null,
+   "kind": "promo",
+   "why": "Black Friday promo: Meetings Pro 25% off, $10.99 reduced to $8.24 per host/month until Nov 30; Business unchanged.",
+   "detail": "line",
+   "record": null,
+   "promo": {
+    "kind": "new",
+    "text": "Meetings Pro 25% off: $10.99 reduced to $8.24 per host/month until Nov 30, 2026"
+   }
+  },
+  {
+   "report_id": "wealthsimple:2026-W49",
+   "company": "wealthsimple",
+   "new_company": null,
+   "kind": "wording",
+   "why": "A banner announces that pricing and benefits change on December 11, 2026 but gives no numbers; nothing concrete changed on the page yet.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "warego:2026-W49",
+   "company": null,
+   "new_company": {
+    "name": "WareGo",
+    "category": "Business Operations",
+    "segment": "B2B",
+    "pricing_urls": [],
+    "domains": [],
+    "source_url": "https://pricingsaas.com/companies/warego/diffs/2026W49",
+    "why": "reported by PricingSaaS"
+   },
+   "kind": "promo",
+   "why": "Black Friday 50% off promotion on the Essential plan: $700 list price struck through, now $350/month.",
+   "detail": "line",
+   "record": null,
+   "promo": {
+    "kind": "new",
+    "text": "Black Friday 50% off Essential: $700 list price struck through, now $350/month"
+   }
+  },
+  {
+   "report_id": "vocai:2026-W49",
+   "company": "voc-ai",
+   "new_company": null,
+   "kind": "free_plan",
+   "why": "API Free plan's 500 free credits now stay valid for 30 days instead of 3; the Trial plan's 3-day expiry was only made explicit.",
+   "detail": "line",
+   "record": {
+    "group": "down",
+    "delta": "3 → 30 days",
+    "short": "The API Free plan's 500 free credits now stay valid for 30 days instead of 3 days.",
+    "pattern": "Limits loosen",
+    "seg": "B2B",
+    "ai": true,
+    "planLevel": "free",
+    "reach": 1
+   },
+   "promo": null
+  },
+  {
+   "report_id": "visitoai:2026-W49",
+   "company": null,
+   "new_company": {
+    "name": "Visito",
+    "category": "AI & Machine Learning",
+    "segment": "Both",
+    "pricing_urls": [],
+    "domains": [],
+    "source_url": "https://pricingsaas.com/companies/visitoai/diffs/2026W49",
+    "why": "reported by PricingSaaS"
+   },
+   "kind": "promo",
+   "why": "New 40% off first-year offer with code VISITO26 on yearly billing, replacing the 'Save 2 months' note; list prices unchanged.",
+   "detail": "line",
+   "record": null,
+   "promo": {
+    "kind": "new",
+    "text": "40% off the first year on yearly plans with code VISITO26 (Starter $9/mo shows $5.40/mo)"
+   }
+  },
+  {
+   "report_id": "virtuosity:2026-W49",
+   "company": "virtuosity",
+   "new_company": null,
+   "kind": "promo",
+   "why": "Cyber sale: 20% off new subscriptions with code CYBER26 through Dec 4 (PLAXIS 2D Advanced $5,560 to $4,448).",
+   "detail": "line",
+   "record": null,
+   "promo": {
+    "kind": "new",
+    "text": "20% off new subscriptions with code CYBER26 through Dec 4 (PLAXIS 2D Advanced $5,560 → $4,448)"
+   }
+  },
+  {
+   "report_id": "viktor:2026-W49",
+   "company": "viktor",
+   "new_company": null,
+   "kind": "trial",
+   "why": "'No credit card required' guarantee for the free trial was removed; some accounts now confirm a card with a $1 check. Trial terms only, no price change.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "veroscribe:2026-W49",
+   "company": "vero-scribe",
+   "new_company": null,
+   "kind": "duplicate",
+   "why": "Our own capture already recorded vero-scribe-2026w49: Enterprise replaced by a $99 per seat Team plan.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "verblio:2026-W49",
+   "company": null,
+   "new_company": {
+    "name": "Verblio",
+    "category": "Marketing & Content",
+    "segment": "B2B",
+    "pricing_urls": [],
+    "domains": [],
+    "source_url": "https://pricingsaas.com/companies/verblio/diffs/2026W49",
+    "why": "reported by PricingSaaS"
+   },
+   "kind": "limit_change",
+   "why": "The volume at which Verblio sends customers to sales dropped from 50 or more articles a month to 25 or more.",
+   "detail": "line",
+   "record": {
+    "group": "up",
+    "delta": "50 → 25 articles",
+    "short": "Verblio now points customers to sales from 25 articles a month, down from 50 or more.",
+    "pattern": "Limits tighten",
+    "seg": "B2B",
+    "ai": false,
+    "planLevel": "enterprise",
+    "reach": 1
+   },
+   "promo": null
+  },
+  {
+   "report_id": "veeqo:2026-W49",
+   "company": "veeqo",
+   "new_company": null,
+   "kind": "price_cut",
+   "why": "High Volume plan starting price fell from $350/month to $239/month (−32%); tiered AI allowances were also added.",
+   "detail": "line",
+   "record": {
+    "group": "down",
+    "delta": "−32%",
+    "short": "High Volume plan starting price drops from $350/month to $239/month.",
+    "pattern": "Price cut",
+    "seg": "B2B",
+    "ai": false,
+    "planLevel": "top",
+    "reach": 1
+   },
+   "promo": null
+  },
+  {
+   "report_id": "veelapp:2026-W49",
+   "company": "veelapp",
+   "new_company": null,
+   "kind": "promo",
+   "why": "25% holiday promo for new sign-ups (Launchpad $499 to $374.25, Pro $999 to $749.25, Elite $2,499 to $1,874.25); list prices still shown. Veel has run and pulled this promo repeatedly.",
+   "detail": "line",
+   "record": null,
+   "promo": {
+    "kind": "new",
+    "text": "25% off all plans for new sign-ups: Launchpad $499 → $374.25, Pro $999 → $749.25, Elite $2,499 → $1,874.25 per month"
+   }
+  },
+  {
+   "report_id": "upstage.api:2026-W49",
+   "company": "upstage",
+   "new_company": null,
+   "kind": "promo",
+   "why": "New Solar Mini 4.5 Preview model listed at 90% off until 2026-12-03, and a Solar Pro 4 Contributor option at 70% off ($0.09 input / $0.36 output per 1M tokens); a promo change on a model list.",
+   "detail": "line",
+   "record": null,
+   "promo": {
+    "kind": "changed",
+    "text": "Solar Mini 4.5 Preview at 90% off until 2026-12-03; Solar Pro 4 Contributor option at 70% off ($0.09 input / $0.36 output per 1M tokens)"
+   }
+  },
+  {
+   "report_id": "ukko:2026-W49",
+   "company": "ukko-fi",
+   "new_company": null,
+   "kind": "promo",
+   "why": "Black Week offer waives the monthly fee for 12 months on the Y-tunnuksella plan with code BW26 (register by 29.11.2026); a YEL insurance item was also added to the no-business-ID plan's included list.",
+   "detail": "line",
+   "record": null,
+   "promo": {
+    "kind": "new",
+    "text": "Black Week: monthly fee waived for the first 12 months on the Y-tunnuksella plan with code BW26, register by 29.11.2026"
+   }
+  },
+  {
+   "report_id": "tyms:2026-W49",
+   "company": "tyms",
+   "new_company": null,
+   "kind": "plan_change",
+   "why": "A free forever plan (100 transactions/month) was added while the Done for you plan and the monthly, 6-month, annual and 3-year billing discount tiers were removed.",
+   "detail": "line",
+   "record": {
+    "group": "pack",
+    "delta": "Plan restructure",
+    "short": "A free forever plan (100 transactions/month) is added, while the Done for you plan and the monthly, 6-month, annual and 3-year billing discount tiers are removed.",
+    "pattern": "Free plans as funnels",
+    "seg": "B2B",
+    "ai": false,
+    "planLevel": "all",
+    "reach": 2
+   },
+   "promo": null
+  },
+  {
+   "report_id": "tryriot:2026-W49",
+   "company": null,
+   "new_company": {
+    "name": "Riot",
+    "category": "Cybersecurity & Identity Management",
+    "segment": "B2B",
+    "pricing_urls": [],
+    "domains": [],
+    "source_url": "https://pricingsaas.com/companies/tryriot/diffs/2026W49",
+    "why": "reported by PricingSaaS"
+   },
+   "kind": "plan_change",
+   "why": "Per-employee pricing of $6.89/mo was replaced by a flat Essentials plan at $229/mo for up to 50 employees, plus a sales-assisted Pro plan.",
+   "detail": "line",
+   "record": {
+    "group": "pack",
+    "delta": "Per-seat → flat",
+    "short": "Per-employee pricing of $6.89/mo is replaced by a flat Essentials plan at $229/mo for up to 50 employees, plus a sales-assisted Pro plan.",
+    "pattern": "Billing terms",
+    "seg": "B2B",
+    "ai": false,
+    "planLevel": "all",
+    "reach": 3
+   },
+   "promo": null
+  },
+  {
+   "report_id": "trustpilot:2026-W49",
+   "company": "trustpilot",
+   "new_company": null,
+   "kind": "limit_change",
+   "why": "Domain-count bullets ('Up to 3 domains', 'Unlimited domains') and the 'Each domain priced separately' footnote were removed from the Plus, Premium and Enterprise plans.",
+   "detail": "line",
+   "record": {
+    "group": "pack",
+    "delta": "Domain limits hidden",
+    "short": "Plus no longer says 'Up to 3 domains', Premium and Enterprise no longer say 'Unlimited domains', and the 'Each domain priced separately' footnote is gone.",
+    "pattern": "Rename & reposition",
+    "seg": "B2B",
+    "ai": false,
+    "planLevel": "mid",
+    "reach": 2
+   },
+   "promo": null
+  },
+  {
+   "report_id": "trustandwill:2026-W49",
+   "company": "trust-will",
+   "new_company": null,
+   "kind": "price_increase",
+   "why": "The Complex Needs attorney referral price rose from $1,499 to $2,500 (+67%).",
+   "detail": "line",
+   "record": {
+    "group": "up",
+    "delta": "+67%",
+    "short": "The Complex Needs attorney referral price rises from $1,499 to $2,500.",
+    "pattern": "Price increase",
+    "seg": "B2C",
+    "ai": false,
+    "planLevel": "add-on",
+    "reach": 1
+   },
+   "promo": null
+  },
+  {
+   "report_id": "triplewhale:2026-W49",
+   "company": null,
+   "new_company": {
+    "name": "Triple Whale",
+    "category": "Data & Analytics",
+    "segment": "B2B",
+    "pricing_urls": [
+     "https://www.triplewhale.com/pricing"
+    ],
+    "domains": [
+     "triplewhale.com"
+    ],
+    "source_url": "https://pricingsaas.com/companies/triplewhale/diffs/2026W49",
+    "why": "reported by PricingSaaS"
+   },
+   "kind": "new_feature",
+   "why": "A Creative Mode power-up (AI image and video ad generation in Moby) was added, included on Automate and Enterprise and a paid add-on elsewhere; no existing price changed.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "tray:2026-W49",
+   "company": "tray-ai",
+   "new_company": null,
+   "kind": "plan_change",
+   "why": "Pricing restructured: new Free plan, Pro at $500/mo and Team from $2,000/mo (previously quote-only), $50/mo Helix entry offer removed, Team workspaces cut from 20 to 10.",
+   "detail": "line",
+   "record": {
+    "group": "pack",
+    "delta": "New Free, Pro, Team",
+    "short": "Tray.ai adds a Free plan ($0, $100 starter credit) and lists Pro at $500/mo and Team from $2,000/mo, while the $50/mo Helix entry offer goes and Team workspaces fall from 20 to 10.",
+    "pattern": "New tier",
+    "seg": "B2B",
+    "ai": false,
+    "planLevel": "all",
+    "reach": 3
+   },
+   "promo": null
+  },
+  {
+   "report_id": "tradingview.page1:2026-W49",
+   "company": "tradingview",
+   "new_company": null,
+   "kind": "promo",
+   "why": "Cyber Monday promotion of up to 80% off plus 1 free month; unlimited drawings and AI alert allowances (50/100/200/500 by tier) were also listed on plan cards, which are secondary to the promo.",
+   "detail": "line",
+   "record": null,
+   "promo": {
+    "kind": "new",
+    "text": "Cyber Monday: up to 80% off plus 1 free month"
+   }
+  },
+  {
+   "report_id": "traceup:2026-W49",
+   "company": null,
+   "new_company": {
+    "name": "Trace",
+    "category": "AI & Machine Learning",
+    "segment": "Both",
+    "pricing_urls": [],
+    "domains": [],
+    "source_url": "https://pricingsaas.com/companies/traceup/diffs/2026W49",
+    "why": "reported by PricingSaaS"
+   },
+   "kind": "plan_change",
+   "why": "Basic and Pro tiers merged into Family ($25/mo annual, $35 monthly) and Team ($150/mo annual, $249 monthly, up to 20 families), with all features on every plan.",
+   "detail": "line",
+   "record": {
+    "group": "pack",
+    "delta": "Basic/Pro merged",
+    "short": "Basic ($15/mo) and Pro tiers merge into Family at $25/mo annual ($35 monthly) and Team at $150/mo annual ($249 monthly, up to 20 families), with every feature on every plan.",
+    "pattern": "Tier consolidation",
+    "seg": "Both",
+    "ai": false,
+    "planLevel": "all",
+    "reach": 3
+   },
+   "promo": null
+  },
+  {
+   "report_id": "torre:2026-W49",
+   "company": null,
+   "new_company": {
+    "name": "Torre",
+    "category": "Workforce Management",
+    "segment": "B2B",
+    "pricing_urls": [],
+    "domains": [],
+    "source_url": "https://pricingsaas.com/companies/torre/diffs/2026W49",
+    "why": "reported by PricingSaaS"
+   },
+   "kind": "new_feature",
+   "why": "A new Torre Sourcing product for reaching passive candidates was added at $0.40 per contact info; existing prices unchanged.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "topazlabs:2026-W49",
+   "company": "topaz-labs",
+   "new_company": null,
+   "kind": "promo",
+   "why": "Black Friday daily deal: Topaz for Web Pro $59/mo to $19/mo ($599/yr to $199/yr); an unpriced Enterprise plan card was also added.",
+   "detail": "line",
+   "record": null,
+   "promo": {
+    "kind": "new",
+    "text": "Black Friday daily deal: Topaz for Web Pro $59/mo → $19/mo ($599/yr → $199/yr)"
+   }
+  },
+  {
+   "report_id": "together:2026-W49#4",
+   "company": "together-ai",
+   "new_company": null,
+   "kind": "duplicate",
+   "why": "This weekly roll-up repeats changes already recorded: GPU H100 $1.99 to $2.00 and H200 $2.99 to $3.00 (together-ai-2026w49), the Qwen4 Max promo end, and a new Fast model row.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "timetics:2026-W49",
+   "company": "timetics",
+   "new_company": null,
+   "kind": "new_feature",
+   "why": "Razorpay was added as a supported payment gateway alongside Stripe, PayPal and bKash; no price changed.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "timechimp:2026-W49",
+   "company": null,
+   "new_company": {
+    "name": "TimeChimp",
+    "category": "Workforce Management",
+    "segment": "B2B",
+    "pricing_urls": [],
+    "domains": [],
+    "source_url": "https://pricingsaas.com/companies/timechimp/diffs/2026W49",
+    "why": "reported by PricingSaaS"
+   },
+   "kind": "trial",
+   "why": "The sign-up button now says the free trial lasts 14 days; before it only said 'Try TimeChimp for free now'. No price or limit changed.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "thinkingmachineslab:2026-W49",
+   "company": "thinking-machines-lab",
+   "new_company": null,
+   "kind": "new_feature",
+   "why": "A free Inkling 2 Mini model ($0.00, 64K context) was added to the price list and vision was added to some models; no existing price changed.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "thinkific:2026-W49",
+   "company": "thinkific",
+   "new_company": null,
+   "kind": "support",
+   "why": "Expand plan no longer lists 'Dedicated launch support' (specialist help to plan, build and launch); it is a service, and no price or limit changed.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "theysaid:2026-W49",
+   "company": "theysaid",
+   "new_company": null,
+   "kind": "free_plan",
+   "why": "The Free plan no longer lists 50 AI surveys per month or panel recruiting for an extra fee, and the FAQ now says panel access is Enterprise-only.",
+   "detail": "line",
+   "record": {
+    "group": "up",
+    "delta": "−50 AI surveys",
+    "short": "The Free plan no longer lists 50 AI surveys per month or panel recruiting for an extra fee; panel access is now described as Enterprise-only.",
+    "pattern": "Limits tighten",
+    "seg": "B2B",
+    "ai": true,
+    "planLevel": "free",
+    "reach": 2
+   },
+   "promo": null
+  },
+  {
+   "report_id": "therundown:2026-W49",
+   "company": "therundown",
+   "new_company": null,
+   "kind": "wording",
+   "why": "Starter, Pro and Ultra taglines were reworded to highlight live odds and +EV lines; prices unchanged.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "thebrief:2026-W49",
+   "company": null,
+   "new_company": {
+    "name": "The Brief",
+    "category": "Marketing & Content",
+    "segment": "Both",
+    "pricing_urls": [],
+    "domains": [],
+    "source_url": "https://pricingsaas.com/companies/thebrief/diffs/2026W49",
+    "why": "reported by PricingSaaS"
+   },
+   "kind": "new_feature",
+   "why": "Catalogs were added to Pro (3 catalogs) and Ultra (5 catalogs); a new capability, with no existing price or limit changed.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "termly:2026-W49",
+   "company": "termly",
+   "new_company": null,
+   "kind": "promo",
+   "why": "The Black Friday 50% coupon is now limited to new customers on their first purchase.",
+   "detail": "line",
+   "record": null,
+   "promo": {
+    "kind": "changed",
+    "text": "Black Friday 50% coupon now limited to new customers on their first purchase only"
+   }
+  },
+  {
+   "report_id": "templafy:2026-W49",
+   "company": "templafy",
+   "new_company": null,
+   "kind": "duplicate",
+   "why": "Our capture already recorded templafy-2026w49: Free grows to 25 seats and Team ($40) becomes Business; the trial and starter-pack removals are part of the same restructure.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "techsmith:2026-W49",
+   "company": "techsmith",
+   "new_company": null,
+   "kind": "new_feature",
+   "why": "Camtasia Pro gains a Generate videos from screenshots AI feature; no existing price changed.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "taxdome:2026-W49",
+   "company": "taxdome",
+   "new_company": null,
+   "kind": "support",
+   "why": "The $249 Premium support add-on is reworded: sessions and ticket-reply promise replaced by phone, Slack and WhatsApp support; price unchanged.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "taskade:2026-W49",
+   "company": "taskade",
+   "new_company": null,
+   "kind": "limit_change",
+   "why": "Monthly AI credits rise on Max from 400K to 600K and on Enterprise from 1.1M to 1.5M; a 30% Cyber Monday banner appeared in the same capture.",
+   "detail": "line",
+   "record": {
+    "group": "down",
+    "delta": "400K → 600K",
+    "short": "Taskade raises monthly AI credits on Max from 400K to 600K and on Enterprise from 1.1M to 1.5M.",
+    "pattern": "Limits loosen",
+    "seg": "Both",
+    "ai": true,
+    "planLevel": "top",
+    "reach": 1
+   },
+   "promo": null
+  },
+  {
+   "report_id": "talentlms:2026-W49",
+   "company": null,
+   "new_company": {
+    "name": "TalentLMS",
+    "category": "Workforce Management",
+    "segment": "B2B",
+    "pricing_urls": [],
+    "domains": [],
+    "source_url": "https://pricingsaas.com/companies/talentlms/diffs/2026W49",
+    "why": "reported by PricingSaaS"
+   },
+   "kind": "promo",
+   "why": "Black Friday offer: 30% off the first year when TalentLMS is bought together with TalentHR.",
+   "detail": "line",
+   "record": null,
+   "promo": {
+    "kind": "new",
+    "text": "30% off the first year when buying TalentLMS and TalentHR together (Black Friday)"
+   }
+  },
+  {
+   "report_id": "synthesia:2026-W49#3",
+   "company": "synthesia",
+   "new_company": null,
+   "kind": "promo",
+   "why": "Black Friday promo on Pro deepened: yearly effective price $59/mo to $44/mo, Save 34% to Save 51%; not covered by existing records.",
+   "detail": "card",
+   "record": null,
+   "promo": {
+    "kind": "changed",
+    "text": "Black Friday: Pro at $44/mo billed yearly, Save 51% (was $59/mo, Save 34%)"
+   }
+  },
+  {
+   "report_id": "synder:2026-W49",
+   "company": "synder",
+   "new_company": null,
+   "kind": "promo",
+   "why": "New Black Friday banner: up to 40% off yearly plans.",
+   "detail": "line",
+   "record": null,
+   "promo": {
+    "kind": "new",
+    "text": "Black Friday: up to 40% off yearly plans"
+   }
+  },
+  {
+   "report_id": "surfshark:2026-W49",
+   "company": "surfshark",
+   "new_company": null,
+   "kind": "promo",
+   "why": "Black Friday promo pricing deepened: Starter $2.49 to $1.99/mo, One $2.49 to $2.29/mo; list prices otherwise unchanged.",
+   "detail": "line",
+   "record": null,
+   "promo": {
+    "kind": "changed",
+    "text": "Black Friday: Starter $1.99/mo (was $2.49), One $2.29/mo (was $2.49)"
+   }
+  },
+  {
+   "report_id": "surferseo:2026-W49",
+   "company": "surferseo",
+   "new_company": null,
+   "kind": "promo",
+   "why": "Cyber Week promo: 30% off annual plans for the first year, regular prices shown struck through.",
+   "detail": "line",
+   "record": null,
+   "promo": {
+    "kind": "new",
+    "text": "Cyber Week: 30% off annual plans for the first year (Pro $152.88/mo, was $182)"
+   }
+  },
+  {
+   "report_id": "sunsama:2026-W49",
+   "company": null,
+   "new_company": {
+    "name": "Sunsama",
+    "category": "Collaboration & Productivity",
+    "segment": "Both",
+    "pricing_urls": [],
+    "domains": [],
+    "source_url": "https://pricingsaas.com/companies/sunsama/diffs/2026W49",
+    "why": "reported by PricingSaaS"
+   },
+   "kind": "promo",
+   "why": "Black Friday banner: 20% off annual, ends Nov 30; the no-fake-sales section was removed.",
+   "detail": "line",
+   "record": null,
+   "promo": {
+    "kind": "new",
+    "text": "Black Friday: 20% off annual plans, ends 30 Nov"
+   }
+  },
+  {
+   "report_id": "suno:2026-W49#2",
+   "company": "suno",
+   "new_company": null,
+   "kind": "promo",
+   "why": "Black Friday sale: extra 30% off annual plans for the first year (Pro $8 to $5.60/mo); the existing W48 record is the Platinum launch, a different change.",
+   "detail": "line",
+   "record": null,
+   "promo": {
+    "kind": "new",
+    "text": "Black Friday: extra 30% off annual plans, first year (Pro $5.60/mo, was $8)"
+   }
+  },
+  {
+   "report_id": "split:2026-W49",
+   "company": null,
+   "new_company": {
+    "name": "Split Software",
+    "category": "Software Development & Testing",
+    "segment": "B2B",
+    "pricing_urls": [],
+    "domains": [],
+    "source_url": "https://pricingsaas.com/companies/split/diffs/2026W49",
+    "why": "reported by PricingSaaS"
+   },
+   "kind": "plan_change",
+   "why": "Essentials plan removed; page now shows unit-based Free and Enterprise tiers.",
+   "detail": "line",
+   "record": {
+    "group": "pack",
+    "delta": "Essentials removed",
+    "short": "Split removes its Essentials plan and now lists Free ($0, 25 users, 1,000 units/mo) and Enterprise (custom units, unlimited users).",
+    "pattern": "Tier consolidation",
+    "seg": "B2B",
+    "ai": false,
+    "planLevel": "all",
+    "reach": 2
+   },
+   "promo": null
+  },
+  {
+   "report_id": "spacelift:2026-W49",
+   "company": "spacelift",
+   "new_company": null,
+   "kind": "wording",
+   "why": "Enterprise option renamed from Dedicated environment to Single Tenant; no price or allowance changed.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "smoothstay:2026-W49",
+   "company": "smoothstay",
+   "new_company": null,
+   "kind": "new_feature",
+   "why": "Team Management, guidebook and integration features added; prices unchanged.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "smarthr:2026-W49",
+   "company": "smarthr",
+   "new_company": null,
+   "kind": "wording",
+   "why": "ID management option description reworded; no number, plan or placement change.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "smartchat:2026-W49",
+   "company": null,
+   "new_company": {
+    "name": "SmartChat",
+    "category": "AI & Machine Learning",
+    "segment": "B2B",
+    "pricing_urls": [],
+    "domains": [],
+    "source_url": "https://pricingsaas.com/companies/smartchat/diffs/2026W49",
+    "why": "reported by PricingSaaS"
+   },
+   "kind": "price_increase",
+   "why": "Business $79 to $159/mo and Advance $159 to $239/mo; Enterprise now shown from $319/mo.",
+   "detail": "line",
+   "record": {
+    "group": "up",
+    "delta": "$79 → $159",
+    "short": "SmartChat raises Business from $79 to $159/mo and Advance from $159 to $239/mo (billed yearly), and now shows Enterprise from $319/mo.",
+    "pattern": "Price increase",
+    "seg": "B2B",
+    "ai": true,
+    "planLevel": "mid",
+    "reach": 3
+   },
+   "promo": null
+  },
+  {
+   "report_id": "slack:2026-W49#2",
+   "company": "slack",
+   "new_company": null,
+   "kind": "price_reveal",
+   "why": "PricingSaaS shows no W49 change; its latest entries are the Enterprise+ $45 price reveal (Nov 14 and Nov 28), a price shown for the first time.",
+   "detail": "card",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "sketch:2026-W49",
+   "company": "sketch",
+   "new_company": null,
+   "kind": "promo",
+   "why": "Site-wide Black Friday promotion: 25% off until 30 November; list prices unchanged.",
+   "detail": "line",
+   "record": null,
+   "promo": {
+    "kind": "new",
+    "text": "Black Friday: 25% off Sketch until 30 Nov"
+   }
+  },
+  {
+   "report_id": "singlestore:2026-W49",
+   "company": "singlestore",
+   "new_company": null,
+   "kind": "feature_move",
+   "why": "SingleStore Kai removed from the Helios Cloud feature comparison table; unclear whether the feature itself is gone, so kept.",
+   "detail": "line",
+   "record": {
+    "group": "up",
+    "delta": "Kai™ removed",
+    "short": "SingleStore Kai™ no longer appears in the Helios Cloud feature comparison table (Developer tools + connectors section).",
+    "pattern": "Limits tighten",
+    "seg": "B2B",
+    "ai": false,
+    "planLevel": "all",
+    "reach": 1
+   },
+   "promo": null
+  },
+  {
+   "report_id": "signoz:2026-W49",
+   "company": null,
+   "new_company": {
+    "name": "SigNoz",
+    "category": "Cloud & DevOps",
+    "segment": "B2B",
+    "pricing_urls": [],
+    "domains": [],
+    "source_url": "https://pricingsaas.com/companies/signoz/diffs/2026W49",
+    "why": "reported by PricingSaaS"
+   },
+   "kind": "feature_move",
+   "why": "Fine-grained RBAC now on Teams (was Enterprise-only Beta); Multi-tenancy row removed from the comparison table.",
+   "detail": "line",
+   "record": {
+    "group": "pack",
+    "delta": "RBAC → Teams",
+    "short": "SigNoz now includes fine-grained RBAC on Teams (previously Enterprise-only Beta) and drops the Multi-tenancy row from the Enterprise comparison table.",
+    "pattern": "Bundling",
+    "seg": "B2B",
+    "ai": false,
+    "planLevel": "mid",
+    "reach": 1
+   },
+   "promo": null
+  },
+  {
+   "report_id": "settle:2026-W49",
+   "company": "settle",
+   "new_company": null,
+   "kind": "new_feature",
+   "why": "API & MCP listed on the free Launch plan; no existing price or limit changed.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "seedance:2026-W49",
+   "company": "seedance",
+   "new_company": null,
+   "kind": "limit_change",
+   "why": "Nano Banana Pro 1K generation cost cut from 5 credits to 2; generations per Mini/Standard/Plus plan rise from 80/320/960 to 200/800/2,400.",
+   "detail": "line",
+   "record": {
+    "group": "down",
+    "delta": "5 → 2 credits",
+    "short": "Seedance cuts the Nano Banana Pro 1K generation cost from 5 credits to 2, lifting generations on Mini/Standard/Plus from 80/320/960 to 200/800/2,400.",
+    "pattern": "Limits loosen",
+    "seg": "B2C",
+    "ai": true,
+    "planLevel": "all",
+    "reach": 2
+   },
+   "promo": null
+  },
+  {
+   "report_id": "scribe:2026-W49",
+   "company": "scribe",
+   "new_company": null,
+   "kind": "price_cut",
+   "why": "Yearly toggle badge goes from Save 20% to Save 25%+; list prices unchanged; existing W48 record is an unrelated free-plan limit.",
+   "detail": "card",
+   "record": {
+    "group": "down",
+    "delta": "20% → 25%+",
+    "short": "Scribe raises the yearly-billing discount badge from Save 20% to Save 25%+.",
+    "pattern": "Billing terms",
+    "seg": "B2B",
+    "ai": false,
+    "planLevel": "all",
+    "reach": 3,
+    "plan": "Paid plans, yearly billing",
+    "deltaSub": "yearly billing discount badge",
+    "headline": "Scribe’s yearly toggle now advertises a larger annual discount, Save 25%+ instead of Save 20%.",
+    "rows": [
+     [
+      "Yearly discount badge",
+      "Save 20%",
+      "Save 25%+"
+     ]
+    ],
+    "who": "Customers choosing yearly billing on paid plans.",
+    "stated": null,
+    "statedUrl": null,
+    "read": "A deeper annual incentive suggests Scribe is pushing customers toward yearly commitments. It may be seasonal.",
+    "caveat": "Only the badge text changed on the captured page; monthly list prices were not reported as changed, and this may be a temporary promotion.",
+    "model": "Seat",
+    "modelBefore": "Seat",
+    "modelAfter": "Seat",
+    "appliesTo": "unknown",
+    "magnitude": null
+   },
+   "promo": null
+  },
+  {
+   "report_id": "salesforge:2026-W49",
+   "company": "salesforge",
+   "new_company": null,
+   "kind": "limit_change",
+   "why": "Active Contacts in Sequence raised to Unlimited on two plans (from 1,000 and 10,000).",
+   "detail": "line",
+   "record": {
+    "group": "down",
+    "delta": "→ Unlimited",
+    "short": "Salesforge makes Active Contacts in Sequence unlimited on two plans, up from 1,000 and 10,000.",
+    "pattern": "Limits loosen",
+    "seg": "B2B",
+    "ai": false,
+    "planLevel": "mid",
+    "reach": 2
+   },
+   "promo": null
+  },
+  {
+   "report_id": "runpod:2026-W49",
+   "company": "runpod",
+   "new_company": null,
+   "kind": "duplicate",
+   "why": "Existing record runpod-2026w49 already covers the B300 and B200 Pod and Serverless rate rises.",
+   "detail": "card",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "roller:2026-W49",
+   "company": null,
+   "new_company": {
+    "name": "ROLLER",
+    "category": "Business Operations",
+    "segment": "B2B",
+    "pricing_urls": [],
+    "domains": [],
+    "source_url": "https://pricingsaas.com/companies/roller/diffs/2026W49",
+    "why": "reported by PricingSaaS"
+   },
+   "kind": "trial",
+   "why": "The 14-day free trial FAQ entry was removed from the pricing page.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "revolut:2026-W49",
+   "company": null,
+   "new_company": {
+    "name": "Revolut",
+    "category": "Finance & Accounting",
+    "segment": "B2C",
+    "pricing_urls": [],
+    "domains": [],
+    "source_url": "https://pricingsaas.com/companies/revolut/diffs/2026W49",
+    "why": "reported by PricingSaaS"
+   },
+   "kind": "wording",
+   "why": "Premium marketing claim of annual benefit value changed from kr 27,250 to kr 26,000; no price, allowance or plan changed.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "rentredi:2026-W49",
+   "company": null,
+   "new_company": {
+    "name": "RentRedi",
+    "category": "Business Operations",
+    "segment": "B2B",
+    "pricing_urls": [],
+    "domains": [],
+    "source_url": "https://pricingsaas.com/companies/rentredi/diffs/2026W49",
+    "why": "reported by PricingSaaS"
+   },
+   "kind": "promo",
+   "why": "Cyber Monday banner: $50 off the annual plan for a limited time.",
+   "detail": "line",
+   "record": null,
+   "promo": {
+    "kind": "new",
+    "text": "Cyber Monday: $50 off the annual plan"
+   }
+  },
+  {
+   "report_id": "regpack:2026-W49",
+   "company": "regpack",
+   "new_company": null,
+   "kind": "price_reveal",
+   "why": "Plans renamed and prices shown for the first time (Growing $400/mo, Expanding $600/mo); feature checklists dropped from the cards.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "recordedfuture:2026-W49",
+   "company": "recorded-future",
+   "new_company": null,
+   "kind": "new_feature",
+   "why": "Four new Cyber Operations capabilities marked NEW on Professional and Elite; no price changed.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "readme:2026-W49",
+   "company": "readme",
+   "new_company": null,
+   "kind": "duplicate",
+   "why": "Existing record readme-2026w49 already covers the Ask AI $150/mo add-on removal; the other additions are new features.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "range:2026-W49",
+   "company": "range",
+   "new_company": null,
+   "kind": "new_feature",
+   "why": "Titanium adds access to alternative investments; no existing price changed.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "radar:2026-W49",
+   "company": "radar",
+   "new_company": null,
+   "kind": "wording",
+   "why": "Fraud prevention product retitled; pricing unchanged.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "quali:2026-W49",
+   "company": null,
+   "new_company": {
+    "name": "Quali",
+    "category": "Cloud & DevOps",
+    "segment": "B2B",
+    "pricing_urls": [],
+    "domains": [],
+    "source_url": "https://pricingsaas.com/companies/quali/diffs/2026W49",
+    "why": "reported by PricingSaaS"
+   },
+   "kind": "free_plan",
+   "why": "Self-serve Free Version of Torque signup and its FAQ entry removed.",
+   "detail": "line",
+   "record": {
+    "group": "up",
+    "delta": "Free tier removed",
+    "short": "Quali removes the self-serve Free Version of Torque signup and its FAQ entry from the pricing page; Pro ($19/environment) is unchanged.",
+    "pattern": "Free plans as funnels",
+    "seg": "B2B",
+    "ai": false,
+    "planLevel": "free",
+    "reach": 2
+   },
+   "promo": null
+  },
+  {
+   "report_id": "qodo:2026-W49",
+   "company": "qodo",
+   "new_company": null,
+   "kind": "limit_change",
+   "why": "Pro Team entry pack estimate rises from ~14 reviews/month to ~19 PR reviews for 2,000 credits; pack prices $30/$60/$240 now shown directly.",
+   "detail": "line",
+   "record": {
+    "group": "down",
+    "delta": "~14 → ~19 reviews",
+    "short": "Qodo raises the Pro Team entry pack estimate from ~14 reviews/month to ~19 PR reviews for 2,000 credits, now shown with $30/$60/$240 pack prices.",
+    "pattern": "Limits loosen",
+    "seg": "B2B",
+    "ai": true,
+    "planLevel": "entry",
+    "reach": 2
+   },
+   "promo": null
+  },
+  {
+   "report_id": "qawolf:2026-W49",
+   "company": null,
+   "new_company": {
+    "name": "QA Wolf",
+    "category": "Software Development & Testing",
+    "segment": "B2B",
+    "pricing_urls": [],
+    "domains": [],
+    "source_url": "https://pricingsaas.com/companies/qawolf/diffs/2026W49",
+    "why": "reported by PricingSaaS"
+   },
+   "kind": "metering",
+   "why": "Per-run pricing ($1 web, $2 mobile/desktop) replaced by credit plans Pup $50/mo and Pack $150/mo.",
+   "detail": "line",
+   "record": {
+    "group": "pack",
+    "delta": "Per run → credits",
+    "short": "QA Wolf replaces per-run pricing ($1 web, $2 mobile/desktop) with credit plans: Pup $50/mo (250 credits) and Pack $150/mo (1,500 credits), plus custom Enterprise.",
+    "pattern": "New billing units",
+    "seg": "B2B",
+    "ai": false,
+    "planLevel": "all",
+    "reach": 3
+   },
+   "promo": null
+  },
+  {
+   "report_id": "profit:2026-W49",
+   "company": "profit-co",
+   "new_company": null,
+   "kind": "price_reveal",
+   "why": "Prices shown for the first time: Essentials $12/user/mo and paid modules, replacing hidden bundled pricing; AI Agents listed in every plan.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "pressable:2026-W49",
+   "company": "pressable",
+   "new_company": null,
+   "kind": "promo",
+   "why": "Holiday banner adds 20% off first year of annual Signature 1-4 plans (code YEAREND20) and drops the Nov 30 end date.",
+   "detail": "line",
+   "record": null,
+   "promo": {
+    "kind": "changed",
+    "text": "20% off first year of annual Signature 1-4 plans with code YEAREND20; Nov 30 end date removed"
+   }
+  },
+  {
+   "report_id": "preset:2026-W49",
+   "company": null,
+   "new_company": {
+    "name": "Preset",
+    "category": "Data & Analytics",
+    "segment": "B2B",
+    "pricing_urls": [],
+    "domains": [],
+    "source_url": "https://pricingsaas.com/companies/preset/diffs/2026W49",
+    "why": "reported by PricingSaaS"
+   },
+   "kind": "new_feature",
+   "why": "Chart types grow from 40+ to 50+ and the Enterprise SLA line gets a 99.0% uptime target; no price or allowance changed.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "predictleads:2026-W49",
+   "company": "predictleads",
+   "new_company": null,
+   "kind": "limit_change",
+   "why": "Top-up pricing becomes a 7-tier table with a new explicit $10 minimum; the $0.04 to $0.0025 rate range is unchanged.",
+   "detail": "line",
+   "record": {
+    "group": "up",
+    "delta": "$10 minimum",
+    "short": "PredictLeads top-up pricing now lists seven tiers, from $0.04 at $10–$149 down to $0.0025 at $10,000+, with an explicit $10 minimum top-up.",
+    "pattern": "Minimums",
+    "seg": "B2B",
+    "ai": false,
+    "planLevel": "all",
+    "reach": 2
+   },
+   "promo": null
+  },
+  {
+   "report_id": "pluralsight.teams:2026-W49",
+   "company": null,
+   "new_company": {
+    "name": "Pluralsight",
+    "category": "Workforce Management",
+    "segment": "B2B",
+    "pricing_urls": [],
+    "domains": [],
+    "source_url": "https://pricingsaas.com/companies/pluralsight.teams/diffs/2026W49",
+    "why": "reported by PricingSaaS"
+   },
+   "kind": "promo",
+   "why": "Black Friday offer: 30% off the first year of new yearly Teams subscriptions, ends Dec 6, 2026; list price $47 unchanged.",
+   "detail": "line",
+   "record": null,
+   "promo": {
+    "kind": "new",
+    "text": "Black Friday: 30% off first year of yearly Teams plans, ends 6 Dec"
+   }
+  },
+  {
+   "report_id": "plerdy:2026-W49",
+   "company": "plerdy",
+   "new_company": null,
+   "kind": "promo",
+   "why": "Black Friday promotion added: 50% off any plan, with Scale annual going from $504 to $252 a year if paid by December 1.",
+   "detail": "line",
+   "record": null,
+   "promo": {
+    "kind": "new",
+    "text": "Black Friday: 50% off any plan, Scale annual $504 → $252/year, pay by December 1"
+   }
+  },
+  {
+   "report_id": "plaky:2026-W49",
+   "company": "plaky",
+   "new_company": null,
+   "kind": "new_feature",
+   "why": "Plaky added a free Forms builder on every plan and a Custom forms upgrade on PRO; no existing price changed.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "pingboard:2026-W49",
+   "company": "pingboard",
+   "new_company": null,
+   "kind": "promo",
+   "why": "A new banner offers 25% off the Workleap agent until December 31, 2026; list prices unchanged.",
+   "detail": "line",
+   "record": null,
+   "promo": {
+    "kind": "new",
+    "text": "25% off the Workleap agent until December 31, 2026"
+   }
+  },
+  {
+   "report_id": "piktochart:2026-W49",
+   "company": null,
+   "new_company": {
+    "name": "Piktochart",
+    "category": "Collaboration & Productivity",
+    "segment": "Both",
+    "pricing_urls": [],
+    "domains": [],
+    "source_url": "https://pricingsaas.com/companies/piktochart/diffs/2026W49",
+    "why": "reported by PricingSaaS"
+   },
+   "kind": "promo",
+   "why": "A Black Friday banner offers 30% off plus double AI credits, ending Cyber Monday (30 Nov); plan prices unchanged.",
+   "detail": "line",
+   "record": null,
+   "promo": {
+    "kind": "new",
+    "text": "Black Friday: 30% off plus double AI credits, ends Cyber Monday (30 Nov)"
+   }
+  },
+  {
+   "report_id": "pickfu:2026-W49",
+   "company": "pickfu",
+   "new_company": null,
+   "kind": "promo",
+   "why": "Black Friday promo (Nov 20-Dec 4) gives annual signups a one-time panel credit bonus worth half the fee and raises the credit pack bonus on $1,000+ packs to a flat 20%.",
+   "detail": "line",
+   "record": null,
+   "promo": {
+    "kind": "new",
+    "text": "Black Friday until Dec 4: annual plans get a one-time credit bonus worth half the fee (Starter +100, Pro +500, Team +2,500 credits); $1,000+ credit packs get a flat 20% bonus"
+   }
+  },
+  {
+   "report_id": "piag:2026-W49",
+   "company": null,
+   "new_company": {
+    "name": "P&I AG",
+    "category": "Workforce Management",
+    "segment": "B2B",
+    "pricing_urls": [],
+    "domains": [],
+    "source_url": "https://pricingsaas.com/companies/piag/diffs/2026W49",
+    "why": "reported by PricingSaaS"
+   },
+   "kind": "plan_change",
+   "why": "The single LogaHR package from 20 EUR is split into Basis (20), Standard (30) and Premium (40) EUR per employee per month, and the HRaaS 'auf Anfrage' plan is removed.",
+   "detail": "line",
+   "record": {
+    "group": "pack",
+    "delta": "New tiers",
+    "short": "The single LogaHR package from 20 EUR becomes Basis (20), Standard (30) and Premium (40) EUR per employee per month, and the HRaaS 'auf Anfrage' plan is removed.",
+    "pattern": "Unbundling",
+    "seg": "B2B",
+    "ai": true,
+    "planLevel": "all",
+    "reach": 3
+   },
+   "promo": null
+  },
+  {
+   "report_id": "peoplehr:2026-W49",
+   "company": "peoplehr",
+   "new_company": null,
+   "kind": "promo",
+   "why": "The Black Friday Discounts banner countdown expired and now reads 'This offer has ended'.",
+   "detail": "line",
+   "record": null,
+   "promo": {
+    "kind": "ended",
+    "text": "Black Friday Discounts banner expired, now shows 'This offer has ended'"
+   }
+  },
+  {
+   "report_id": "pcloudy:2026-W49",
+   "company": null,
+   "new_company": {
+    "name": "pCloudy",
+    "category": "Software Development & Testing",
+    "segment": "B2B",
+    "pricing_urls": [],
+    "domains": [],
+    "source_url": "https://pricingsaas.com/companies/pcloudy/diffs/2026W49",
+    "why": "reported by PricingSaaS"
+   },
+   "kind": "promo",
+   "why": "A limited-time year-end offer adds an extra 20% off annual plans on top of the standing 20% annual discount, 40% in total.",
+   "detail": "line",
+   "record": null,
+   "promo": {
+    "kind": "new",
+    "text": "Year-end offer: extra 20% off annual plans on top of the standing 20%, 40% total savings"
+   }
+  },
+  {
+   "report_id": "paychex:2026-W49",
+   "company": "paychex",
+   "new_company": null,
+   "kind": "price_reveal",
+   "why": "Paychex Flex shows $65/mo plus $8 per employee again a week after it hid prices (Nov 22); this is a price shown for the first time on this capture and has flipped between hidden and listed several times in November, which looks like a test.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "paubox:2026-W49",
+   "company": "paubox",
+   "new_company": null,
+   "kind": "new_feature",
+   "why": "A $10/month security awareness training add-on was added for Plus and Premium; it is a new capability and no existing price changed.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "oxylabs:2026-W49",
+   "company": "oxylabs",
+   "new_company": null,
+   "kind": "new_feature",
+   "why": "Unlimited credit top-ups are now advertised on Starter, Basic and Flexible; no price or allowance number changed.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "otter:2026-W49#2",
+   "company": "otter-ai",
+   "new_company": null,
+   "kind": "promo",
+   "why": "Black Friday promotion: 50% off Pro and Business annual plans with promo codes (PricingSaaS first saw it Nov 24, this is the weekly roll-up of the same offer).",
+   "detail": "line",
+   "record": null,
+   "promo": {
+    "kind": "new",
+    "text": "Black Friday: 50% off Pro and Business annual plans with promo codes"
+   }
+  },
+  {
+   "report_id": "mindsdb:2026-W49#2",
+   "company": "mindsdb",
+   "new_company": null,
+   "kind": "duplicate",
+   "why": "The latest change on the page is the Jev 1.13.0 input price rising from $0 to $0.042, already recorded as mindsdb-2026w49.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "krea:2026-W49",
+   "company": "krea",
+   "new_company": null,
+   "kind": "duplicate",
+   "why": "The latest change on the page is the Basic Seedance allowance cut to 16 videos on Nov 23, already recorded as krea-2026w48.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "fireworks:2026-W49#2",
+   "company": "fireworks-ai",
+   "new_company": null,
+   "kind": "duplicate",
+   "why": "The latest change on the page is the Spot discount going from 30% to 50% and narrowing to GLM-5.3, already recorded as fireworks-ai-2026w49.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "bugherd:2026-W49",
+   "company": "bugherd",
+   "new_company": null,
+   "kind": "new_feature",
+   "why": "Session Replays & Console Logs were added to the Premium plan's feature list; no price or existing limit changed.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "browserling:2026-W49",
+   "company": null,
+   "new_company": {
+    "name": "Browserling",
+    "category": "Software Development & Testing",
+    "segment": "B2B",
+    "pricing_urls": [],
+    "domains": [],
+    "source_url": "https://pricingsaas.com/companies/browserling/diffs/2026W49",
+    "why": "reported by PricingSaaS"
+   },
+   "kind": "price_reveal",
+   "why": "A Plans & Pricing section on the homepage now shows Basic $19, Plus $39 and Pro $59 per month; prices shown for the first time.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "brevo:2026-W49",
+   "company": "brevo",
+   "new_company": null,
+   "kind": "promo",
+   "why": "Black Friday promo added: 30% off annual plans with code BREVOFRIDAY2026, and the yearly toggle now shows up to -30% instead of -10%.",
+   "detail": "line",
+   "record": null,
+   "promo": {
+    "kind": "new",
+    "text": "Black Friday: 30% off annual plans with code BREVOFRIDAY2026"
+   }
+  },
+  {
+   "report_id": "braintrust:2026-W49#2",
+   "company": "braintrust",
+   "new_company": null,
+   "kind": "metering",
+   "why": "The included monthly allowance changes from dollar-denominated Model credits ($10 Starter, $100 Pro) to Braintrust credits (10 / 100) shared with Loop and Patterns.",
+   "detail": "line",
+   "record": {
+    "group": "pack",
+    "delta": "New credit unit",
+    "short": "The included monthly allowance changes from dollar-denominated Model credits ($10 Starter, $100 Pro) to Braintrust credits (10 / 100) that Loop and Patterns also use.",
+    "pattern": "New billing units",
+    "seg": "B2B",
+    "ai": true,
+    "planLevel": "all",
+    "reach": 2
+   },
+   "promo": null
+  },
+  {
+   "report_id": "blinqx.accountancy:2026-W49",
+   "company": "blinqx",
+   "new_company": null,
+   "kind": "wording",
+   "why": "The credit table row 'Rapportage entiteit' is renamed 'Jaarrekening' at the same 1 credit; the cost cut itself is already recorded as blinqx-2026w48.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "billdu:2026-W49",
+   "company": null,
+   "new_company": {
+    "name": "Billdu",
+    "category": "Finance & Accounting",
+    "segment": "B2B",
+    "pricing_urls": [],
+    "domains": [],
+    "source_url": "https://pricingsaas.com/companies/billdu/diffs/2026W49",
+    "why": "reported by PricingSaaS"
+   },
+   "kind": "trial",
+   "why": "The pricing FAQ for the 7-day free trial no longer says no credit card is required; plans and prices are unchanged.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "baton:2026-W49",
+   "company": "baton",
+   "new_company": null,
+   "kind": "wording",
+   "why": "The Seller plan's marketing claim of vetted buyers goes from 20,000+ to 30,000+; it describes network size, not an allowance, and the $6 price is unchanged.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "baseten:2026-W49#2",
+   "company": "baseten",
+   "new_company": null,
+   "kind": "new_feature",
+   "why": "DeepSeek V4.1 Flash 1017 was added to Serverless Loops training pricing at a limited-time 20% discount; no existing price changed.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "base44:2026-W49",
+   "company": null,
+   "new_company": {
+    "name": "Base44",
+    "category": "Software Development & Testing",
+    "segment": "Both",
+    "pricing_urls": [],
+    "domains": [],
+    "source_url": "https://pricingsaas.com/companies/base44/diffs/2026W49",
+    "why": "reported by PricingSaaS"
+   },
+   "kind": "promo",
+   "why": "A Cyber Monday banner offers 30% off with code BASE30; plan prices unchanged.",
+   "detail": "line",
+   "record": null,
+   "promo": {
+    "kind": "new",
+    "text": "Cyber Monday: 30% off with code BASE30"
+   }
+  },
+  {
+   "report_id": "baremetrics:2026-W49",
+   "company": "baremetrics",
+   "new_company": null,
+   "kind": "duplicate",
+   "why": "The annual discount now reading 'up to 35%' is already part of baremetrics-2026w49.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "avalara:2026-W49",
+   "company": "avalara",
+   "new_company": null,
+   "kind": "duplicate",
+   "why": "The SST eligibility threshold rise from $50,000 to $100,000 is already recorded as avalara-2026w49; the removed liability claim is service copy, not pricing.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "attio:2026-W49#3",
+   "company": "attio",
+   "new_company": null,
+   "kind": "duplicate",
+   "why": "The Ask Attio credit increases (Free 100 → 200 up to Ultra 2,500 → 5000) are already recorded as attio-2026w49.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "atomchat:2026-W49",
+   "company": null,
+   "new_company": {
+    "name": "AtomChat",
+    "category": "AI & Machine Learning",
+    "segment": "B2B",
+    "pricing_urls": [],
+    "domains": [],
+    "source_url": "https://pricingsaas.com/companies/atomchat/diffs/2026W49",
+    "why": "reported by PricingSaaS"
+   },
+   "kind": "price_cut",
+   "why": "Profesional drops from $1,100 to $990 per month, and Enterprise goes from Custom Pricing to a public $2,400 per month.",
+   "detail": "line",
+   "record": {
+    "group": "down",
+    "delta": "−10%",
+    "short": "Profesional goes from $1,100 to $990 per month, and Enterprise moves from Custom Pricing to a listed $2,400 per month.",
+    "pattern": "Price cut",
+    "seg": "B2B",
+    "ai": false,
+    "planLevel": "mid",
+    "reach": 2
+   },
+   "promo": null
+  },
+  {
+   "report_id": "athena:2026-W49",
+   "company": null,
+   "new_company": {
+    "name": "Athena",
+    "category": "Business Operations",
+    "segment": "B2B",
+    "pricing_urls": [],
+    "domains": [],
+    "source_url": "https://pricingsaas.com/companies/athena/diffs/2026W49",
+    "why": "reported by PricingSaaS"
+   },
+   "kind": "plan_change",
+   "why": "A Tandem plan at $4,000 per month was added, sharing one full-time executive assistant between two leaders on a 12-month commitment.",
+   "detail": "line",
+   "record": {
+    "group": "pack",
+    "delta": "New tier",
+    "short": "A Tandem plan at $4,000 per month is added, sharing one full-time executive assistant between two leaders, next to Executive Assistant at $3,000.",
+    "pattern": "New tier",
+    "seg": "B2B",
+    "ai": false,
+    "planLevel": "top",
+    "reach": 1
+   },
+   "promo": null
+  },
+  {
+   "report_id": "assembla:2026-W49",
+   "company": null,
+   "new_company": {
+    "name": "Assembla",
+    "category": "Software Development & Testing",
+    "segment": "B2B",
+    "pricing_urls": [],
+    "domains": [],
+    "source_url": "https://pricingsaas.com/companies/assembla/diffs/2026W49",
+    "why": "reported by PricingSaaS"
+   },
+   "kind": "promo",
+   "why": "Black Friday promo gives 15% off every plan, monthly or annual, until December 31.",
+   "detail": "line",
+   "record": null,
+   "promo": {
+    "kind": "new",
+    "text": "Black Friday: 15% off every plan, monthly or annual, until December 31"
+   }
+  },
+  {
+   "report_id": "asodesk:2026-W49",
+   "company": null,
+   "new_company": {
+    "name": "ASOdesk",
+    "category": "Marketing & Content",
+    "segment": "B2B",
+    "pricing_urls": [],
+    "domains": [],
+    "source_url": "https://pricingsaas.com/companies/asodesk/diffs/2026W49",
+    "why": "reported by PricingSaaS"
+   },
+   "kind": "promo",
+   "why": "The welcome offer was replaced by a Black Friday sale (annual 40% off, 3-month 30% off, monthly 10% off) and Reviews Power annual replies doubled from 1,000 to 2,000 a month.",
+   "detail": "line",
+   "record": null,
+   "promo": {
+    "kind": "changed",
+    "text": "Black Friday replaces the welcome offer: annual 40% off, 3-month 30% off, monthly 10% off; Reviews Power annual replies 1,000 → 2,000 a month"
+   }
+  },
+  {
+   "report_id": "artlist:2026-W49",
+   "company": "artlist",
+   "new_company": null,
+   "kind": "promo",
+   "why": "A Holiday Sale banner doubles first-month credits (AI Starter 16,500 → 33,000) on top of the existing 40% yearly discount; list prices unchanged.",
+   "detail": "line",
+   "record": null,
+   "promo": {
+    "kind": "new",
+    "text": "Holiday Sale: double credits in the first month (AI Starter 16,500 → 33,000) plus 40% off yearly"
+   }
+  },
+  {
+   "report_id": "artisan:2026-W49",
+   "company": null,
+   "new_company": {
+    "name": "Artisan",
+    "category": "Sales & Customer Relationship Management (CRM)",
+    "segment": "B2B",
+    "pricing_urls": [],
+    "domains": [],
+    "source_url": "https://pricingsaas.com/companies/artisan/diffs/2026W49",
+    "why": "reported by PricingSaaS"
+   },
+   "kind": "plan_change",
+   "why": "Tiered Team, Scale and Enterprise plans with lead-volume tiers were replaced by product plans Ava (outbound), Aaron (inbound SDR) and an Ava + Aaron bundle, all Talk to sales.",
+   "detail": "line",
+   "record": {
+    "group": "pack",
+    "delta": "New plan lineup",
+    "short": "Tiered Team, Scale and Enterprise plans with lead-volume tiers are replaced by Ava (outbound), Aaron (inbound SDR) and an Ava + Aaron bundle, all Talk to sales.",
+    "pattern": "Unbundling",
+    "seg": "B2B",
+    "ai": true,
+    "planLevel": "all",
+    "reach": 3
+   },
+   "promo": null
+  },
+  {
+   "report_id": "archbee:2026-W49",
+   "company": "archbee",
+   "new_company": null,
+   "kind": "duplicate",
+   "why": "The new free Starter plan is already recorded as archbee-2026w49.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "apploye:2026-W49",
+   "company": "apploye",
+   "new_company": null,
+   "kind": "promo",
+   "why": "The Black Friday promo ended: Power annual is shown at $8 per user per month again, up from the $4.8 promo price.",
+   "detail": "line",
+   "record": null,
+   "promo": {
+    "kind": "ended",
+    "text": "40% off Power and 30% off Activity Insights offers ended; Power annual back to $8 per user per month from $4.8"
+   }
+  },
+  {
+   "report_id": "announcekit:2026-W49",
+   "company": "announcekit",
+   "new_company": null,
+   "kind": "limit_change",
+   "why": "Included team members change from 3 per product to 3 per workspace in total, and the startup discount goes from 50% off for 12 months with set criteria to up to 50% off via support; the SOC 2 add-on change is already recorded.",
+   "detail": "line",
+   "record": {
+    "group": "up",
+    "delta": "3 per product → 3 total",
+    "short": "Included team members change from 3 per product to 3 per workspace in total across all products, and the startup discount goes from 50% off for 12 months with set criteria to up to 50% off via support.",
+    "pattern": "Limits tighten",
+    "seg": "B2B",
+    "ai": false,
+    "planLevel": "all",
+    "reach": 2
+   },
+   "promo": null
+  },
+  {
+   "report_id": "alvys:2026-W49",
+   "company": null,
+   "new_company": {
+    "name": "Alvys",
+    "category": "Business Operations",
+    "segment": "B2B",
+    "pricing_urls": [],
+    "domains": [],
+    "source_url": "https://pricingsaas.com/companies/alvys/diffs/2026W49",
+    "why": "reported by PricingSaaS"
+   },
+   "kind": "promo",
+   "why": "The top banner now promotes a Black Friday offer of 2 months of Alvys free for signing by Nov 30.",
+   "detail": "line",
+   "record": null,
+   "promo": {
+    "kind": "new",
+    "text": "Black Friday: 2 months free when signing by Nov 30"
+   }
+  },
+  {
+   "report_id": "alpaca.data:2026-W49",
+   "company": null,
+   "new_company": {
+    "name": "Alpaca",
+    "category": "Finance & Accounting",
+    "segment": "B2B",
+    "pricing_urls": [],
+    "domains": [
+     "alpaca.markets"
+    ],
+    "source_url": "https://pricingsaas.com/companies/alpaca.data/diffs/2026W49",
+    "why": "reported by PricingSaaS"
+   },
+   "kind": "price_hidden",
+   "why": "The Free and Algo Trader Plus ($99) cards were replaced by Broker API and Trading API cards with no prices (Talk to Sales / Sign up).",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "allganize:2026-W49",
+   "company": null,
+   "new_company": {
+    "name": "Allganize",
+    "category": "AI & Machine Learning",
+    "segment": "B2B",
+    "pricing_urls": [],
+    "domains": [
+     "allganize.ai"
+    ],
+    "source_url": "https://pricingsaas.com/companies/allganize/diffs/2026W49",
+    "why": "reported by PricingSaaS"
+   },
+   "kind": "wording",
+   "why": "Plugin architecture copy changed from every customer getting the latest release at the same time to on-premises updates following each customer's schedule; no price or plan changed.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "akiflow:2026-W49",
+   "company": "akiflow",
+   "new_company": null,
+   "kind": "promo",
+   "why": "The promo banner changed from a 1-hour 15% off yearly plan to a Black Friday offer of 63% off Pro's first year with code BLACKFRIDAY26, ending Dec 4.",
+   "detail": "line",
+   "record": null,
+   "promo": {
+    "kind": "changed",
+    "text": "Black Friday: Pro first year 63% off vs monthly with code BLACKFRIDAY26, ends Dec 4 (replaces 1-hour 15% off yearly)"
+   }
+  }
+ ]
+}
