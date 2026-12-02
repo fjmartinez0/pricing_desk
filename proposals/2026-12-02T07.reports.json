@@ -1,0 +1,145 @@
+{
+ "type": "reports",
+ "run": "2026-12-02T07",
+ "items": [
+  {
+   "report_id": "zapier:2026-W50",
+   "company": "zapier",
+   "new_company": null,
+   "kind": "new_feature",
+   "why": "Zapier added the beta Next Gen Zaps feature to all plans and Agentic Management to Professional+; no existing price or limit changed.",
+   "detail": "card",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "warp:2026-W50",
+   "company": "warp",
+   "new_company": null,
+   "kind": "new_feature",
+   "why": "Warp added multi-admin controls to its higher plans; a new capability, no existing price or allowance changed.",
+   "detail": "card",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "suno:2026-W50",
+   "company": "suno",
+   "new_company": null,
+   "kind": "promo",
+   "why": "Suno's site-wide Black Friday banner (extra 30% off annual plans) and countdown timer were removed, so the promo ended; list prices did not change.",
+   "detail": "line",
+   "record": null,
+   "promo": {
+    "kind": "ended",
+    "text": "Black Friday extra 30% off annual plans ended on 2 Dec"
+   }
+  },
+  {
+   "report_id": "shopify:2026-W50",
+   "company": "shopify",
+   "new_company": null,
+   "kind": "wording",
+   "why": "AI feature row relabelled on all plans (Website builder → AI store builder, Millions of tokens → Generous AI usage); the Plus Shopify Balance rate moving 3.54% → 3.55% is a financial-product rate, not a software price.",
+   "detail": "card",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "pinecone:2026-W50",
+   "company": "pinecone",
+   "new_company": null,
+   "kind": "feature_move",
+   "why": "Enterprise's 99.95% Uptime SLA, previously unconditional, now requires an annual commitment.",
+   "detail": "line",
+   "record": {
+    "group": "up",
+    "delta": "SLA needs annual term",
+    "short": "Enterprise 99.95% Uptime SLA now requires an annual commitment; it was previously unconditional.",
+    "pattern": "Billing terms",
+    "seg": "B2B",
+    "ai": false,
+    "planLevel": "enterprise",
+    "reach": 1
+   },
+   "promo": null
+  },
+  {
+   "report_id": "modal:2026-W50",
+   "company": "modal",
+   "new_company": null,
+   "kind": "price_increase",
+   "why": "Modal raised per-second GPU rates on its higher-end GPUs (B300 $0.001972 → $0.002497) while cutting the smaller ones (T4 $0.000164 → $0.000150); not the same as the W49 container-cap record.",
+   "detail": "line",
+   "record": {
+    "group": "pack",
+    "delta": "B300 +27%",
+    "short": "GPU per-second rates rise on the high-end chips (B300 $0.001972 → $0.002497, +27%) and fall on the small ones (T4 $0.000164 → $0.000150).",
+    "pattern": "Price increase",
+    "seg": "B2B",
+    "ai": false,
+    "planLevel": "all",
+    "reach": 2
+   },
+   "promo": null
+  },
+  {
+   "report_id": "lumaai:2026-W50",
+   "company": "lumaai",
+   "new_company": null,
+   "kind": "new_feature",
+   "why": "Luma added the Gemini Omni 1.2 Flash video model to its credit price list and dropped the GPT Image 1.5 row; no existing price changed and no plan price moved.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "krea:2026-W50",
+   "company": "krea",
+   "new_company": null,
+   "kind": "plan_change",
+   "why": "Krea's six discounted compute top-up packs (2K-100K, up to 29% off) were merged into one 2K-500K slider.",
+   "detail": "line",
+   "record": {
+    "group": "pack",
+    "delta": "6 packs → slider",
+    "short": "Six discounted compute packs (2K-100K, up to 29% off) are replaced by one 2K-500K top-up slider.",
+    "pattern": "Tier consolidation",
+    "seg": "Both",
+    "ai": true,
+    "planLevel": "add-on",
+    "reach": 2
+   },
+   "promo": null
+  },
+  {
+   "report_id": "granola:2026-W50",
+   "company": "granola",
+   "new_company": null,
+   "kind": "feature_move",
+   "why": "Salesforce integration (up to 25 connections) moved from Enterprise-only down to the Business plan; Affinity was swapped for Pipedrive in Business's list.",
+   "detail": "line",
+   "record": {
+    "group": "down",
+    "delta": "Enterprise → Business",
+    "short": "Salesforce integration (up to 25 connections) moves from Enterprise-only to the Business plan.",
+    "pattern": "Bundling",
+    "seg": "B2B",
+    "ai": false,
+    "planLevel": "mid",
+    "reach": 2
+   },
+   "promo": null
+  },
+  {
+   "report_id": "baseten:2026-W50",
+   "company": "baseten",
+   "new_company": null,
+   "kind": "new_feature",
+   "why": "Baseten added the GLM-5.4 model to its Model APIs price list; no existing price changed.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  }
+ ]
+}
