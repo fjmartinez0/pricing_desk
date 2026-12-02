@@ -43914,10 +43914,14 @@
    "category": "Software Development & Testing",
    "segment": "B2B",
    "watch": false,
-   "pricing_urls": [],
-   "domains": [],
+   "pricing_urls": [
+    "https://www.browserling.com/web-testing/pricing"
+   ],
+   "domains": [
+    "browserling.com"
+   ],
    "capture": "static",
-   "status": "needs_url",
+   "status": "candidate",
    "aiNative": null,
    "ownership": null,
    "hq": null,
@@ -43946,7 +43950,7 @@
     "billdu.com"
    ],
    "capture": "static",
-   "status": "candidate",
+   "status": "active",
    "aiNative": null,
    "ownership": null,
    "hq": null,
@@ -43975,7 +43979,7 @@
     "base44.com"
    ],
    "capture": "static",
-   "status": "candidate",
+   "status": "active",
    "aiNative": null,
    "ownership": null,
    "hq": null,
@@ -44004,7 +44008,7 @@
     "atomchat.com"
    ],
    "capture": "static",
-   "status": "candidate",
+   "status": "active",
    "aiNative": null,
    "ownership": null,
    "hq": null,
@@ -44059,7 +44063,7 @@
     "get.assembla.com"
    ],
    "capture": "static",
-   "status": "candidate",
+   "status": "active",
    "aiNative": null,
    "ownership": null,
    "hq": null,
@@ -44088,7 +44092,7 @@
     "asodesk.com"
    ],
    "capture": "static",
-   "status": "candidate",
+   "status": "active",
    "aiNative": null,
    "ownership": null,
    "hq": null,
@@ -44142,7 +44146,7 @@
     "alvys.com"
    ],
    "capture": "static",
-   "status": "candidate",
+   "status": "active",
    "aiNative": null,
    "ownership": null,
    "hq": null,
@@ -44172,7 +44176,7 @@
     "docs.alpaca.markets"
    ],
    "capture": "static",
-   "status": "candidate",
+   "status": "active",
    "aiNative": null,
    "ownership": null,
    "hq": null,
@@ -44201,7 +44205,7 @@
     "allganize.ai"
    ],
    "capture": "static",
-   "status": "candidate",
+   "status": "active",
    "aiNative": null,
    "ownership": null,
    "hq": null,
@@ -44229,8 +44233,8 @@
    "domains": [
     "manus.im"
    ],
-   "capture": "static",
-   "status": "candidate",
+   "capture": "browser",
+   "status": "active",
    "aiNative": null,
    "ownership": null,
    "hq": null,
@@ -44259,7 +44263,7 @@
     "coreweave.com"
    ],
    "capture": "static",
-   "status": "candidate",
+   "status": "active",
    "aiNative": null,
    "ownership": null,
    "hq": null,
@@ -44288,7 +44292,7 @@
     "aisdr.com"
    ],
    "capture": "static",
-   "status": "candidate",
+   "status": "active",
    "aiNative": null,
    "ownership": null,
    "hq": null,
@@ -44310,14 +44314,12 @@
    "category": "Business Operations",
    "segment": "B2B",
    "watch": false,
-   "pricing_urls": [
-    "https://www.acumatica.com/pricing/"
-   ],
+   "pricing_urls": [],
    "domains": [
     "acumatica.com"
    ],
    "capture": "static",
-   "status": "candidate",
+   "status": "needs_url",
    "aiNative": null,
    "ownership": null,
    "hq": null,
@@ -44327,8 +44329,8 @@
    "added": "2026-12-01",
    "source": "agent 2026-12-01T07",
    "source_url": "https://pricingsaas.com/companies/acumatica/diffs/2026W49",
-   "url_attempts": 0,
-   "notes": "reported by PricingSaaS",
+   "url_attempts": 1,
+   "notes": "rejected https://www.acumatica.com/pricing/: page shows no prices",
    "ps_slugs": [
     "acumatica"
    ]
@@ -44346,7 +44348,7 @@
     "360dialog.com"
    ],
    "capture": "static",
-   "status": "candidate",
+   "status": "active",
    "aiNative": null,
    "ownership": null,
    "hq": null,
@@ -44361,6 +44363,152 @@
    "ps_slugs": [
     "360dialog"
    ]
+  },
+  "pollinations-ai": {
+   "name": "Pollinations.AI",
+   "tier": 3,
+   "category": "AI & Machine Learning",
+   "segment": "Both",
+   "watch": false,
+   "pricing_urls": [],
+   "domains": [
+    "pollinations.ai"
+   ],
+   "capture": "static",
+   "status": "needs_url",
+   "aiNative": null,
+   "ownership": null,
+   "hq": null,
+   "funding": null,
+   "employees": null,
+   "ignore_patterns": [],
+   "added": "2026-12-01",
+   "source": "agent 2026-12-01T19",
+   "source_url": "https://agentdeals.dev/digest/2026-w48",
+   "url_attempts": 0,
+   "notes": "Capped free text replies per IP per day and free prompt length, and cut GPT-OSS 20B token prices (23–29 Nov)"
+  },
+  "currencyfreaks": {
+   "name": "CurrencyFreaks",
+   "tier": 3,
+   "category": "Software Development & Testing",
+   "segment": "B2B",
+   "watch": false,
+   "pricing_urls": [],
+   "domains": [
+    "currencyfreaks.com"
+   ],
+   "capture": "static",
+   "status": "needs_url",
+   "aiNative": null,
+   "ownership": null,
+   "hq": null,
+   "funding": null,
+   "employees": null,
+   "ignore_patterns": [],
+   "added": "2026-12-01",
+   "source": "agent 2026-12-01T19",
+   "source_url": "https://agentdeals.dev/digest/2026-w48",
+   "url_attempts": 0,
+   "notes": "Replaced its free Developer plan with a keyless endpoint; API keys now need a paid plan from $9.99/month"
+  },
+  "harness": {
+   "name": "Harness",
+   "tier": 3,
+   "category": "Software Development & Testing",
+   "segment": "B2B",
+   "watch": false,
+   "pricing_urls": [
+    "https://www.harness.io/pricing"
+   ],
+   "domains": [
+    "harness.io"
+   ],
+   "capture": "static",
+   "status": "candidate",
+   "aiNative": null,
+   "ownership": null,
+   "hq": null,
+   "funding": null,
+   "employees": null,
+   "ignore_patterns": [],
+   "added": "2026-12-01",
+   "source": "agent 2026-12-01T19",
+   "source_url": "https://agentdeals.dev/digest/2026-w48",
+   "url_attempts": 0,
+   "notes": "Moved the CI Free plan onto shared usage units (1,000 a month for up to 25 users)"
+  },
+  "thunder-client": {
+   "name": "Thunder Client",
+   "tier": 3,
+   "category": "Software Development & Testing",
+   "segment": "Both",
+   "watch": false,
+   "pricing_urls": [],
+   "domains": [
+    "thunderclient.com"
+   ],
+   "capture": "static",
+   "status": "needs_url",
+   "aiNative": null,
+   "ownership": null,
+   "hq": null,
+   "funding": null,
+   "employees": null,
+   "ignore_patterns": [],
+   "added": "2026-12-01",
+   "source": "agent 2026-12-01T19",
+   "source_url": "https://agentdeals.dev/digest/2026-w48",
+   "url_attempts": 0,
+   "notes": "Raised the Free plan’s collection limit from 10 to unlimited"
+  },
+  "file-io": {
+   "name": "file.io",
+   "tier": 3,
+   "category": "Collaboration & Productivity",
+   "segment": "Both",
+   "watch": false,
+   "pricing_urls": [],
+   "domains": [
+    "file.io"
+   ],
+   "capture": "static",
+   "status": "needs_url",
+   "aiNative": null,
+   "ownership": null,
+   "hq": null,
+   "funding": null,
+   "employees": null,
+   "ignore_patterns": [],
+   "added": "2026-12-01",
+   "source": "agent 2026-12-01T19",
+   "source_url": "https://agentdeals.dev/digest/2026-w48",
+   "url_attempts": 0,
+   "notes": "Raised the no-account upload limit per transfer from 4 GB to 10 GB"
+  },
+  "v0": {
+   "name": "v0",
+   "tier": 3,
+   "category": "Software Development & Testing",
+   "segment": "Both",
+   "watch": false,
+   "pricing_urls": [],
+   "domains": [
+    "v0.app"
+   ],
+   "capture": "static",
+   "status": "needs_url",
+   "aiNative": null,
+   "ownership": null,
+   "hq": null,
+   "funding": null,
+   "employees": null,
+   "ignore_patterns": [],
+   "added": "2026-12-01",
+   "source": "agent 2026-12-01T19",
+   "source_url": "https://newsletter.pricingsaas.com/p/the-biggest-question-in-saas-right-now",
+   "url_attempts": 0,
+   "notes": "Cut model token prices by up to 58%, per the 27 Nov Good Better Best roundup (change from the prior week)"
   }
  }
 }

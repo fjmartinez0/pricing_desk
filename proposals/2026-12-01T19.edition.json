@@ -1,0 +1,290 @@
+{"type": "edition", "run": "2026-12-01T19", "week": "2026-W49",
+ "news": [
+  {
+   "id": "gbb-agent-or-mcp",
+   "lead": true,
+   "src": "PricingSaaS newsletter (Good Better Best)",
+   "by": "Rob Litterst",
+   "date": "27 Nov",
+   "topic": "AI pricing",
+   "rel": true,
+   "title": "Agent, MCP Server, or Both? What SaaS Leaders Should Build",
+   "url": "https://newsletter.pricingsaas.com/p/the-biggest-question-in-saas-right-now",
+   "gist": "Litterst argues SaaS vendors needn’t choose between their own agent and an MCP server: build the agent customers want now, let them bring their own model key so heavy AI use stops eating margin, and charge for seats, data, rules and compute.",
+   "points": [
+    "The MCP-only camp says reselling tokens earns thin or negative margins, so customers’ own AI tools should do the work",
+    "Linear lets admins plug in their own OpenAI, Anthropic, Bedrock or Azure key but still bills for the machine the agent runs on",
+    "Notion lets Business and Enterprise users link a ChatGPT plan to Notion Agent; Devin accepts a ChatGPT sign-in but not outside API keys",
+    "The author agrees MCP is likely the future but thinks most users still want to work inside the product’s own interface for now"
+   ],
+   "nums": [
+    ["125", "comments on the LinkedIn post that started the debate"],
+    ["roughly 50%", "share of work in Linear now created by agents"],
+    ["424", "changes in the issue’s weekly roundup, across 405 companies"],
+    ["$500", "Hugging Face’s new Enterprise price per user, a 10x rise, per the roundup"]
+   ],
+   "why": "If a vendor offers bring-your-own-key, add its seat or platform fee to your own model bill and compare that with the bundled AI plan, since the token cost moves onto your provider’s invoice."
+  },
+  {
+   "id": "coderabbit-agent-credits",
+   "lead": false,
+   "src": "PricingSaaS Pulse",
+   "by": "Rob Litterst",
+   "date": "29 Nov",
+   "topic": "AI credits",
+   "rel": true,
+   "title": "CodeRabbit moved its Agent to credit-based billing",
+   "url": "https://pricingsaas.com/news/article/coderabbit-moved-its-agent-to-credit-based-billing",
+   "gist": "CodeRabbit now bills on-demand Agent work in credits rather than per agent minute, and PricingSaaS argues the switch trades a unit buyers could estimate themselves for one that needs CodeRabbit’s own calculator.",
+   "points": [
+    "Credits used vary by task, and the card links to a credits-per-task estimate instead of a conversion from minutes",
+    "Rollout is per organization: teams keep minute billing at the FAQ’s standard rate until credits are switched on for them",
+    "It came eight days after CodeRabbit removed Agent access from its Essentials plan",
+    "The author suggests watching whether the estimator closes the gap and whether other dev-tool vendors copy the model"
+   ],
+   "nums": [
+    ["$0.40", "standard rate per Agent minute, still listed for organizations on minute billing"],
+    ["$1", "price of one Agent credit"],
+    ["485", "credit and usage-billing changes Pulse counted in 180 days, across 307 companies"],
+    ["12.5%", "share of all tracked changes in that window involving credits or usage billing"]
+   ],
+   "why": "Before your organization is switched over, note what typical Agent tasks cost in minutes so you can compare them with the credits the same tasks use afterwards."
+  },
+  {
+   "id": "mindsdb-jev-charge",
+   "lead": false,
+   "src": "PricingSaaS Pulse",
+   "by": "Rob Litterst",
+   "date": "24 Nov",
+   "topic": "Model pricing",
+   "rel": true,
+   "title": "MindsDB started charging for its Jev decision model",
+   "url": "https://pricingsaas.com/news/article/mindsdb-started-charging-for-its-jev-decision-model",
+   "gist": "MindsDB put a price on input tokens for Jev, a model it had offered free, without any relaunch, and PricingSaaS reads its rate card as a live list where any free model can gain a price at the next update.",
+   "points": [
+    "Jev’s output tokens stay free; only the input side gained a price",
+    "Three new models joined the rate card in the same update, priced from the day they arrived",
+    "The change sits inside the Free and Pay-as-you-go structure MindsDB adopted on 12 Oct",
+    "New-model additions dominate MindsDB’s history, so a rise on an existing model is the rarer event"
+   ],
+   "nums": [
+    ["$0.042", "new price per 1M Jev input tokens, previously $0"],
+    ["18", "pricing changes Pulse recorded on MindsDB’s page in 90 days"],
+    ["479", "credit and usage-billing changes Pulse tracked across 302 companies in 180 days"]
+   ],
+   "why": "If you call a model that is free today, watch its rate card, since a price can appear without notice and apply to every input token."
+  },
+  {
+   "id": "slack-enterprise-plus-test",
+   "lead": false,
+   "src": "PricingSaaS Pulse",
+   "by": "Rob Litterst",
+   "date": "28 Nov",
+   "topic": "Price testing",
+   "rel": true,
+   "title": "Slack ran a price test on its Enterprise plan",
+   "url": "https://pricingsaas.com/news/article/slack-ran-a-price-test-on-its-enterprise-plan",
+   "gist": "Slack’s Enterprise+ tier showed a public per-seat price on most page loads and ‘Contact sales’ on the rest, which PricingSaaS reads as a live test of whether a visible price changes who books a sales call, not a settled list price.",
+   "points": [
+    "A third-party experimentation script was active on every fresh load the author checked",
+    "The Enterprise+ price has appeared and vanished repeatedly since early October, far faster than Slack’s usual pace",
+    "Publishing a price is a cheap way to test the effect on pipeline, but risky if sales reps can’t explain the swings",
+    "Buyers should confirm any quote with sales rather than rely on the figure on the page"
+   ],
+   "nums": [
+    ["$45", "Enterprise+ price per user per month, billed annually, shown on some loads"],
+    ["6 of 8", "fresh page loads that showed the price"],
+    ["50 days", "Slack’s average interval between pricing changes"]
+   ],
+   "why": "If you are sizing Slack Enterprise+, treat the listed price as provisional and get the per-seat figure in writing, because the page itself is still being tested."
+  },
+  {
+   "id": "fireworks-spot-glm",
+   "lead": false,
+   "src": "PricingSaaS Pulse",
+   "by": "Rob Litterst",
+   "date": "25 Nov",
+   "topic": "AI infrastructure",
+   "rel": true,
+   "title": "Fireworks narrowed Spot pricing eligibility to GLM-5.3",
+   "url": "https://pricingsaas.com/news/article/fireworks-narrowed-spot-pricing-eligibility-to-glm-5-3",
+   "gist": "Fireworks deepened its Spot discount on best-effort inference but limited it to a single model, and PricingSaaS argues Spot access is now set model by model, so teams relying on it should treat it as temporary.",
+   "points": [
+    "Kimi K3 and DeepSeek V4.1 Flash lost Spot eligibility in the same update",
+    "Fireworks says more models will join the discounted tier later but gives no date",
+    "The author suggests budgeting at Standard rates as a fallback and rechecking eligibility regularly"
+   ],
+   "nums": [
+    ["50%", "new Spot discount off Standard per-token prices"],
+    ["30%", "previous Spot discount"],
+    ["23", "pricing changes Pulse has logged at Fireworks since Nov 2024"]
+   ],
+   "why": "Spot jobs on any model other than GLM-5.3 now pay Standard rates, so check which model each workload uses before the next invoice."
+  },
+  {
+   "id": "suno-black-friday",
+   "lead": false,
+   "src": "PricingSaaS Pulse",
+   "by": "Rob Litterst",
+   "date": "24 Nov",
+   "topic": "Promotions",
+   "rel": true,
+   "title": "Suno launched a Black Friday sale on annual plans",
+   "url": "https://pricingsaas.com/news/article/suno-launched-a-black-friday-sale-on-annual-plans",
+   "gist": "Suno stacked a Black Friday discount on its already-discounted annual plans a day after launching Platinum, and PricingSaaS says the renewal price, not the first-year rate, will show whether buyers accepted the new packaging.",
+   "points": [
+    "Features, monthly prices and other page copy stayed the same; only a banner with a countdown timer was added",
+    "A first-year promo can reset the price buyers later use as their reference point",
+    "Stacked promos are easier to undo than list cuts, since ending one only means removing a banner",
+    "It is the first site-wide discount Pulse has recorded at Suno; Bitdefender and Codecademy ran sales the day before"
+   ],
+   "nums": [
+    ["30%", "extra discount stacked on annual plans"],
+    ["$5.60", "first-year monthly promo rate for Pro"],
+    ["$70", "first-year promo rate for Platinum"],
+    ["279", "new-discount changes Pulse tracked across 220 companies in 180 days"]
+   ],
+   "why": "When buying an annual plan on a holiday promo, check the renewal price, because the discount covers only the first year."
+  },
+  {
+   "id": "agentdeals-w48",
+   "lead": false,
+   "src": "AgentDeals",
+   "by": null,
+   "date": "23–29 Nov",
+   "topic": "Dev tools",
+   "rel": true,
+   "title": "Developer Tool Pricing Changes: November 23–29, 2026",
+   "url": "https://agentdeals.dev/digest/2026-w48",
+   "gist": "AgentDeals’ digest for our week mixes free-tier squeezes at Pollinations.AI, Cloudflare for Startups and CurrencyFreaks with looser limits at Modal and Framer, plus a new Fly.io Free plan replacing its small-bill waiver.",
+   "points": [
+    "Pollinations.AI now caps free text replies per IP address per day and answers over-cap requests with a payment-required error",
+    "Mem0 stopped covering model calls for older free accounts on 25 Nov, so adding memories needs the customer’s own LLM key",
+    "Mistral split monthly usage into separate allowances for its apps and the API, with third-party coding tools counted against the API",
+    "Rackspace Spot shuts down on 8 Dec, and Anthropic retires Claude Opus 4.5 from its API on 22 Jan 2027"
+   ],
+   "nums": [
+    ["12", "tracked changes in the week"],
+    ["$5,000", "Cloudflare for Startups R2 credit cover for Tier 2, down from $10,000"],
+    ["$9.99", "monthly starting price CurrencyFreaks now charges for an API key"],
+    ["250", "containers on Modal’s Starter plan, up from 100"]
+   ],
+   "why": "If prototypes run on free developer tiers, recheck Pollinations, CurrencyFreaks and Mem0 now, since free calls there are capped, moved behind a paid key or billed to your own model account."
+  }
+ ],
+ "patterns": [
+  {
+   "t": "AI and usage move onto credits",
+   "p": "Six vendors moved work onto credits or per-token meters, from Notion’s per-seat AI pools to CodeRabbit’s Agent credits. Credits let vendors retune AI spend quietly and make it harder to compare with the old unit. MindsDB and QA Wolf are PricingSaaS reports.",
+   "points": [
+    {"id": "notion-2026w49", "text": "turned AI use into per-seat monthly credit pools, 1,500 Standard and 500 Select"},
+    {"id": "coderabbit-2026w49", "text": "moved pay-as-you-go Agent work from $0.40 per agent minute to credits worth $1 each"},
+    {"id": "activepieces-2026w49", "text": "stopped charging AI steps a fixed 2, 10 or 20 credits and now converts each model call’s actual cost into credits"},
+    {"id": "lovable-2026w49", "text": "started drawing credits for the connectors it bills, with 1 credit a month granted"},
+    {"id": "mindsdb-2026w49", "text": "began charging $0.042 per 1M input tokens for its Jev 1.13.0 model, which had cost $0"},
+    {"id": "qa-wolf-2026w49", "text": "replaced per-run pricing with credit plans: Pup at $50/mo for 250 credits and Pack at $150/mo for 1,500"}
+   ]
+  },
+  {
+   "t": "Same price, less included",
+   "p": "List prices held while plans lost seats, perks or allowances, so buyers get less for the same money without any headline increase. Only Lemlist’s record here is a PricingSaaS report.",
+   "points": [
+    {"id": "synthesia-2026w49", "text": "halved Team’s included members from 10 to 5, with Studio video shown at ~720 minutes a year instead of ~18,000"},
+    {"id": "legalzoom-2026w49", "text": "kept its $249 mid tier but reserved attorney access for the $299 top tier"},
+    {"id": "announcekit-2026w49", "text": "kept the Legal & Compliance add-on at $49 but moved SOC 2 report access to Enterprise, from $799"},
+    {"id": "printify-2026w49", "text": "dropped Sellers Club PRO mentorship from Premium, still $39 a month"},
+    {"id": "clickup-2026w49", "text": "relabeled Time Tracking on Free Forever as a trial"},
+    {"id": "clerk-2026w49", "text": "capped custom roles in B2B Authentication at 10 per instance, where they had been unlimited"},
+    {"id": "simplelocalize-2026w49", "text": "removed first-month AI character grants, so Developer gets 50k a month from the start instead of 200k"},
+    {"id": "lemlist-2026w49", "text": "cut phone lookups in its $20 enrichment add-on from 100 to 80 a month"}
+   ]
+  },
+  {
+   "t": "Reaching the AI costs more",
+   "p": "Sales agents, AI-led plans and the newest GPUs all got pricier, either by list price or by moving up a tier. SmartChat’s rise is a PricingSaaS report; the rest are our captures.",
+   "points": [
+    {"id": "salesforce-2026w49", "text": "raised the Agentforce for Sales starting price from $125 to $150 per user per month"},
+    {"id": "zoho-2026w49", "text": "moved CRM AI agents from the Standard plan up to Professional"},
+    {"id": "casefleet-2026w49", "text": "dropped its $30 Starter plan, so pricing now starts at $140 per user a month with Advanced AI"},
+    {"id": "runpod-2026w49", "text": "raised B300 Pods from $8.99 to $10.49 an hour and B200 Pods from $7.99 to $8.99"},
+    {"id": "together-ai-2026w49", "text": "nudged preemptible H100 rates from $1.99 to $2.00 and H200 from $2.99 to $3.00 per GPU hour"},
+    {"id": "smartchat-2026w49", "text": "raised Business from $79 to $159 a month and Advance from $159 to $239"}
+   ]
+  }
+ ],
+ "stats_analysis": [
+  {
+   "t": "Big vendors mostly moved against buyers",
+   "fig": "8 of 10",
+   "figNote": "changes at tier 1 and 2 companies that cost buyers more",
+   "p": "Salesforce, Intercom, Runpod and Together AI raised prices, while Zoho, ClickUp, LegalZoom and Synthesia moved features up a tier or cut allowances. Baremetrics’ cheaper Launch plan was the one clear cut, and Notion repackaged AI into credits. All ten are our own captures.",
+   "ids": ["salesforce-2026w49", "intercom-2026w49", "runpod-2026w49", "together-ai-2026w49", "zoho-2026w49", "clickup-2026w49", "legalzoom-2026w49", "synthesia-2026w49", "baremetrics-2026w49", "notion-2026w49"]
+  },
+  {
+   "t": "Limits tightened almost twice as often as they loosened",
+   "fig": "23 vs 12",
+   "figNote": "changes that tightened vs loosened a plan limit",
+   "p": "Allowances shrank at Synthesia, Clerk, Canvy, Doodle and CanIPhish among others, while Attio, Modal, Framer and Taskade raised caps. Most of the tightening records are PricingSaaS reports, so the lean partly reflects what that feed catches.",
+   "ids": ["synthesia-2026w49", "clerk-2026w49", "canvy-2026w49", "doodle-2026w49", "caniphish-2026w49", "attio-2026w49", "modal-2026w49", "framer-2026w49", "taskade-2026w49"]
+  },
+  {
+   "t": "Increases edged out cuts",
+   "fig": "16 vs 13",
+   "figNote": "price increases vs price cuts",
+   "p": "The biggest rises landed on AI and compute, at Salesforce, Runpod and SmartChat. Cuts came mostly at entry and mid plans, such as Baremetrics’ Launch, Veeqo’s High Volume and Bird’s Growth deposit. SmartChat and Veeqo are PricingSaaS reports.",
+   "ids": ["salesforce-2026w49", "runpod-2026w49", "smartchat-2026w49", "baremetrics-2026w49", "veeqo-2026w49", "bird-2026w49"]
+  },
+  {
+   "t": "About a quarter of changes touched AI",
+   "fig": "29 of 112",
+   "figNote": "changes involving AI features or AI usage",
+   "p": "The largest AI moves pushed cost onto meters or higher tiers: Notion’s credit pools, Salesforce’s Agentforce rise, Zoho’s agent move and Synthesia’s smaller Team allowances. Attio and Qodo went the other way, raising AI allowances; Qodo’s record is a PricingSaaS report.",
+   "ids": ["notion-2026w49", "salesforce-2026w49", "zoho-2026w49", "synthesia-2026w49", "mindsdb-2026w49", "runpod-2026w49", "attio-2026w49", "qodo-2026w49"]
+  },
+  {
+   "t": "Free plans opened and closed in equal measure",
+   "fig": "7",
+   "figNote": "changes that reshaped a free plan as an upgrade path",
+   "p": "Templafy, Archbee and Tyms opened or widened free plans, while Zuplo paused free signups and Quali removed its self-serve free version. Five of the seven are PricingSaaS reports; Templafy and Archbee are our captures.",
+   "ids": ["templafy-2026w49", "archbee-2026w49", "tyms-2026w49", "heepsy-2026w49", "letta-2026w49", "zuplo-2026w49", "quali-2026w49"]
+  }
+ ],
+ "news_trends": [
+  {
+   "t": "Credits keep spreading, and buyers do the conversion",
+   "p": "PricingSaaS’s 180-day count of credit and usage-billing changes has roughly doubled since late October (its definition shifts slightly between articles). This week CodeRabbit swapped agent minutes for credits with no published conversion, echoing HubSpot’s email-to-credits move and Notion’s split credit pools earlier in the window.",
+   "nums": [["243", "credit-metering changes PricingSaaS counted in 180 days, cited 23 Oct"], ["485", "credit and usage-billing changes in the same 180-day count, cited 29 Nov"]],
+   "news": ["coderabbit-agent-credits", "mindsdb-jev-charge", "hubspot-free-email-credits", "gbb-notion-credits", "gbb-10-lessons-ai-credits", "mistral-pro-api-credits", "attio-ultra-self-serve"],
+   "changes": ["coderabbit-2026w49", "notion-2026w49", "activepieces-2026w49", "lovable-2026w49", "notion-2026w48", "activecampaign-2026w48", "krea-2026w48"]
+  },
+  {
+   "t": "Who pays for the tokens is the new pricing question",
+   "p": "Over five weeks the newsletters moved from labs bundling API credits, to Linear selling AI at cost, to pass-through pricing, and now to bring-your-own-key. Each answer pushes model cost closer to the buyer’s own bill; Activepieces did the same this week by charging AI steps at actual model cost.",
+   "nums": [["roughly 50%", "share of Linear’s work created by agents, cited this week"], ["8%", "Gumloop’s orchestration fee on top of tokens billed at cost"], ["92%", "estimated gross margin on API usage, against 50% on subscriptions"]],
+   "news": ["gbb-agent-or-mcp", "gu-pass-through-pricing", "gbb-linear-ai-at-cost", "gbb-labs-api-credits", "ai-monetization"],
+   "changes": ["activepieces-2026w49", "mindsdb-2026w49"]
+  },
+  {
+   "t": "The price you see may be a test arm",
+   "p": "Slack’s Enterprise+ price appeared on some loads and not others, following Mintlify’s cookie-based Starter test and Shopify’s and Intercom’s overnight reversals. Our own captures saw Intercom’s startup discount swing back this week and Hostman’s bare-metal price flip again.",
+   "nums": [["6 of 8", "page loads that showed Slack’s Enterprise+ price"], ["3", "of 12 page fetches that showed Mintlify’s paid Starter plan"]],
+   "news": ["slack-enterprise-plus-test", "mintlify-starter-test", "shopify-price-flip", "intercom-seat-test"],
+   "changes": ["intercom-2026w49", "intercom-2026w47", "hostman-2026w49", "hostman-2026w48", "contentdrips-2026w49"]
+  },
+  {
+   "t": "GPU and model rates move week to week",
+   "p": "Inference and GPU prices changed in both directions throughout the window: Baseten cut launch rates within days, Hugging Face delisted H100 endpoints, and this week Fireworks narrowed Spot to one model while Together and Runpod raised GPU rates.",
+   "nums": [["72%", "Baseten’s largest cut to Reflection Beam launch rates"], ["50%", "Fireworks’ new Spot discount, now for GLM-5.3 only"]],
+   "news": ["fireworks-spot-glm", "huggingface-h100-delisted", "baseten-reflection-beam-cut", "fal-gpu-rates"],
+   "changes": ["runpod-2026w49", "together-ai-2026w49", "fireworks-ai-2026w49", "crusoe-2026w48"]
+  }
+ ],
+ "missed": [
+  {"name": "Pollinations.AI", "category": "AI & Machine Learning", "segment": "Both", "pricing_urls": [], "domains": ["pollinations.ai"], "source_url": "https://agentdeals.dev/digest/2026-w48", "why": "Capped free text replies per IP per day and free prompt length, and cut GPT-OSS 20B token prices (23–29 Nov)"},
+  {"name": "CurrencyFreaks", "category": "Software Development & Testing", "segment": "B2B", "pricing_urls": [], "domains": ["currencyfreaks.com"], "source_url": "https://agentdeals.dev/digest/2026-w48", "why": "Replaced its free Developer plan with a keyless endpoint; API keys now need a paid plan from $9.99/month"},
+  {"name": "Harness", "category": "Software Development & Testing", "segment": "B2B", "pricing_urls": ["https://www.harness.io/pricing"], "domains": ["harness.io"], "source_url": "https://agentdeals.dev/digest/2026-w48", "why": "Moved the CI Free plan onto shared usage units (1,000 a month for up to 25 users)"},
+  {"name": "Thunder Client", "category": "Software Development & Testing", "segment": "Both", "pricing_urls": [], "domains": ["thunderclient.com"], "source_url": "https://agentdeals.dev/digest/2026-w48", "why": "Raised the Free plan’s collection limit from 10 to unlimited"},
+  {"name": "file.io", "category": "Collaboration & Productivity", "segment": "Both", "pricing_urls": [], "domains": ["file.io"], "source_url": "https://agentdeals.dev/digest/2026-w48", "why": "Raised the no-account upload limit per transfer from 4 GB to 10 GB"},
+  {"name": "v0", "category": "Software Development & Testing", "segment": "Both", "pricing_urls": [], "domains": ["v0.app"], "source_url": "https://newsletter.pricingsaas.com/p/the-biggest-question-in-saas-right-now", "why": "Cut model token prices by up to 58%, per the 27 Nov Good Better Best roundup (change from the prior week)"}
+ ]
+}
