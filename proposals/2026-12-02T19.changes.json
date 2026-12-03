@@ -1,0 +1,310 @@
+{
+ "type": "changes",
+ "run": "2026-12-02T19",
+ "items": [
+  {
+   "diff_id": "browserbase-2026-12-02T19",
+   "kind": "metering",
+   "why": "Browser-hour prices ($0.12, $0.10, and the Large and X-Large rates) are unchanged but now carry the label “billed per ms”, a finer billing unit.",
+   "detail": "line",
+   "record": {
+    "group": "pack",
+    "delta": "Billed per ms",
+    "short": "Browser hours at $0.12 and $0.10 per hour beyond the included hours are now labelled “billed per ms”; the hourly rates are unchanged.",
+    "pattern": "Billing terms",
+    "seg": "B2B",
+    "ai": false,
+    "planLevel": "all",
+    "reach": 3
+   },
+   "promo": null
+  },
+  {
+   "diff_id": "runpod-2026-12-02T19",
+   "kind": "wording",
+   "why": "Only the FAQ block was rewritten (B300 and B200 entries added, Community Cloud “from” prices dropped from the FAQ answers); the Secure Cloud prices are identical and the Community Cloud section is still on the page.",
+   "detail": null,
+   "record": null,
+   "promo": null
+  },
+  {
+   "diff_id": "warp-2026-12-02T19",
+   "kind": "feature_move",
+   "why": "Multi-admin support left the Enterprise-only feature lists and now appears in the Scale plan’s “Everything in Start, plus” list and in the comparison table.",
+   "detail": "card",
+   "record": {
+    "group": "down",
+    "delta": "Multi-admin moves down",
+    "short": "Multi-admin support moves from the Enterprise feature list into the Scale plan.",
+    "pattern": "Bundling",
+    "seg": "Both",
+    "ai": false,
+    "planLevel": "mid",
+    "reach": 2,
+    "plan": "Scale",
+    "deltaSub": "multi-admin access, by plan",
+    "headline": "Warp moved multi-admin support out of its Enterprise-only feature lists and into the Scale plan, where the team owner and existing admins can add more admins.",
+    "rows": [
+     ["Multi-admin support", "Listed under Enterprise", "Listed under Scale"]
+    ],
+    "who": "Teams on the Scale plan; Enterprise customers keep it.",
+    "stated": null,
+    "statedUrl": null,
+    "read": "Giving admin controls to the mid-priced plan makes Scale easier to adopt for larger teams and narrows the gap that Enterprise had to fill. This is our inference; the page gives no reason.",
+    "caveat": "The plan a feature list belongs to is inferred from the order of the page text; the comparison table gained a new “Multi-admin controls” row marked Included.",
+    "model": "Hybrid",
+    "modelBefore": "Hybrid",
+    "modelAfter": "Hybrid",
+    "appliesTo": "unknown",
+    "magnitude": null
+   },
+   "promo": null
+  },
+  {
+   "diff_id": "zoho-2026-12-02T19",
+   "kind": "feature_move",
+   "why": "Zoho CRM edition feature lists were rewritten and several features changed edition: Customer portals and journeys left the Enterprise list and now appear under Professional; reports wording changed on Standard and Professional.",
+   "detail": "card",
+   "record": {
+    "group": "pack",
+    "delta": "Features reshuffled",
+    "short": "Zoho CRM edition lists move Customer portals and journeys from Enterprise to Professional and reword the Standard list.",
+    "pattern": "Bundling",
+    "seg": "B2B",
+    "ai": false,
+    "planLevel": "all",
+    "reach": 3,
+    "plan": "Zoho CRM Standard, Professional, Enterprise",
+    "deltaSub": "feature placement by edition",
+    "headline": "Zoho rewrote the feature lists for its CRM editions; Customer portals and customer journeys now sit under Professional instead of Enterprise, and Standard no longer lists workflows, cadences or reports & dashboards.",
+    "rows": [
+     ["Customer portals", "Enterprise", "Professional"],
+     ["Journey orchestration / Customer journeys", "Enterprise", "Professional"],
+     ["Reports", "Standard: Reports & dashboards", "Professional: Unlimited reports"]
+    ],
+    "who": "Customers choosing between Standard, Professional and Enterprise editions of Zoho CRM; the page does not say whether existing customers are affected.",
+    "stated": null,
+    "statedUrl": null,
+    "read": "Moving portals and journeys down an edition makes Professional more attractive, while the shorter Standard list nudges buyers up. This is an inference from the list changes alone.",
+    "caveat": "The lists were heavily reworded, so some changes may be copy edits rather than real moves; edition prices are not part of this diff.",
+    "model": "Seat",
+    "modelBefore": "Seat",
+    "modelAfter": "Seat",
+    "appliesTo": "unknown",
+    "magnitude": null
+   },
+   "promo": null
+  },
+  {
+   "diff_id": "runway-2026-12-02T19",
+   "kind": "promo",
+   "why": "The “Extra 30% off first year” promotion on yearly Standard, Pro and Max ended; list prices ($12, $28, $76 per month on yearly) are unchanged.",
+   "detail": null,
+   "record": null,
+   "promo": {"kind": "ended", "text": "Extra 30% off first year on yearly Standard, Pro and Max plans ended"}
+  },
+  {
+   "diff_id": "landingi-2026-12-02T19",
+   "kind": "promo",
+   "why": "Only the Black Friday banner copy changed.",
+   "detail": null,
+   "record": null,
+   "promo": {"kind": "changed", "text": "Black Friday banner changed from up to 70% off to “Landingi free for 6 months?” with Save 50% now"}
+  },
+  {
+   "diff_id": "koordinates-2026-12-02T19",
+   "kind": "feature_move",
+   "why": "Public Data Catalog changed from “Included with AI Pro” to “Free to everyone”, Satellite basemap was removed from the feature list, and a Data Index section (Labs → Beta, Canada added) was reorganised.",
+   "detail": "line",
+   "record": {
+    "group": "pack",
+    "delta": "Catalog free",
+    "short": "Public Data Catalog goes from “Included with AI Pro” to “Free to everyone”, while Satellite basemap is dropped from the feature list.",
+    "pattern": "Free plans as funnels",
+    "seg": "B2B",
+    "ai": false,
+    "planLevel": "all",
+    "reach": 2
+   },
+   "promo": null
+  },
+  {
+   "diff_id": "cake-equity-2026-12-02T19",
+   "kind": "noise",
+   "why": "Only the postcode in the footer address changed.",
+   "detail": null,
+   "record": null,
+   "promo": null
+  },
+  {
+   "diff_id": "siteground-2026-12-02T19",
+   "kind": "promo",
+   "why": "The Cyber Monday promotion (88% off, from $1.99) was replaced by a new offer (up to 83% off, from $2.99); renewal list prices ($17.99, $29.99, $44.99) are unchanged.",
+   "detail": null,
+   "record": null,
+   "promo": {"kind": "changed", "text": "Cyber Monday extended 88% off, from $1.99 per month, replaced by Save up to 83%, from $2.99 per month"}
+  },
+  {
+   "diff_id": "salesmotion-2026-12-02T19",
+   "kind": "wording",
+   "why": "Company search label changed from “rolling out” to “on request” with the same 1,000 a month allowance and no plan change; the competitor price comparison was rewritten and is not Salesmotion’s own pricing; testimonial text tweaks.",
+   "detail": null,
+   "record": null,
+   "promo": null
+  },
+  {
+   "diff_id": "openenvoy-2026-12-02T19",
+   "kind": "metering",
+   "why": "The single token pool shared across all products became a separate token balance per product, each starting with 800 free tokens.",
+   "detail": "line",
+   "record": {
+    "group": "pack",
+    "delta": "Token pool split",
+    "short": "One token pool spent across every product becomes a separate token balance per product, each starting with 800 free tokens.",
+    "pattern": "Unbundling",
+    "seg": "B2B",
+    "ai": true,
+    "planLevel": "all",
+    "reach": 3
+   },
+   "promo": null
+  },
+  {
+   "diff_id": "elementor-2026-12-02T19",
+   "kind": "promo",
+   "why": "The “Last chance - Sale ends soon” countdown and the 1-, 2- and 3-year multi-year discount selector were removed; the 30-day money-back line moved to the header.",
+   "detail": null,
+   "record": null,
+   "promo": {"kind": "ended", "text": "Sale ends soon countdown with multi-year plan discounts (1-year, 2-year, 3-year) removed from the pricing page"}
+  },
+  {
+   "diff_id": "ab-tasty-2026-12-02T19",
+   "kind": "noise",
+   "why": "A marketing statistic and the cookie banner text changed; no pricing content.",
+   "detail": null,
+   "record": null,
+   "promo": null
+  },
+  {
+   "diff_id": "lightfield-2026-12-02T19",
+   "kind": "new_feature",
+   "why": "In the Growth plan list “Voice dialer coming soon” became “Dialer integration” (launch of a feature); no price or plan placement change.",
+   "detail": null,
+   "record": null,
+   "promo": null
+  },
+  {
+   "diff_id": "topaz-labs-2026-12-02T19",
+   "kind": "promo",
+   "why": "The Black Friday first-year sale ended and prices returned to list ($499, $199, $599, $299 per year); the rest of the diff is cookie-declaration noise.",
+   "detail": null,
+   "record": null,
+   "promo": {"kind": "ended", "text": "Black Friday first-year sale (save up to 50%) ended; Studio back to $499 a year, Web Image to $199, Web Pro to $599"}
+  },
+  {
+   "diff_id": "logrocket-2026-12-02T19",
+   "kind": "noise",
+   "why": "Only the “Last updated” date changed.",
+   "detail": null,
+   "record": null,
+   "promo": null
+  },
+  {
+   "diff_id": "browserless-2026-12-02T19",
+   "kind": "wording",
+   "why": "Captcha solving already appeared on the page before; the diff adds a display row, effective hourly rates and FAQ answers with no change to prices, units or allowances.",
+   "detail": null,
+   "record": null,
+   "promo": null
+  },
+  {
+   "diff_id": "simplelocalize-2026-12-02T19",
+   "kind": "wording",
+   "why": "Tagline changed to “not per word”; no price or limit change.",
+   "detail": null,
+   "record": null,
+   "promo": null
+  },
+  {
+   "diff_id": "carepatron-2026-12-02T19",
+   "kind": "promo",
+   "why": "The Black Friday banner was removed.",
+   "detail": null,
+   "record": null,
+   "promo": {"kind": "ended", "text": "Black Friday: $1 per month for the first 3 months, or 50% off the first year, ended"}
+  },
+  {
+   "diff_id": "bitdefender-2026-12-02T19",
+   "kind": "promo",
+   "why": "The Black Friday banner became “CyberSales” with the same Save up to 55%; list and first-year prices ($109.99, $49.99) are unchanged.",
+   "detail": null,
+   "record": null,
+   "promo": {"kind": "changed", "text": "Black Friday Limited Time deals renamed CyberSales Limited Time deals, still save up to 55%"}
+  },
+  {
+   "diff_id": "smoobu-2026-12-02T19",
+   "kind": "noise",
+   "why": "Only cents-level differences in the USD and GBP renderings of the euro prices; euro prices unchanged.",
+   "detail": null,
+   "record": null,
+   "promo": null
+  },
+  {
+   "diff_id": "socialbee-2026-12-02T19",
+   "kind": "promo",
+   "why": "The Black Friday offer (70% off monthly for 3 months, 50% off yearly) ended and the page reverted to normal pricing with a “Yearly (16% off)” toggle; yearly prices now show $290, $490, $990 a year.",
+   "detail": null,
+   "record": null,
+   "promo": {"kind": "ended", "text": "Black Friday: 70% off monthly plans for 3 months and 50% off yearly plans ended"}
+  },
+  {
+   "diff_id": "moosend-2026-12-02T19",
+   "kind": "feature_move",
+   "why": "The BFCM50 offer was replaced by “Save 20%” on annual billing, and the feature list under the plans dropped AI Writer, Real-Time Reports and A/B Testing while adding Transactional Emails, SSO & SAML and Account Manager.",
+   "detail": "line",
+   "record": {
+    "group": "pack",
+    "delta": "Feature list changed",
+    "short": "The plan feature list drops AI Writer, Real-Time Reports and A/B Testing and adds Transactional Emails, SSO & SAML and Account Manager.",
+    "pattern": "Unbundling",
+    "seg": "B2B",
+    "ai": true,
+    "planLevel": "all",
+    "reach": 2
+   },
+   "promo": null
+  },
+  {
+   "diff_id": "medrecords-ai-2026-12-02T19",
+   "kind": "support",
+   "why": "Page redesigned; page rates (10¢, 8¢, 5¢) and report price unchanged. Team and Enterprise now mention up to 3 training sessions and Self-Service access opens at signup, which are services and onboarding changes.",
+   "detail": null,
+   "record": null,
+   "promo": null
+  },
+  {
+   "diff_id": "asodesk-2026-12-02T19",
+   "kind": "trial",
+   "why": "“No credit card required” was removed from the trial and free-plan buttons; prices and plan contents are unchanged.",
+   "detail": null,
+   "record": null,
+   "promo": null
+  },
+  {
+   "diff_id": "alpaca-2026-12-02T19",
+   "kind": "noise",
+   "why": "Only a relative “Updated 7 days ago” label changed.",
+   "detail": null,
+   "record": null,
+   "promo": null
+  },
+  {
+   "diff_id": "aisdr-2026-12-02T19",
+   "kind": "promo",
+   "why": "The Black Friday Double banner was removed.",
+   "detail": null,
+   "record": null,
+   "promo": {"kind": "ended", "text": "Black Friday Double: monthly and annual plans bought by 1 Dec get twice the leads, ended"}
+  }
+ ]
+}
