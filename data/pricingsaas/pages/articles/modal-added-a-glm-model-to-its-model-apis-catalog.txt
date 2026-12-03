@@ -1,0 +1,43 @@
+Skip to content
+Sign in
+⌘K
+Sign inGet started
+Back
+Pricing briefing
+M
+Modal
+PACKAGING CHANGE
+Modal added a GLM model to its Model APIs catalog
+By Rob Litterst, Co-founder, PricingSaaS
+Published Dec 3, 2026
+Modal added the GLM 5.4 model to its Model APIs catalog.
+See before and after
+Enlarge
+Modal’s pricing page · Change detected Dec 3, 2026
+What changed
+Modal added GLM 5.4 to its Model APIs catalog, pricing it at $1.40 per 1M prompt tokens, $0.26 per 1M cached prompt tokens and $4.40 per 1M completion tokens, per Modal's pricing page as of Dec 3, 2026.
+The new row sits directly below GLM 5.3 and shows the same three rates, per Pulse's capture. It joins other per-token entries Modal has added to the same catalog this fall, including Inkling 2 Small and DeepSeek V4.1 Flash.
+Why it matters
+For a product leader watching usage-based AI pricing, this is less about GLM 5.4 itself and more about what the catalog is becoming: another meter next to GPU seconds. Modal now prices open-weight and third-party models individually, by token, the same way it meters compute, so a team evaluating hosted inference has to compare per-token rates model-by-model instead of trusting one blended rate card.
+Watch whether Modal keeps adding frontier open-weight models at this pace or starts consolidating pricing tiers once the catalog gets large enough that per-model rate-shopping becomes a support burden.
+In context
+GLM 5.4 joined Modal's Model APIs catalog the day after a GPU rate increase landed on Dec 2, 2026. Pulse has tracked 9 Modal pricing changes in the last 90 days, well above its historical average of one every 39 days since Modal was first tracked on Jan 1, 2024, so its pace has picked up. The Model APIs catalog has grown steadily since Modal added Inkling 2 Small on Nov 13, 2026, then revealed per-token pricing for 12 open-weight models on Nov 16, 2026 and added DeepSeek V4.1 Flash on Nov 26, 2026, and GLM 5.4 is the latest entry in that run. Credits-and-usage-billing moves like this are common across the companies Pulse tracks: Pulse logged 539 such changes across 322 companies in the last 180 days, led by Pika (14) and Luma AI (10). The sharper read is that Modal is building a per-token model marketplace on top of its GPU rate card rather than bundling model access into compute pricing, which keeps its headline GPU rates simple while the real cost complexity shifts to the model list.
+Common questions
+How would this change a monthly bill for heavy GLM 5.4 usage?
+Multiply Modal's published per-token rate for GLM 5.4 by your expected monthly prompt, cached-prompt and completion token volumes; Modal has not published a volume discount for the model, so the listed rate is what to budget against.
+Should we expect Modal to keep adding models at this pace?
+Modal doesn't publish a roadmap for the Model APIs catalog, so check the pricing page directly rather than assume a fixed release cadence, and budget each new model as its own line item since rates vary model to model even at similar context-window sizes.
+Sources
+Pulse: Modal pricing changes, Dec 3, 2026pricingsaas.com/companies/modal/diffs/2026D337
+Modal pricing pagemodal.com/pricing
+Keep exploring
+All changes from ModalAll pricing news
+A
+Attio
+Attio added higher Ask Attio credit counts to its pricing table
+R
+Retool
+Retool cut AI credits for Team and Business plans
+C
+Cognition
+Cognition capped concurrent sessions on its Teams plan

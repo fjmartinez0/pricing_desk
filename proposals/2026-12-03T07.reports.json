@@ -1,0 +1,128 @@
+{
+ "type": "reports",
+ "run": "2026-12-03T07",
+ "items": [
+  {
+   "report_id": "together:2026-W50",
+   "company": "together-ai",
+   "new_company": null,
+   "kind": "new_feature",
+   "why": "Step 5 model added to the serverless inference price list; no existing price changed.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "synthesia:2026-W50",
+   "company": "synthesia",
+   "new_company": null,
+   "kind": "new_feature",
+   "why": "ChatGPT plugin and Claude connector integrations added; no price, limit or tier changed.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "perplexity:2026-W50",
+   "company": "perplexity",
+   "new_company": null,
+   "kind": "wording",
+   "why": "Grok 4.7 swapped for Gemini 4 Hydrogen in the Pro+ model roster card; no price, limit or tier placement changed.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "otter:2026-W50",
+   "company": "otter-ai",
+   "new_company": null,
+   "kind": "new_feature",
+   "why": "Automatic Transcription language support widened from 6 to 17 languages; a capability addition with no price, quota or plan placement change.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "openai:2026-W50",
+   "company": "openai",
+   "new_company": null,
+   "kind": "feature_move",
+   "why": "Dots proactive assistant moved down from Pro-only to also included in Plus, with no price change.",
+   "detail": "card",
+   "record": {
+    "group": "down",
+    "delta": "Pro → Plus",
+    "deltaSub": "Dots assistant now in Plus",
+    "short": "OpenAI’s Dots proactive assistant, previously Pro-only, is now included in the $20 Plus plan (No → Yes).",
+    "headline": "OpenAI added its Dots proactive assistant to the Plus plan, where the comparison table previously showed No and limited it to Pro.",
+    "pattern": "AI moves between tiers",
+    "seg": "Both",
+    "ai": true,
+    "planLevel": "entry",
+    "reach": 3,
+    "plan": "Plus",
+    "rows": [
+     [
+      "Dots proactive assistant, Plus plan",
+      "No",
+      "Yes"
+     ]
+    ],
+    "who": "Plus subscribers get Dots at their existing price; Pro, previously the only plan with Dots, loses that exclusive.",
+    "stated": null,
+    "statedUrl": null,
+    "read": "OpenAI appears to be broadening access to a premium agent feature to widen the mid-priced plan’s appeal, which narrows what separates Pro from Plus. Neither plan’s price moved.",
+    "caveat": "Based on PricingSaaS’s saved comparison-table diff; not yet confirmed against OpenAI’s own page.",
+    "model": "Seat",
+    "modelBefore": "Seat",
+    "modelAfter": "Seat",
+    "appliesTo": "all",
+    "magnitude": null
+   },
+   "promo": null
+  },
+  {
+   "report_id": "modal:2026-W50#2",
+   "company": "modal",
+   "new_company": null,
+   "kind": "new_feature",
+   "why": "GLM 5.4 added to the Model APIs catalog; a new model entry that changes no existing price.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "klaviyo:2026-W50",
+   "company": "klaviyo",
+   "new_company": null,
+   "kind": "price_reveal",
+   "why": "Add-on prices previously shown only as 'Add on' (Composer, Customer Agent, Helpdesk, support) are now displayed for the first time.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "intercom:2026-W50",
+   "company": "intercom",
+   "new_company": null,
+   "kind": "duplicate",
+   "why": "Early Stage discount 96% → 93% and the $30 → $65 example price are already recorded as intercom-2026w49 (same change, dated one week earlier by our capture).",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "elevenlabs:2026-W50",
+   "company": "elevenlabs",
+   "new_company": null,
+   "kind": "promo",
+   "why": "Black Friday offer of up to 55% off Creator and Pro annual plans ended and was replaced by the existing first-month-for-$1 banner.",
+   "detail": "line",
+   "record": null,
+   "promo": {
+    "kind": "ended",
+    "text": "Black Friday offer of up to 55% off Creator and Pro annual plans has ended; first month for $1 banner remains until 15 Dec"
+   }
+  }
+ ]
+}

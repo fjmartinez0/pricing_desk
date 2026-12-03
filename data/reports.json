@@ -106922,7 +106922,7 @@
    ],
    "title": "Devin: Pro/Max concurrent session limit raised 10→150, Teams capped at 150 — Dec 1, 2026 · PricingSaaS Pulse",
    "first_seen_run": "2026-12-01T07",
-   "status": "decided",
+   "status": "done",
    "attempts": 0,
    "waits": 4,
    "company": "cognition",
@@ -106972,7 +106972,7 @@
     },
     "promo": null
    },
-   "outcome": null,
+   "outcome": "added cognition-2026w50",
    "decided_run": "2026-12-01T07"
   },
   {
@@ -107291,7 +107291,7 @@
    ],
    "title": "Framer slashes Pro plan 50% for first year in Cyber Monday deal — Dec 1, 2026 · PricingSaaS Pulse",
    "first_seen_run": "2026-12-01T07",
-   "status": "decided",
+   "status": "done",
    "attempts": 0,
    "waits": 4,
    "company": "framer",
@@ -107305,7 +107305,7 @@
      "text": "Cyber Monday: 50% off the first year of Pro"
     }
    },
-   "outcome": null,
+   "outcome": "promo framer-promo-2026w50",
    "decided_run": "2026-12-01T07"
   },
   {
@@ -107521,7 +107521,7 @@
    "first_seen_run": "2026-12-02T07",
    "status": "decided",
    "attempts": 0,
-   "waits": 2,
+   "waits": 3,
    "company": "modal",
    "decision": {
     "kind": "price_increase",
@@ -107679,6 +107679,308 @@
    },
    "outcome": "dropped (new_feature)",
    "decided_run": "2026-12-02T07"
+  },
+  {
+   "report_id": "together:2026-W50",
+   "ps_slug": "together",
+   "week": "2026-W50",
+   "change_date": "2026-12-03",
+   "urls": [
+    "https://pricingsaas.com/companies/together/diffs/2026D337"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/together__2026D337.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/together-added-a-new-model-to-its-inference-lineup.txt"
+   ],
+   "title": "Together AI: Added Step 5 model to serverless inference pricing table: $1.00 input, $2.70 output, $0.10 cached input per… — Dec 3, 2026 · PricingSaaS Pulse",
+   "first_seen_run": "2026-12-03T07",
+   "status": "done",
+   "attempts": 0,
+   "waits": 0,
+   "company": "together-ai",
+   "decision": {
+    "kind": "new_feature",
+    "why": "Step 5 model added to the serverless inference price list; no existing price changed.",
+    "detail": "line",
+    "record": null,
+    "promo": null
+   },
+   "outcome": "dropped (new_feature)",
+   "decided_run": "2026-12-03T07"
+  },
+  {
+   "report_id": "intercom:2026-W50",
+   "ps_slug": "intercom",
+   "week": "2026-W50",
+   "change_date": "2026-12-03",
+   "urls": [
+    "https://pricingsaas.com/companies/intercom/diffs/2026D337"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/intercom__2026D337.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/intercom-ran-an-a-b-test-on-its-early-stage-discount.txt"
+   ],
+   "title": "Intercom: Early Stage startup discount cut from 96% to 93% off; example Early Stage price rises from $30/mo to $65/mo — Dec 3, 2026 · PricingSaaS Pulse",
+   "first_seen_run": "2026-12-03T07",
+   "status": "done",
+   "attempts": 0,
+   "waits": 0,
+   "company": "intercom",
+   "decision": {
+    "kind": "duplicate",
+    "why": "Early Stage discount 96% → 93% and the $30 → $65 example price are already recorded as intercom-2026w49 (same change, dated one week earlier by our capture).",
+    "detail": "line",
+    "record": null,
+    "promo": null
+   },
+   "outcome": "dropped (duplicate)",
+   "decided_run": "2026-12-03T07"
+  },
+  {
+   "report_id": "elevenlabs:2026-W50",
+   "ps_slug": "elevenlabs",
+   "week": "2026-W50",
+   "change_date": "2026-12-03",
+   "urls": [
+    "https://pricingsaas.com/companies/elevenlabs/diffs/2026D337"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/elevenlabs__2026D337.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/elevenlabs-ended-its-black-friday-discount.txt"
+   ],
+   "title": "ElevenLabs ends its Black Friday deal of up to 55% off — Dec 3, 2026 · PricingSaaS Pulse",
+   "first_seen_run": "2026-12-03T07",
+   "status": "done",
+   "attempts": 0,
+   "waits": 0,
+   "company": "elevenlabs",
+   "decision": {
+    "kind": "promo",
+    "why": "Black Friday offer of up to 55% off Creator and Pro annual plans ended and was replaced by the existing first-month-for-$1 banner.",
+    "detail": "line",
+    "record": null,
+    "promo": {
+     "kind": "ended",
+     "text": "Black Friday offer of up to 55% off Creator and Pro annual plans has ended; first month for $1 banner remains until 15 Dec"
+    }
+   },
+   "outcome": "corroborates elevenlabs-promo-2026w50, elevenlabs-promo-2026w50-2",
+   "decided_run": "2026-12-03T07"
+  },
+  {
+   "report_id": "klaviyo:2026-W50",
+   "ps_slug": "klaviyo",
+   "week": "2026-W50",
+   "change_date": "2026-12-03",
+   "urls": [
+    "https://pricingsaas.com/companies/klaviyo/diffs/2026D337"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/klaviyo__2026D337.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/klaviyo-revealed-its-customer-agent-add-on-price.txt"
+   ],
+   "title": "Klaviyo reveals add-on prices: Customer Agent hits $700/mo, Helpdesk $40/mo — Dec 3, 2026 · PricingSaaS Pulse",
+   "first_seen_run": "2026-12-03T07",
+   "status": "done",
+   "attempts": 0,
+   "waits": 0,
+   "company": "klaviyo",
+   "decision": {
+    "kind": "price_reveal",
+    "why": "Add-on prices previously shown only as 'Add on' (Composer, Customer Agent, Helpdesk, support) are now displayed for the first time.",
+    "detail": "line",
+    "record": null,
+    "promo": null
+   },
+   "outcome": "dropped (price_reveal)",
+   "decided_run": "2026-12-03T07"
+  },
+  {
+   "report_id": "modal:2026-W50#2",
+   "ps_slug": "modal",
+   "week": "2026-W50",
+   "change_date": "2026-12-03",
+   "urls": [
+    "https://pricingsaas.com/companies/modal/diffs/2026D337"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/modal__2026D337.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/modal-added-a-glm-model-to-its-model-apis-catalog.txt"
+   ],
+   "title": "Modal: GLM 5.4 model added to Model APIs — Dec 3, 2026 · PricingSaaS Pulse",
+   "first_seen_run": "2026-12-03T07",
+   "status": "done",
+   "attempts": 0,
+   "waits": 0,
+   "company": "modal",
+   "decision": {
+    "kind": "new_feature",
+    "why": "GLM 5.4 added to the Model APIs catalog; a new model entry that changes no existing price.",
+    "detail": "line",
+    "record": null,
+    "promo": null
+   },
+   "outcome": "dropped (new_feature)",
+   "decided_run": "2026-12-03T07"
+  },
+  {
+   "report_id": "synthesia:2026-W50",
+   "ps_slug": "synthesia",
+   "week": "2026-W50",
+   "change_date": "2026-12-03",
+   "urls": [
+    "https://pricingsaas.com/companies/synthesia/diffs/2026D337"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/synthesia__2026D337.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/synthesia-added-its-chatgpt-plugin-and-claude-connector.txt"
+   ],
+   "title": "Synthesia adds ChatGPT and Claude integrations to create videos in-chat — Dec 3, 2026 · PricingSaaS Pulse",
+   "first_seen_run": "2026-12-03T07",
+   "status": "done",
+   "attempts": 0,
+   "waits": 0,
+   "company": "synthesia",
+   "decision": {
+    "kind": "new_feature",
+    "why": "ChatGPT plugin and Claude connector integrations added; no price, limit or tier changed.",
+    "detail": "line",
+    "record": null,
+    "promo": null
+   },
+   "outcome": "dropped (new_feature)",
+   "decided_run": "2026-12-03T07"
+  },
+  {
+   "report_id": "perplexity:2026-W50",
+   "ps_slug": "perplexity",
+   "week": "2026-W50",
+   "change_date": "2026-12-03",
+   "urls": [
+    "https://pricingsaas.com/companies/perplexity/diffs/2026D337"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/perplexity__2026D337.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/perplexity-swapped-its-grok-model-for-gemini-in-pro-lineup.txt"
+   ],
+   "title": "Perplexity AI swaps Grok 4.7 for Gemini 4 Hydrogen in Pro+ model lineup — Dec 3, 2026 · PricingSaaS Pulse",
+   "first_seen_run": "2026-12-03T07",
+   "status": "done",
+   "attempts": 0,
+   "waits": 0,
+   "company": "perplexity",
+   "decision": {
+    "kind": "wording",
+    "why": "Grok 4.7 swapped for Gemini 4 Hydrogen in the Pro+ model roster card; no price, limit or tier placement changed.",
+    "detail": "line",
+    "record": null,
+    "promo": null
+   },
+   "outcome": "dropped (wording)",
+   "decided_run": "2026-12-03T07"
+  },
+  {
+   "report_id": "otter:2026-W50",
+   "ps_slug": "otter",
+   "week": "2026-W50",
+   "change_date": "2026-12-03",
+   "urls": [
+    "https://pricingsaas.com/companies/otter/diffs/2026D337"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/otter__2026D337.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/otter-expanded-automatic-transcription-with-many-new-languages-including-korean-and-italian.txt"
+   ],
+   "title": "Otter nearly triples transcription languages to 17, adds Korean and Italian — Dec 3, 2026 · PricingSaaS Pulse",
+   "first_seen_run": "2026-12-03T07",
+   "status": "done",
+   "attempts": 0,
+   "waits": 0,
+   "company": "otter-ai",
+   "decision": {
+    "kind": "new_feature",
+    "why": "Automatic Transcription language support widened from 6 to 17 languages; a capability addition with no price, quota or plan placement change.",
+    "detail": "line",
+    "record": null,
+    "promo": null
+   },
+   "outcome": "dropped (new_feature)",
+   "decided_run": "2026-12-03T07"
+  },
+  {
+   "report_id": "openai:2026-W50",
+   "ps_slug": "openai",
+   "week": "2026-W50",
+   "change_date": "2026-12-03",
+   "urls": [
+    "https://pricingsaas.com/companies/openai/diffs/2026D337"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/openai__2026D337.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/openai-brought-dots-to-its-plus-plan.txt"
+   ],
+   "title": "OpenAI: Dots AI assistant added to Plus plan (previously Pro-only) — Dec 3, 2026 · PricingSaaS Pulse",
+   "first_seen_run": "2026-12-03T07",
+   "status": "done",
+   "attempts": 0,
+   "waits": 0,
+   "company": "openai",
+   "decision": {
+    "kind": "feature_move",
+    "why": "Dots proactive assistant moved down from Pro-only to also included in Plus, with no price change.",
+    "detail": "card",
+    "record": {
+     "group": "down",
+     "delta": "Pro → Plus",
+     "deltaSub": "Dots assistant now in Plus",
+     "short": "OpenAI’s Dots proactive assistant, previously Pro-only, is now included in the $20 Plus plan (No → Yes).",
+     "headline": "OpenAI added its Dots proactive assistant to the Plus plan, where the comparison table previously showed No and limited it to Pro.",
+     "pattern": "AI moves between tiers",
+     "seg": "Both",
+     "ai": true,
+     "planLevel": "entry",
+     "reach": 3,
+     "plan": "Plus",
+     "rows": [
+      [
+       "Dots proactive assistant, Plus plan",
+       "No",
+       "Yes"
+      ]
+     ],
+     "who": "Plus subscribers get Dots at their existing price; Pro, previously the only plan with Dots, loses that exclusive.",
+     "stated": null,
+     "statedUrl": null,
+     "read": "OpenAI appears to be broadening access to a premium agent feature to widen the mid-priced plan’s appeal, which narrows what separates Pro from Plus. Neither plan’s price moved.",
+     "caveat": "Based on PricingSaaS’s saved comparison-table diff; not yet confirmed against OpenAI’s own page.",
+     "model": "Seat",
+     "modelBefore": "Seat",
+     "modelAfter": "Seat",
+     "appliesTo": "all",
+     "magnitude": null
+    },
+    "promo": null
+   },
+   "outcome": "added openai-2026w50",
+   "decided_run": "2026-12-03T07"
   }
  ]
 }

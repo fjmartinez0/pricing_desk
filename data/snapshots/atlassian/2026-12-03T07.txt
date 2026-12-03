@@ -1,0 +1,754 @@
+=== https://www.atlassian.com/software/bitbucket/pricing ===
+___
+Plans & pricing
+Team Size:
+users
+Recommended
+Free
+Free forever for up to 5 users
+$0
+Get it now
+Standard
+For growing teams to collaborate on code and CI/CD
+$3.65
+per user / month
+Start free trial
+Premium
+Accelerate velocity with AI & automation
+$8
+per user / month
+Start free trial
+Compare features
+Free
+Standard
+Premium
+Core Features
+User limit per instance
+This is the maximum number of users or user licenses you can add to each of your Bitbucket instances.
+Free
+Up to 5 users
+Standard
+Unlimited
+Premium
+Unlimited
+Total workspace storage limit
+Free
+1 GB
+Standard
+no limit
+Premium
+no limit
+Build minutes
+Build minutes are minutes executing a pipeline for building, testing, and deploying with Bitbucket Pipelines. Think of build minutes as those minutes when your pipeline status is "In progress." Learn more.
+Free
+50 minutes per month
+Standard
+2,500 minutes per month
+Premium
+3,500 minutes per month
+Additional build minutes
+If you need more build minutes than your plan allows, you can buy 1,000 more minutes for $10 a month. See how to buy more minutes.
+Free
+Standard
+$10 per 1,000 additional build minutes, per month
+Premium
+$10 per 1,000 additional build minutes, per month
+Git LFS (Large File Storage)
+Using Git LFS, large files are kept in parallel storage to your code and lightweight references are stored in your Git repository. This feature is useful for teams that work with large media files like video. Learn more.
+If you need to buy more LFS, you can buy 100 GB more for $10 a month. See how to buy more storage.
+Free
+1 GB
+Standard
+5 GB
+Premium
+10 GB
+Code insights
+Code insights compiles results from scanning, testing, and analysis tools in a pull request, giving reviewers context before approving changes.
+The free plan provides results from up to three third-party integrations. Paid plans give you results from an unlimited number of integrations.
+Learn More
+Free
+Three integrations
+Standard
+Three integrations
+Premium
+Unlimited
+Deployment environments
+Monitor all the deployments you run through Bitbucket Pipelines so your team gets visibility into what’s running in each environment and each deployment’s status.
+The free plans lets teams track up to 10 deployment environments. Paid plans let you view up to 50 deployment environments.
+Learn More
+Free
+10
+Standard
+100
+Premium
+100
+Packages
+Built-in package registry in Bitbucket Cloud. Publish, manage, and consume artifacts, starting with container images, fully integrated with your workspace & repositories.
+Learn more
+Free
+Standard
+Premium
+Storage limit
+Free
+Standard
+1GB, $0.35/GB/mo additional
+Premium
+2GB, $0.35/GB/mo additional
+Network transfer
+Free
+Standard
+5GB, $0.70/GB/mo additional
+Premium
+7GB, $0.70/GB/mo additional
+Premium self-hosted runners
+Premium self-hosted runners are licensed based on the maximum number of concurrent builds that can be executed across your workspace's pool of runners.
+Learn more
+Free
+1 build slot
+Standard
+1 build slot, $15 per additional slot
+Premium
+2 build slots, $15 per additional slot
+Unlimited private repositories
+Free
+Standard
+Premium
+Jira integration
+Create branches and view contextual development and deployment info from Bitbucket within a Jira issue. This integration lets you automatically transition issues when Bitbucket actions (for example, after a pull request is created or closed) are performed. View and edit issues directly in Bitbucket.
+Learn More
+Free
+Standard
+Premium
+CI/CD (continuous integration and continuous delivery)
+Automatically start builds, tests, and deploys through integrated CI/CD with Bitbucket Pipelines.
+Bitbucket Pipelines is managed as code: commit a yaml file with your CLI (command line interface) commands and environment variables, then kick builds off instantly. Whether you want to deploy, test, monitor, or analyze code, Pipelines gives you integrations with the tools you know.
+Learn More
+Free
+Standard
+Premium
+Unlimited pull request reviewers
+With pull requests in Bitbucket, there are no limits to how many reviewers you can add, helping ensure the correct people are always able to see and approve changes.
+Free
+Standard
+Premium
+Merge checks
+Merge checks let you recommend certain conditions on pull request merges are met for individual branches.
+These checks include builds passing, minimum number of reviewers, and completion of all pull request tasks.
+Learn More
+Free
+Standard
+Premium
+Merge queues
+Keep your main branch green. Merge queues test each approved pull request against the latest code and merge them in order, so conflicting changes don’t break your build.
+Requires Bitbucket Pipelines.
+Learn more
+Free
+Standard
+Premium
+AI-powered pull request descriptions
+Atlassian Intelligence (AI)-assisted pull request descriptions analyzes your code changes and commit messages to gain a deep understanding of the context behind your work. It then uses this information to generate a PR description that effectively captures the key aspects of your changes.
+Learn More
+Free
+Standard
+Premium
+AI-enhanced summaries in editor prompts
+Elevate your editing experience with summaries generated by Atlassian Intelligence directly in the Bitbucket editor prompt, providing quick insights and context for efficient content creation.
+Learn More
+Free
+Standard
+Premium
+AI-driven pull request comment creation with custom prompts
+Reviewers can use Atlassian Intelligence to interactively suggest code changes, and more.
+Learn More
+Free
+Standard
+Premium
+AI-enabled spelling, grammar, and tone editing in pull requests
+Atlassian Intelligence (AI)-assisted editing in Bitbucket can be used to:
+Improve writing
+Shorten writing
+Fix spelling & grammar
+Change tone (casual, educational, empathetic, neutral, professional)
+Learn More
+Free
+Standard
+Premium
+Atlassian Rovo
+Use Rovo credits to review code, build agentic workflows in Bitbucket Pipelines, and more.
+Free
+Standard
+25 Rovo credits per user per month
+Premium
+70 Rovo credits per user per month
+Dynamic CI/CD pipelines
+Manage intelligent CI/CD workflows at both the repo and workspace level (at scale) via logic stored in-code. Developers can dynamically modify their CI/CD workflow at runtime based on their code changes, internal compliance policies, or information stored in other tools. This enables better pipeline governance and allows developers to focus on their code instead of writing CI/CD scripts.
+Free
+Standard
+Premium
+Security & Compliance
+Atlassian Guard (SSO, audit logs)
+An Atlassian Guard subscription enables centralized security and governance across all your Atlassian cloud products. Gain peace of mind with enterprise-grade security controls, including:
+SAML single sign-on (SSO)
+Organization audit log
+Learn more about Atlassian Guard.
+Free
+Requires Atlassian Guard subscription
+Standard
+Requires Atlassian Guard subscription
+Premium
+Requires Atlassian Guard subscription
+Resource-scoped Access Tokens
+Access Tokens are linked to a repository, project, or workspace. Tokens can be used for scripting tasks and integrating tools with Bitbucket Cloud.
+Access Tokens are designed to be used for a single application with limited permissions, so they don't require two-step verification.
+These tokens aren’t connected to a user account, so integrations don’t break when users change roles or leave the company.
+Learn More
+Free
+Repository level
+Standard
+Repository level
+Premium
+Repository, project, and workspace
+Encryption in transit and at rest
+All customer data stored within Atlassian cloud products and services is encrypted in transit over public networks using Transport Layer Security (TLS) 1.2+ with Perfect Forward Secrecy (PFS) to protect it from unauthorized disclosure or modification.
+Data drives on servers holding code, customer data and attachments use full disk, industry-standard AES-256 encryption at rest.
+Learn more about encryption.
+Free
+Standard
+Premium
+Business continuity and disaster recovery
+Our Disaster Recovery Program consists of a several practices to ensure the appropriate levels of governance, oversight, and testing.
+Learn more about security practices.
+Free
+Standard
+Premium
+IP allowlisting
+With IP allowlisting, users will only be able to interact (view, push, clone, and more) with your account’s private content if they're accessing Bitbucket from an IP address you’ve designated and know is safe.
+Learn More
+Free
+Standard
+Premium
+Enforced merge checks
+Enforced merge checks let you require certain conditions are met on pull request merges for individual branches or branch patterns. These checks include builds passing, minimum number of reviewers, and completion of all pull request tasks.
+If these conditions aren’t met, Bitbucket won’t allow the pull request to merge. You can also reset approvals when the source branch is modified.
+Learn More
+Free
+Standard
+Premium
+Required two-step verification
+Required two-step verification (also known as "2FA") means users will need to have 2FA enabled to interact (view, push, clone, and more) with your account’s private content.
+Learn More
+Free
+Standard
+Premium
+Scale CI workflows
+Reduce duplication and simplify management of pipeline configurations. Create CI workflows that meet your organizations needs and enable all your teams to use the same workflow.
+Learn More
+Free
+Standard
+Premium
+Deployment permissions
+Configure deployment permissions to control who can do deployments, and from which branch. This is customizable for each environment to help protect your customers without slowing down your team.
+For example, you can enable only admins to deploy to a critical environment such as production, ensuring that only trusted users can trigger a deployment.
+Learn More
+Free
+Standard
+Premium
+Enforced signed commits
+Strengthen security and compliance by requiring that every commit in your repository is authenticated.
+Free
+Standard
+Premium
+Support
+Free
+Community only
+Standard
+Premium
+Guaranteed uptime SLA
+Free
+Standard
+Premium
+99.9%
+Data Center Products
+Data Center is our self-managed product offering for customers with strict regulatory or security requirements. To learn more about this offering, please contact us.
+Contact Us
+Learn more
+Get more details
+Definitions of user, workspace, build minute, and file storage
+A user is anyone who is a member of your Bitbucket workspace.
+A workspace is a collaborative model that provides a single default user experience for how you collaborate across your organization. A workspace houses all repositories, users, and groups in one centralized space. Workspaces are elastic, growing with your team to be as big as you need, supporting thousands of users, or staying as small as you want, down to a single user. A workspace allows you to more easily invite others to work together on repositories, monitor and control access to repositories, and manage third-party apps.
+Build minutes measure CI/CD pipeline execution time on Atlassian cloud runners. Total build minutes is calculated based on runner size used, for example, a 5-minute step on a 2× runner would count as 10 build minutes.
+1 GB of file storage is the available storage space, currently through LFS, for media or other large files. This storage space is in addition to 1 GB of storage per repository. You share build minutes and storage with all users on your workspace.
+Payment info
+We accept credit cards (including MasterCard, Visa or American Express) on our secure online order form, which you’ll see at the end of your signup.
+Free, Standard, and Premium plan details
+Bitbucket is free for individuals and small teams with up to 5 users, with unlimited public and private repositories. You also get 1 GB file storage for LFS and 50 build minutes to get started with Pipelines. You share build minutes and storage with all users in your workspace.
+You can always change your plan at a later time. If you’re an admin, change your plan from Standard to Premium (or vice versa) by opening your workspace settings, selecting ‘Plan details’ then ‘Change plan.’
+The Standard plan includes all the current features in Bitbucket including the option to purchase additional allowances for LFS and Pipelines.
+The Premium plan is a pricing tier for teams that require granular admin controls, security, and auditing capabilities. In addition to everything the Standard plan offers, the Premium plan includes enforced merge checks, IP allowlisting, deployment permissions, and required two-step verification. See more about the Bitbucket Cloud Premium plan.
+Get a free community or academic subscription
+Community or academic subscriptions include unlimited private repositories for unlimited contributors which also includes 5 GB file storage for LFS and 500 build minutes for Pipelines to help you get started. You share build minutes and storage with all users on your team or personal account. Fees will apply for additional build minutes and file storage.
+For academic subscriptions: When you sign up with your academic email address, we’ll automatically convert your account to an unlimited academic plan. If your account doesn't automatically convert, apply to have your institution added.
+For community subscriptions: Atlassian supports organizations that seek to do good in the world. If yours is a non-profit charitable organization, you can apply for an Atlassian Bitbucket Cloud Community subscription.
+About cloud and self-managed options
+Important notice: We’re making changes to our Data Center products, including giving Bitbucket Data Center customers access to our new Bitbucket Hybrid License offering, which allows customers to continue using Bitbucket Data Center while unlocking the latest Bitbucket Cloud innovations, including AI and CI/CD, all under a single license. Learn more here.
+Our Cloud products provide a complete SaaS solution, ready-made for all Atlassian customers. With Cloud, we do the heavy lifting for you by providing built-in platform security and compliance, quick and simple set up, and financially backed SLAs for uptime and performance. Cloud comes with the added benefit of continuous innovation so your end-users will always have the latest and greatest features and functionality.
+Our Data Center products enable you the flexibility to deploy on an infrastructure of your choice. It’s best for those who have unique or complex operating requirements or need to scale beyond our current cloud user tiers. You’ll have complete control over data management, security, and compliance when you upgrade, and how you manage uptime and performance. We recommend Data Center for those who have stricter requirements and can’t move to cloud just yet.
+Learn more about the differences.
+Buying additional build minutes and Git LFS
+If you need more build minutes or Git LFS than your plan allows, you can buy additional minutes and storage. Get 1,000 more minutes or 100 GB for $10 a month. Learn more.
+Learn more about upcoming changes to usage based pricing.
+Migrating from Bitbucket Data Center?
+Try Bitbucket Cloud Premium at scale for the same number of users and duration as your Data Center license.
+Cloud migration trial
+Manage Preferences
+When you visit any website, it may store or retrieve information on your browser, mostly in the form of cookies. This information might be about you, your preferences, or your device, and is mostly used to make the site work as you expect. The information does not usually identify you directly, but it can give you a more personalized web experience. Because we respect your right to privacy, you can choose not to allow some types of cookies. Click on the different category headings to learn more and change our default settings. Blocking some types of cookies may impact your experience of the site and the services we are able to offer.
+More information
+Accept all
+Strictly Necessary Cookies
+Always Active
+These cookies are necessary for the website to function and cannot be switched off in our systems. They are usually only set in response to actions made by you which amount to a request for services, such as setting your privacy preferences, logging in or filling in forms. You can set your browser to block or alert you about these cookies, but some parts of the site will not then work. These cookies do not store any personally identifiable information.
+Targeting Cookies
+Always Active
+These cookies may be set through our site by our advertising partners. They may be used by those companies to build a profile of your interests and show you relevant adverts on other sites. They are based on uniquely identifying your browser and internet device. If you do not allow these cookies, you will experience less targeted advertising.
+Functional Cookies
+Always Active
+These cookies enable the website to provide enhanced functionality and personalisation. They may be set by us or by third party providers whose services we have added to our pages. If you do not allow these cookies then some or all of these services may not function properly.
+Performance Cookies
+Always Active
+These cookies allow us to count visits and traffic sources so we can measure and improve the performance of our site. They help us to know which pages are the most and least popular and see how visitors move around the site. If you do not allow these cookies we will not know when you have visited our site, and will not be able to monitor its performance.
+Cookie List
+Clear
+checkbox label
+label
+Apply
+Cancel
+Consent Leg.Interest
+checkbox label
+label
+checkbox label
+label
+checkbox label
+label
+Reject all
+Confirm my choices
+
+=== https://trello.com/pricing ===
+Skip to main content
+Features
+Solutions
+Plans
+Pricing
+Resources
+Log inGet Trello for free
+Explore the features that help your team succeed
+Meet Trello
+Trello makes it easy for your team to get work done. No matter the project, workflow, or type of team, Trello can help keep things organized. It’s simple – sign-up, create a board, and you’re off! Productivity awaits.
+Check out Trello
+Take a page out of these pre-built Trello playbooks designed for all teams
+See all teams
+Our product in action
+Use case: Task management
+Track progress of tasks in one convenient place with a visual layout that adds ‘ta-da’ to your to-do’s.
+Use case: Resource hub
+Save hours when you give teams a well-designed hub to find information easily and quickly.
+Use case: Project management
+Keep projects organized, deadlines on track, and teammates aligned with Trello.
+See all use cases
+Free plan
+For individuals or small teams looking to keep work organized.
+Take a tour of Trello
+Compare plans & pricing
+Whether you’re a team of 2 or 2,000, Trello’s flexible pricing model means you only pay for what you need.
+View Trello pricing
+Learn & connect
+Back
+Navigation
+Features
+Solutions
+Plans
+Pricing
+Resources
+Get Trello for freeLog in
+Explore the features that help your team succeed
+Inbox
+Capture every vital detail from emails, Slack, and more directly into your Trello Inbox.
+Planner
+Sync your calendar and allocate focused time slots to boost productivity.
+Automation
+Automate tasks and workflows with Trello.
+Power-Ups
+Power up your teams by linking their favorite tools with Trello plugins.
+Templates
+Give your team a blueprint for success with easy-to-use templates from industry leaders and the Trello community.
+Integrations
+Find the apps your team is already using or discover new ways to get work done in Trello.
+MCP server
+Connect Trello to any AI tool
+Meet Trello
+Trello makes it easy for your team to get work done. No matter the project, workflow, or type of team, Trello can help keep things organized. It’s simple – sign-up, create a board, and you’re off! Productivity awaits.
+Check out Trello
+Take a page out of these pre-built Trello playbooks designed for all teams
+Marketing teams
+Whether launching a new product, campaign, or creating content, Trello helps marketing teams succeed.
+Product management
+Use Trello’s management boards and roadmap features to simplify complex projects and processes.
+Engineering teams
+Ship more code, faster, and give your developers the freedom to be more agile with Trello.
+Design teams
+Empower your design teams by using Trello to streamline creative requests and promote more fluid cross-team collaboration.
+Startups
+From hitting revenue goals to managing workflows, small businesses thrive with Trello.
+Remote teams
+Keep your remote team connected and motivated, no matter where they’re located around the world.
+See all teams
+Our product in action
+Read though our use cases to make the most of Trello on your team.
+See all use cases
+Standard
+For teams that need to manage more work and scale collaboration.
+Premium
+Best for teams up to 100 that need to track multiple projects and visualize work in a variety of ways.
+Enterprise
+Everything your enterprise teams and admins need to manage projects.
+Free plan
+For individuals or small teams looking to keep work organized.
+Take a tour of Trello
+Compare plans & pricing
+Whether you’re a team of 2 or 2,000, Trello’s flexible pricing model means you only pay for what you need.
+View Trello pricing
+Learn & connect
+Trello guide
+Our easy to follow workflow guide will take you from project set-up to Trello expert in no time.
+Remote work guide
+The complete guide to setting up your team for remote work success.
+Webinars
+Enjoy our free Trello webinars and become a productivity professional.
+Customer stories
+See how businesses have adopted Trello as a vital part of their workflow.
+Developers
+The sky's the limit in what you can deliver to Trello users in your Power-Up!
+Help resources
+Need help? Articles and FAQs to get you unstuck.
+Helping teams work better, together
+Discover Trello use cases, productivity tips, best practices for team collaboration, and expert remote work advice.
+Check out the Trello blog
+Keep the boards, lists, and cards you love, and let AI do the busywork. Upgrade to unlock our new AI features, starting at $5 a month. Upgrade now
+Trello your way.
+Trusted by millions.
+Explore which option is right for you.
+Free
+$0USD
+Free for up to 10 collaborators per Workspace
+Capture your to-dos, get organized, and get sh*t done.
+Get started
+See what's included
+Included in Free:
+Unlimited cards
+Up to 10 boards per Workspace
+Quickly capture to-dos from email and Slack
+Inbox
+Unlimited Power-Ups per board
+Unlimited storage (10MB/file)
+250 Workspace command runs per month
+Custom backgrounds & stickers
+Unlimited activity log
+Assignee and due dates
+iOS and Android mobile apps
+2-factor authentication
+Standard
+$5USD
+Per user/month if billed annually ($6 billed monthly)
+Get more stuff done with AI features, unlimited boards, card mirroring, and more automation.
+Sign up now
+See what's included
+Everything in Free, plus:
+AI
+Unlimited boards
+Quickly capture to-dos from email, and Slack — powered by AI
+Planner
+Advanced checklists
+Card mirroring
+Custom Fields
+List colors
+Collapsible lists
+Unlimited storage (250MB/file)
+1,000 Workspace command runs per month
+Single board guests
+Saved searches
+Learn more about Standard
+Premium
+$10USD
+Per user/month if billed annually ($12.50 billed monthly)
+Add AI to your boards and admin controls to your toolkit. Plus, get more perspective with views.
+Try for free
+See what's included
+Everything in Standard, plus:
+AI
+Views: Calendar, Timeline, Table, Dashboard, and Map
+Workspace views: Table and Calendar
+Unlimited Workspace command runs
+Admin and security features
+Workspace-level templates
+Collections
+Observers
+Simple data export
+Learn more about Premium
+Enterprise
+$17.50USD
+Per user/month - billed annually ($210.00 annual price per user)
+Add enterprise-grade security and controls. This plan includes Atlassian Guard Standard and 24/7 Enterprise Admin support.
+Est. cost forusers
+Contact sales
+See what's included
+Everything in Premium, plus:
+Unlimited Workspaces
+Organization-wide permissions
+Organization-visible boards
+Public board management
+Multi-board guests
+Attachment permissions
+Power-Up administration
+Free SSO and user provisioning with Atlassian Guard
+Learn more about Enterprise
+Compare our plans
+Features
+Free
+Standard
+Premium
+Enterprise
+Unlimited cards
+True
+Quick capture
+Instantly capture to-dos, notes, and messages, from email and Slack.
+True
+Quick Capture powered by AI
+Instantly capture to-dos, notes, and messages from email and Slack using AI.
+False
+True
+Inbox
+Gather messages and to-dos in this personal space before organizing them into your boards.
+True
+Planner (view-only)
+View your scheduled cards on a calendar and synchronize events from your favorite tools.
+True
+Planner (full access)
+Drag and drop cards on a calendar to block any available time. Sync with more events in your favorite tools.
+False
+True
+AI Summarization
+Enhance Trello card descriptions and comments effortlessly with AI-driven content generation, grammar correction, and brainstorming.
+False
+True
+AI organization
+Spend less time organizing your board and more time doing. AI features in Trello generate checklists and images, add due dates, merge cards.
+Learn more
+False
+True
+AI-GENERATED BOARDS
+Describe your goal and instantly get a personalized, ready-to-use board to help you get started, complete with lists and cards.
+Learn more
+False
+True
+Card mirroring
+Keep your to-dos aligned across boards. Mirror a single card to multiple boards to view and edit it from anywhere.
+False
+True
+Built-in automation
+Powerful no-code automation is built into every Trello board.
+Start automating
+True
+Assignee and due dates
+True
+iOS and Android mobile apps
+Download mobile apps
+True
+Desktop app
+Download desktop app
+True
+Unlimited activity logs
+True
+Trello templates
+Give your team a blueprint for success with tried-and-true templates from the Trello community.
+Try a template
+True
+2-factor authentication
+True
+Mobile device management
+Enforce security controls on mobile app usage through built-in mobile device management (MDM) support for iOS and Android.
+True
+Unlimited power-ups
+Integrate with more than 200+ apps and tools your team depends on like Slack, Google Drive, Salesforce, and more directly into your Trello boards. (Note: Some Power-Ups by our partners require an additional subscription fee.)
+Learn more
+True
+Unlimited Workspace collaborators
+Up to 10 collaborators
+True
+Unlimited boards
+Create as many Trello boards as your team sees fit; from onboarding new hires, to sprint planning, and every team meeting agenda in between.
+False
+True
+Advanced checklists
+Break down projects into byte-sized tasks and get granular by assigning members and due dates to individual tasks.
+False
+True
+Custom fields
+Bring process and formality to your workflow by structuring information on Trello cards to the task at hand with Custom Fields.
+False
+True
+Collapsible lists
+Keep your Trello boards tidy and focus on what matters by easily hiding and revealing list details.
+Learn more
+False
+True
+List colors
+Brighten up your boards by using list colors to easily spot priorities and keep your to-dos organized and on track.
+Learn more
+False
+True
+Dashboard view
+Trello’s reporting tool lets you access real-time insights and communicate your team’s progress in a visual and meaningful way.
+Learn more
+False
+True
+Map view
+Plan an offsite, scout new office locations, or manage product distribution points by adding locations to your cards and visualizing them geographically on a map.
+Learn more
+False
+True
+Timeline view
+Plan your project, stay on top of every sprint, and see how all of the moving parts fit together over time with Timeline.
+Learn more
+False
+True
+Table View
+Bring a clearer perspective to all the work happening across a single board in a list format where you can create and edit cards in just a few clicks.
+Learn more
+False
+True
+Calendar view
+Calendar displays start dates, due dates, and advanced checklist items so you can see what lies ahead for your project and stay on top of today’s to-dos.
+Learn more
+False
+True
+Workspace table view
+See your projects and tasks across Workspaces and boards in a spreadsheet-style list that can be sorted and filtered to drill down to exactly the cards you need to see.
+Learn more
+False
+True
+Workspace calendar view
+Workspace calendar displays items with start dates and due dates across your projects and boards, so you can see what lies ahead for all your teamwork.
+Learn more
+False
+True
+Workspace-level templates
+False
+True
+Command run administration
+Premium or Enterprise administrators can disable commands on behalf of other users, and perform other command maintenance.
+False
+True
+Board collections
+Premium and Enterprise teams can use Board Collections to easily group boards together whether by Workspace, department, or major project.
+False
+True
+Observers
+Observers are a Premium security setting that limit a user’s actions within a board.
+False
+True
+Domain-restricted invites
+False
+True
+Deactivate members
+False
+True
+Simple data export
+False
+True
+Unlimited command runs
+False
+True
+SAML SSO via Atlassian Guard
+Atlassian Guard is a separate subscription that your company can enable across all your Atlassian products and starts at $4/month/user.
+Learn more
+Available
+True
+Unlimited workspaces
+False
+True
+Power-up administration
+False
+True
+Attachment restrictions
+False
+True
+Organization wide permissions
+False
+True
+Organization visible boards
+False
+True
+Public board management
+False
+True
+Support
+Learn more
+Community Support
+Local Business Hours
+24/5 Premium Support
+24/7 Enterprise Admin Support
+Didn’t find what you were looking for?
+Make a suggestion
+Frequently asked questions
++Does Trello offer a Premium free trial?
+We sure do. All users can enroll their Workspace in a free trial of Trello Premium. With that trial your Workspace will get access to create unlimited Trello boards, automate as much as you’d like, take advantage of Timeline, Dashboard, and other new views, and much more!
++Do you offer any discounted plans?
+Yes! Trello offers both a non-profit community discount as well as an education discount.
++What payment methods do you accept?
+You can purchase a monthly or annual Trello Standard or Premium subscription with any major credit card. We offer more options for Enterprise customers, if you’re interested in learning more about Trello Enterprise contact our sales team.
++How do I cancel my Trello Standard or Premium subscription?
+If you aren’t 100% satisfied with Trello Standard or Premium you may downgrade at any time. When a team downgrades from Standard or Premium, it retains its Standard or Premium features and unlimited boards until the end of its prepaid service period. At the end of its prepaid service period, it becomes a free Trello Workspace that can hold 10 boards. Learn more about canceling your Standard or Premium subscription here.
++How are users counted towards billing?
+A Trello user who is added as a member to a Workspace—either as a normal member or as a team admin—is considered a billable team member that is included in the cost of Trello Standard or Premium.
+Any Guest that is on more than one board within the Workspace is considered a Multi-Board Guest and is billed at the same rate as Standard or Premium Workspace members. See this page for more information on Multi-Board Guests.
++Is there an on-premises version of Trello?
+Trello is proudly a cloud-only product. We offer access via the web, desktop, and our awesome mobile apps.
++Can I have Trello Standard or Premium just for my own account?
+Trello Standard and Premium are designed for all teams—even teams of one! To upgrade to Standard or Premium you’ll need to create a Workspace and then upgrade that Workspace.
++How secure is Trello?
+Trello, Inc. (“we”, “us” or “our”) is SOC2 Type 2 certified—we receive and review our data hosting providers’ SOC1 and SOC2 reports every 6 months under NDA. Trello is ISO/IEC 27001 certified which validates our information security management system (ISMS) and the implementation of our security controls. More information is available on the Atlassian Trust Management System. Trello is PCI-DSS certified. Learn more about Trello’s security protocols here.
+Best-in-class security and centralized administration with Atlassian Guard
+SAML single sign-on
+Enforced 2FA
+Atlassian Guard is a separate subscription that your company can enable across all your Atlassian products and starts at $4/month/user. Trello is an Atlassian product.
+Learn more
+Manage Preferences
+When you visit any website, it may store or retrieve information on your browser, mostly in the form of cookies. This information might be about you, your preferences, or your device, and is mostly used to make the site work as you expect. The information does not usually identify you directly, but it can give you a more personalized web experience. Because we respect your right to privacy, you can choose not to allow some types of cookies. Click on the different category headings to learn more and change our default settings. Blocking some types of cookies may impact your experience of the site and the services we are able to offer.
+More information
+Accept all
+Strictly Necessary Cookies
+Always Active
+These cookies are necessary for the website to function and cannot be switched off in our systems. They are usually only set in response to actions made by you which amount to a request for services, such as setting your privacy preferences, logging in or filling in forms. You can set your browser to block or alert you about these cookies, but some parts of the site will not then work. These cookies do not store any personally identifiable information.
+Targeting Cookies
+Always Active
+These cookies may be set through our site by our advertising partners. They may be used by those companies to build a profile of your interests and show you relevant adverts on other sites. They are based on uniquely identifying your browser and internet device. If you do not allow these cookies, you will experience less targeted advertising.
+Functional Cookies
+Always Active
+These cookies enable the website to provide enhanced functionality and personalisation. They may be set by us or by third party providers whose services we have added to our pages. If you do not allow these cookies then some or all of these services may not function properly.
+Performance Cookies
+Always Active
+These cookies allow us to count visits and traffic sources so we can measure and improve the performance of our site. They help us to know which pages are the most and least popular and see how visitors move around the site. If you do not allow these cookies we will not know when you have visited our site, and will not be able to monitor its performance.
+Cookie List
+Clear
+checkbox label
+label
+Apply
+Cancel
+Consent Leg.Interest
+checkbox label
+label
+checkbox label
+label
+checkbox label
+label
+Reject all
+Confirm my choices
