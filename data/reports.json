@@ -107519,7 +107519,7 @@
    ],
    "title": "Modal raises GPU rates on B300, H100 and A100 as T4, L4 and A10 get cheaper — Dec 2, 2026 · PricingSaaS Pulse",
    "first_seen_run": "2026-12-02T07",
-   "status": "decided",
+   "status": "done",
    "attempts": 0,
    "waits": 4,
    "company": "modal",
@@ -107539,7 +107539,7 @@
     },
     "promo": null
    },
-   "outcome": null,
+   "outcome": "added modal-2026w50",
    "decided_run": "2026-12-02T07"
   },
   {
@@ -107981,6 +107981,337 @@
    },
    "outcome": "added openai-2026w50",
    "decided_run": "2026-12-03T07"
+  },
+  {
+   "report_id": "mindsdb:2026-W50#2",
+   "ps_slug": "mindsdb",
+   "week": "2026-W50",
+   "change_date": "2026-12-04",
+   "urls": [
+    "https://pricingsaas.com/companies/mindsdb/diffs/2026D338"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/mindsdb__2026D338.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/mindsdb-dropped-gpt-oss-120b-from-its-model-rate-table.txt"
+   ],
+   "title": "MindsDB drops GPT-OSS 120B, the failover for MindsHub Blaze, from rates — Dec 4, 2026 · PricingSaaS Pulse",
+   "first_seen_run": "2026-12-04T07",
+   "status": "done",
+   "attempts": 0,
+   "waits": 0,
+   "company": "mindsdb",
+   "decision": {
+    "kind": "feature_move",
+    "why": "The GPT-OSS 120B (Fireworks) model row ($0.15 input/$0.60 output per 1M, Plus plan) was removed from the model rate table; the existing records are different changes.",
+    "detail": "line",
+    "record": {
+     "group": "up",
+     "delta": "Model removed",
+     "short": "MindsDB removed the GPT-OSS 120B model row ($0.15 input / $0.60 output per 1M) from the Plus plan rate table.",
+     "pattern": "Limits tighten",
+     "seg": "B2B",
+     "ai": true,
+     "planLevel": "mid",
+     "reach": 1
+    },
+    "promo": null
+   },
+   "outcome": "added mindsdb-2026w50-2",
+   "decided_run": "2026-12-04T07"
+  },
+  {
+   "report_id": "deel:2026-W50",
+   "ps_slug": "deel",
+   "week": "2026-W50",
+   "change_date": "2026-12-04",
+   "urls": [
+    "https://pricingsaas.com/companies/deel/diffs/2026D338"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/deel__2026D338.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/deel-swapped-its-peo-discount-banner-for-an-event-ad.txt"
+   ],
+   "title": "Deel drops 3-month free PEO promo banner in favor of AI Summit event ad — Dec 4, 2026 · PricingSaaS Pulse",
+   "first_seen_run": "2026-12-04T07",
+   "status": "done",
+   "attempts": 0,
+   "waits": 0,
+   "company": "deel",
+   "decision": {
+    "kind": "promo",
+    "why": "Deel removed its banner offering 3 months free of PEO (replaced by an event banner); plan prices unchanged.",
+    "detail": "line",
+    "record": null,
+    "promo": {
+     "kind": "ended",
+     "text": "Banner offering 3 months free of PEO removed from the pricing page"
+    }
+   },
+   "outcome": "promo deel-promo-2026w50",
+   "decided_run": "2026-12-04T07"
+  },
+  {
+   "report_id": "openai:2026-W50#2",
+   "ps_slug": "openai",
+   "week": "2026-W50",
+   "change_date": "2026-12-04",
+   "urls": [
+    "https://pricingsaas.com/companies/openai/diffs/2026D338"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/openai__2026D338.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/openai-removed-chatgpt-work-from-its-comparison-table.txt"
+   ],
+   "title": "OpenAI: ChatGPT Work row removed from comparison table (Limited on Free/Go; Desktop, web, and mobile on Plus/Pro);… — Dec 4, 2026 · PricingSaaS Pulse",
+   "first_seen_run": "2026-12-04T07",
+   "status": "done",
+   "attempts": 0,
+   "waits": 0,
+   "company": "openai",
+   "decision": {
+    "kind": "feature_move",
+    "why": "The ChatGPT Work row (Limited on Free/Go, Desktop, web, and mobile on Plus/Pro) was removed from the plan comparison table; the existing Dots record is a different change.",
+    "detail": "card",
+    "record": {
+     "group": "up",
+     "delta": "Row removed",
+     "short": "OpenAI removed the ChatGPT Work row from its plan comparison table (Limited on Free/Go; Desktop, web, and mobile on Plus/Pro → Removed).",
+     "pattern": "Rename & reposition",
+     "seg": "Both",
+     "ai": true,
+     "planLevel": "all",
+     "reach": 3,
+     "plan": "All ChatGPT plans",
+     "deltaSub": "comparison table row",
+     "headline": "OpenAI dropped the ChatGPT Work row from its ChatGPT plan comparison table, so the page no longer lists it on any plan.",
+     "rows": [
+      [
+       "ChatGPT Work, Free and Go",
+       "Limited",
+       "Removed"
+      ],
+      [
+       "ChatGPT Work, Plus and Pro",
+       "Desktop, web, and mobile",
+       "Removed"
+      ]
+     ],
+     "who": "Visitors comparing ChatGPT Free, Go, Plus and Pro; no price changed.",
+     "stated": null,
+     "statedUrl": null,
+     "read": "The row vanished from the public table, but nothing shows the capability itself was withdrawn. It may have been renamed, merged or simply cleaned up, so treat it as a listing change until confirmed.",
+     "caveat": "The page does not say ChatGPT Work was discontinued; it may only have been removed from the table.",
+     "model": "Seat",
+     "modelBefore": "Seat",
+     "modelAfter": "Seat",
+     "appliesTo": "unknown",
+     "magnitude": null
+    },
+    "promo": null
+   },
+   "outcome": "added openai-2026w50-2",
+   "decided_run": "2026-12-04T07"
+  },
+  {
+   "report_id": "pika:2026-W50",
+   "ps_slug": "pika",
+   "week": "2026-W50",
+   "change_date": "2026-12-04",
+   "urls": [
+    "https://pricingsaas.com/companies/pika/diffs/2026D338"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/pika__2026D338.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/pika-removed-its-black-friday-discount-banner.txt"
+   ],
+   "title": "Pika removes Black Friday 60% off banner and countdown from pricing page — Dec 4, 2026 · PricingSaaS Pulse",
+   "first_seen_run": "2026-12-04T07",
+   "status": "done",
+   "attempts": 0,
+   "waits": 0,
+   "company": "pika",
+   "decision": {
+    "kind": "promo",
+    "why": "Pika removed its Black Friday 60% off banner with countdown; plan prices were not changed.",
+    "detail": "line",
+    "record": null,
+    "promo": {
+     "kind": "ended",
+     "text": "Black Friday 60% off banner with countdown removed from the pricing page"
+    }
+   },
+   "outcome": "promo pika-promo-2026w50",
+   "decided_run": "2026-12-04T07"
+  },
+  {
+   "report_id": "vercel:2026-W50",
+   "ps_slug": "vercel",
+   "week": "2026-W50",
+   "change_date": "2026-12-04",
+   "urls": [
+    "https://pricingsaas.com/companies/vercel/diffs/2026D338"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/vercel__2026D338.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/vercel-added-a-paid-priority-projects-add-on.txt"
+   ],
+   "title": "Vercel adds $200/month Priority Projects and expands firewall bot tools — Dec 4, 2026 · PricingSaaS Pulse",
+   "first_seen_run": "2026-12-04T07",
+   "status": "done",
+   "attempts": 0,
+   "waits": 0,
+   "company": "vercel",
+   "decision": {
+    "kind": "new_feature",
+    "why": "Vercel added a new priced Priority Projects add-on ($200/project) and extra firewall/bot rows; no existing price changed.",
+    "detail": "line",
+    "record": null,
+    "promo": null
+   },
+   "outcome": "dropped (new_feature)",
+   "decided_run": "2026-12-04T07"
+  },
+  {
+   "report_id": "linear:2026-W50",
+   "ps_slug": "linear",
+   "week": "2026-W50",
+   "change_date": "2026-12-04",
+   "urls": [
+    "https://pricingsaas.com/companies/linear/diffs/2026D338"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/linear__2026D338.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/linear-renamed-a-free-plan-feature-from-loops-to-automations.txt"
+   ],
+   "title": "Linear: Free plan card agent-platform bullet 'Loops' replaced with 'Automations' — Dec 4, 2026 · PricingSaaS Pulse",
+   "first_seen_run": "2026-12-04T07",
+   "status": "done",
+   "attempts": 0,
+   "waits": 0,
+   "company": "linear",
+   "decision": {
+    "kind": "wording",
+    "why": "A bullet on the Free plan card changed from 'Loops' to 'Automations'; plans and prices unchanged, a rename.",
+    "detail": "line",
+    "record": null,
+    "promo": null
+   },
+   "outcome": "dropped (wording)",
+   "decided_run": "2026-12-04T07"
+  },
+  {
+   "report_id": "fireworks:2026-W50",
+   "ps_slug": "fireworks",
+   "week": "2026-W50",
+   "change_date": "2026-12-04",
+   "urls": [
+    "https://pricingsaas.com/companies/fireworks/diffs/2026D338"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/fireworks__2026D338.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/fireworks-launched-a-flex-tier-for-serverless-inference.txt"
+   ],
+   "title": "Fireworks launches Flex tier at 50% off, expands Spot to Kimi K3 — Dec 4, 2026 · PricingSaaS Pulse",
+   "first_seen_run": "2026-12-04T07",
+   "status": "decided",
+   "attempts": 0,
+   "waits": 1,
+   "company": "fireworks-ai",
+   "decision": {
+    "kind": "plan_change",
+    "why": "Fireworks added a priced Flex serverless tier at 50% off Standard for DeepSeek V4.1 Flash 1017, GLM 5.3 and GLM 5.3 Flash; the Nov 25 record covers Spot only.",
+    "detail": "line",
+    "record": {
+     "group": "down",
+     "delta": "New tier",
+     "short": "Fireworks added a Flex serverless tier priced 50% below Standard for DeepSeek V4.1 Flash 1017, GLM 5.3 and GLM 5.3 Flash.",
+     "pattern": "New tier",
+     "seg": "B2B",
+     "ai": true,
+     "planLevel": "mid",
+     "reach": 2
+    },
+    "promo": null
+   },
+   "outcome": null,
+   "decided_run": "2026-12-04T07"
+  },
+  {
+   "report_id": "krea:2026-W50#2",
+   "ps_slug": "krea",
+   "week": "2026-W50",
+   "change_date": "2026-12-04",
+   "urls": [
+    "https://pricingsaas.com/companies/krea/diffs/2026D338"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/krea__2026D338.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/krea-ended-its-cyber-monday-discount.txt"
+   ],
+   "title": "Krea hikes Business to $160, Max to $63 as Cyber Monday sale ends — Dec 4, 2026 · PricingSaaS Pulse",
+   "first_seen_run": "2026-12-04T07",
+   "status": "done",
+   "attempts": 0,
+   "waits": 0,
+   "company": "krea",
+   "decision": {
+    "kind": "promo",
+    "why": "Krea's Cyber Monday sale ended: Max went $42 → $63 and Business $96 → $160 per month and the annual discount went from up to 70% to 40%; the Dec 2 compute-pack record is a different change.",
+    "detail": "line",
+    "record": null,
+    "promo": {
+     "kind": "ended",
+     "text": "Cyber Monday sale ended: Max $42 → $63 and Business $96 → $160 per month; annual discount back to 40% off from up to 70% off"
+    }
+   },
+   "outcome": "promo krea-promo-2026w50",
+   "decided_run": "2026-12-04T07"
+  },
+  {
+   "report_id": "loom:2026-W50",
+   "ps_slug": "loom",
+   "week": "2026-W50",
+   "change_date": "2026-12-04",
+   "urls": [
+    "https://pricingsaas.com/companies/loom/diffs/2026D338"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/loom__2026D338.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/loom-added-billing-and-licensing-support-to-its-free-starter-plan.txt"
+   ],
+   "title": "Loom adds pricing, billing and licensing support to free Starter plan — Dec 4, 2026 · PricingSaaS Pulse",
+   "first_seen_run": "2026-12-04T07",
+   "status": "done",
+   "attempts": 0,
+   "waits": 0,
+   "company": "loom",
+   "decision": {
+    "kind": "support",
+    "why": "Loom split its Support row and the free Starter plan now lists Pricing, Billing, and Licensing Support; a support change only.",
+    "detail": "line",
+    "record": null,
+    "promo": null
+   },
+   "outcome": "dropped (support)",
+   "decided_run": "2026-12-04T07"
   }
  ]
 }

@@ -1,0 +1,43 @@
+Skip to content
+Sign in
+⌘K
+Sign inGet started
+Back
+Pricing briefing
+M
+MindsDB
+PACKAGING CHANGE
+MindsDB dropped GPT-OSS 120B from its model rate table
+By Rob Litterst, Co-founder, PricingSaaS
+Published Dec 4, 2026
+MindsDB removed GPT-OSS 120B from its MindsHub Blaze rate table.
+See before and after
+Enlarge
+MindsDB’s pricing page · Change detected Dec 4, 2026
+GPT-OSS 120B·first seen Sep 14, 2026
+What changed
+MindsDB removed the GPT-OSS 120B (Fireworks) row — priced at $0.15 input and $0.60 output per 1M tokens on the Plus plan — from its model rate table, according to MindsDB's pricing page as of Dec 4, 2026. MindsDB had used GPT-OSS 120B as the failover model for MindsHub Blaze, per MindsDB's pricing page as of Dec 4, 2026.
+Why it matters
+For a product leader relying on MindsDB's MindsHub Blaze model, losing its named failover model is an availability question, not just a line-item removal: if Blaze has an outage or hits rate limits, there's no longer a listed fallback model on the Plus plan's rate table to absorb that traffic.
+MindsDB made 19 pricing changes in the last 90 days, about one every 8 days, per Pulse's data, and most of them added models rather than removing them. Watch whether MindsDB lists a new failover model for Blaze, or is simply retiring failover coverage as a line item.
+In context
+Pulse has tracked 33 real pricing changes from MindsDB since Mar 9, 2026, with 19 in the last 90 days alone — about one every 8 days. This removal comes just 3 days after MindsDB added Plus and Pro subscription plans on Dec 1, 2026, per Pulse's tracked history, and in the same stretch MindsDB has mostly been adding, not cutting, models — Gemini 4 Neon and Kimi K3.1 Pro pricing on Nov 24, 2026 and GPT-6.2 Astra and Sol on Nov 19, 2026. Pulse tracked 223 feature removals across 195 companies in the last 180 days, led by HoorayHR, Mistral and Deno. The sharper read: MindsDB's rate table is mostly growing, so a removed row that served as a named failover stands out from its usual model additions.
+Common questions
+Does removing GPT-OSS 120B leave MindsHub Blaze with no fallback model at all?
+The pricing page doesn't list a replacement failover model as of Dec 4, 2026, so a team depending on Blaze's reliability should ask MindsDB directly what happens to inference requests if the primary model is unavailable, rather than assume a fallback still exists.
+Should I expect MindsDB's model rate table to change again soon?
+Very likely — MindsDB has made 19 pricing-page changes in the last 90 days alone, per Pulse's data, almost all additions, so re-check the live rate table before quoting a model's price or availability in anything external.
+Sources
+Pulse: MindsDB pricing changes, Dec 4, 2026pricingsaas.com/companies/mindsdb/diffs/2026D338
+MindsDB pricing pagemindshub.ai/pricing
+Keep exploring
+All changes from MindsDBAll pricing news
+M
+Manus
+Manus let its Black Friday discount expire
+I
+Intercom
+Intercom ran an A/B test on its Early Stage discount
+E
+ElevenLabs
+ElevenLabs ended its Black Friday discount

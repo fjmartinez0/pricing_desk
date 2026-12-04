@@ -1,0 +1,181 @@
+{
+ "type": "reports",
+ "run": "2026-12-04T07",
+ "items": [
+  {
+   "report_id": "vercel:2026-W50",
+   "company": "vercel",
+   "new_company": null,
+   "kind": "new_feature",
+   "why": "Vercel added a new priced Priority Projects add-on ($200/project) and extra firewall/bot rows; no existing price changed.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "pika:2026-W50",
+   "company": "pika",
+   "new_company": null,
+   "kind": "promo",
+   "why": "Pika removed its Black Friday 60% off banner with countdown; plan prices were not changed.",
+   "detail": "line",
+   "record": null,
+   "promo": {
+    "kind": "ended",
+    "text": "Black Friday 60% off banner with countdown removed from the pricing page"
+   }
+  },
+  {
+   "report_id": "openai:2026-W50#2",
+   "company": "openai",
+   "new_company": null,
+   "kind": "feature_move",
+   "why": "The ChatGPT Work row (Limited on Free/Go, Desktop, web, and mobile on Plus/Pro) was removed from the plan comparison table; the existing Dots record is a different change.",
+   "detail": "card",
+   "record": {
+    "group": "up",
+    "delta": "Row removed",
+    "short": "OpenAI removed the ChatGPT Work row from its plan comparison table (Limited on Free/Go; Desktop, web, and mobile on Plus/Pro → Removed).",
+    "pattern": "Rename & reposition",
+    "seg": "Both",
+    "ai": true,
+    "planLevel": "all",
+    "reach": 3,
+    "plan": "All ChatGPT plans",
+    "deltaSub": "comparison table row",
+    "headline": "OpenAI dropped the ChatGPT Work row from its ChatGPT plan comparison table, so the page no longer lists it on any plan.",
+    "rows": [
+     [
+      "ChatGPT Work, Free and Go",
+      "Limited",
+      "Removed"
+     ],
+     [
+      "ChatGPT Work, Plus and Pro",
+      "Desktop, web, and mobile",
+      "Removed"
+     ]
+    ],
+    "who": "Visitors comparing ChatGPT Free, Go, Plus and Pro; no price changed.",
+    "stated": null,
+    "statedUrl": null,
+    "read": "The row vanished from the public table, but nothing shows the capability itself was withdrawn. It may have been renamed, merged or simply cleaned up, so treat it as a listing change until confirmed.",
+    "caveat": "The page does not say ChatGPT Work was discontinued; it may only have been removed from the table.",
+    "model": "Seat",
+    "modelBefore": "Seat",
+    "modelAfter": "Seat",
+    "appliesTo": "unknown",
+    "magnitude": null
+   },
+   "promo": null
+  },
+  {
+   "report_id": "mindsdb:2026-W50#2",
+   "company": "mindsdb",
+   "new_company": null,
+   "kind": "feature_move",
+   "why": "The GPT-OSS 120B (Fireworks) model row ($0.15 input/$0.60 output per 1M, Plus plan) was removed from the model rate table; the existing records are different changes.",
+   "detail": "line",
+   "record": {
+    "group": "up",
+    "delta": "Model removed",
+    "short": "MindsDB removed the GPT-OSS 120B model row ($0.15 input / $0.60 output per 1M) from the Plus plan rate table.",
+    "pattern": "Limits tighten",
+    "seg": "B2B",
+    "ai": true,
+    "planLevel": "mid",
+    "reach": 1
+   },
+   "promo": null
+  },
+  {
+   "report_id": "loom:2026-W50",
+   "company": null,
+   "new_company": {
+    "name": "Loom",
+    "category": "Collaboration & Productivity",
+    "segment": "B2B",
+    "pricing_urls": [
+     "https://www.loom.com/pricing"
+    ],
+    "domains": [
+     "loom.com"
+    ],
+    "source_url": "https://pricingsaas.com/companies/loom/diffs/2026D338",
+    "why": "reported by PricingSaaS"
+   },
+   "kind": "support",
+   "why": "Loom split its Support row and the free Starter plan now lists Pricing, Billing, and Licensing Support; a support change only.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "linear:2026-W50",
+   "company": "linear",
+   "new_company": null,
+   "kind": "wording",
+   "why": "A bullet on the Free plan card changed from 'Loops' to 'Automations'; plans and prices unchanged, a rename.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "krea:2026-W50#2",
+   "company": "krea",
+   "new_company": null,
+   "kind": "promo",
+   "why": "Krea's Cyber Monday sale ended: Max went $42 → $63 and Business $96 → $160 per month and the annual discount went from up to 70% to 40%; the Dec 2 compute-pack record is a different change.",
+   "detail": "line",
+   "record": null,
+   "promo": {
+    "kind": "ended",
+    "text": "Cyber Monday sale ended: Max $42 → $63 and Business $96 → $160 per month; annual discount back to 40% off from up to 70% off"
+   }
+  },
+  {
+   "report_id": "fireworks:2026-W50",
+   "company": "fireworks-ai",
+   "new_company": null,
+   "kind": "plan_change",
+   "why": "Fireworks added a priced Flex serverless tier at 50% off Standard for DeepSeek V4.1 Flash 1017, GLM 5.3 and GLM 5.3 Flash; the Nov 25 record covers Spot only.",
+   "detail": "line",
+   "record": {
+    "group": "down",
+    "delta": "New tier",
+    "short": "Fireworks added a Flex serverless tier priced 50% below Standard for DeepSeek V4.1 Flash 1017, GLM 5.3 and GLM 5.3 Flash.",
+    "pattern": "New tier",
+    "seg": "B2B",
+    "ai": true,
+    "planLevel": "mid",
+    "reach": 2
+   },
+   "promo": null
+  },
+  {
+   "report_id": "deel:2026-W50",
+   "company": null,
+   "new_company": {
+    "name": "Deel",
+    "category": "Workforce Management",
+    "segment": "B2B",
+    "pricing_urls": [
+     "https://www.deel.com/pricing"
+    ],
+    "domains": [
+     "deel.com"
+    ],
+    "source_url": "https://pricingsaas.com/companies/deel/diffs/2026D338",
+    "why": "reported by PricingSaaS"
+   },
+   "kind": "promo",
+   "why": "Deel removed its banner offering 3 months free of PEO (replaced by an event banner); plan prices unchanged.",
+   "detail": "line",
+   "record": null,
+   "promo": {
+    "kind": "ended",
+    "text": "Banner offering 3 months free of PEO removed from the pricing page"
+   }
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+Skip to content
+Sign in
+⌘K
+Sign inGet started
+Back
+Pricing briefing
+F
+Fireworks
+PACKAGING CHANGE
+Fireworks launched a Flex tier for serverless inference
+By Rob Litterst, Co-founder, PricingSaaS
+Published Dec 4, 2026
+Fireworks added a Flex tier priced below its Standard serverless rates.
+See before and after
+Enlarge
+Fireworks’ pricing page · Change detected Dec 4, 2026
+FLEX·first seen Dec 4, 2026
+What changed
+Fireworks added a new Flex tier to its serverless inference pricing, priced 50% below Standard rates for DeepSeek V4.1 Flash 1017, GLM 5.3 and GLM 5.3 Flash, according to Fireworks' pricing page as of Dec 4, 2026.
+The company also widened its Spot tier — already priced 50% below Standard as of Dec 4, 2026, according to Fireworks' pricing page — to add Kimi K3 and DeepSeek V4.1 Flash. Those two models had been dropped from Spot pricing only nine days earlier, when a Nov 25, 2026 change limited Spot eligibility to GLM-5.3, per Pulse's tracked history.
+Why it matters
+For a product leader selling AI capacity or AI-powered seats, Fireworks keeps slicing inference pricing by latency and availability tier, not just by model. A Flex tier priced below Standard, alongside an already-discounted Spot tier, gives buyers Standard, Spot and Flex price points for the same model depending on how much variable throughput or possible preemption they can tolerate.
+Widening Spot eligibility back to those two models shows how quickly an inference vendor's cheapest tier can move: Fireworks had narrowed Spot to GLM-5.3 only nine days earlier, on Nov 25, 2026, per Pulse's tracked history. A team pricing a product around Fireworks' Spot rate should not assume today's eligible-model list will hold. Watch whether Fireworks keeps cycling models through Spot as capacity shifts, or settles into a stable list now that Flex can absorb some of that price-sensitive demand.
+In context
+Fireworks has made 24 real pricing changes since Pulse began tracking it on Nov 17, 2024, averaging one change about every 30 days, per Pulse's data — this is its second move in nine days, following a Nov 25, 2026 restructuring that narrowed Spot eligibility to GLM-5.3. Pricing restructures are common in the market Fireworks competes in: Pulse tracked 447 of them across 379 companies in the last 180 days, including from Vercel, Lyzr and Anthropic, with Krea and Wisprflow both restructuring tiers in the past week. The sharper read: Fireworks now runs two discounted tiers, Spot and Flex, alongside full Standard rates, so it can offer lower prices without cutting Standard pricing itself. For a buyer, Fireworks' Standard rate is now the top of a range.
+Common questions
+How should a product leader figure out if Flex fits their workload?
+Flex suits workloads that can tolerate the same variability tradeoff Spot already requires — bursty, latency-insensitive batch jobs are the natural fit, while user-facing or latency-sensitive traffic should stay on Standard regardless of the lower Flex rate.
+What would switching a workload from Standard to Flex or Spot actually save?
+Fireworks prices Flex and Spot at the same 50% discount to Standard, according to its pricing page as of Dec 4, 2026, so the saving is identical either way — the choice between them comes down to which availability tradeoff a workload can tolerate, not price.
+Should a SaaS reselling AI capacity copy Fireworks' multi-tier approach?
+Only if usage is genuinely price-sensitive and latency-tolerant — Spot and Flex both trade predictability for a lower rate, so the question for a reseller is whether their own customers would accept variable throughput or preemption for a cheaper price, the same tradeoff Fireworks now offers across Standard, Spot and Flex instead of just Standard.
+What people are saying
+@a_lungeanuX
+“Fireworks just added a Flex tier for GLM 5.3 and GLM 5.3 Flash at 50% off standard pricing. GLM Flash is already my favorite daily model for non-coding work because it's fast, accurate, and crazy cheap. Cutting background runs in half makes it an easy default.”
+View original
+Sources
+Pulse: Fireworks pricing changes, Dec 4, 2026pricingsaas.com/companies/fireworks/diffs/2026D338
+Fireworks pricing pagefireworks.ai/pricing
+Keep exploring
+All changes from FireworksAll pricing news
+V
+Vercel
+Vercel added a paid Priority Projects add-on
+M
+MindsDB
+MindsDB added Plus and Pro subscription plans to MindsHub
+S
+Suno
+Suno ended its Black Friday discount on annual plans
