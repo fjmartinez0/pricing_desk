@@ -108229,7 +108229,7 @@
    "first_seen_run": "2026-12-04T07",
    "status": "decided",
    "attempts": 0,
-   "waits": 1,
+   "waits": 2,
    "company": "fireworks-ai",
    "decision": {
     "kind": "plan_change",
@@ -108312,6 +108312,62 @@
    },
    "outcome": "dropped (support)",
    "decided_run": "2026-12-04T07"
+  },
+  {
+   "report_id": "mailercloud:2026-W49",
+   "ps_slug": "mailercloud",
+   "week": "2026-W49",
+   "change_date": null,
+   "urls": [
+    "https://pricingsaas.com/companies/mailercloud/diffs/2026W49"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/mailercloud__2026W49.txt"
+   ],
+   "article_files": [],
+   "title": "Mailercloud raises Email API starting price 43%, from $7 to $10 a month — Nov 30, 2026 · PricingSaaS Pulse",
+   "first_seen_run": "2026-12-04T19",
+   "status": "done",
+   "attempts": 0,
+   "waits": 0,
+   "company": "mailercloud",
+   "decision": {
+    "kind": "duplicate",
+    "why": "Email API entry price $7 → $10/mo is already recorded as mailercloud-2026w49 from our own capture.",
+    "detail": "line",
+    "record": null,
+    "promo": null
+   },
+   "outcome": "dropped (duplicate)",
+   "decided_run": "2026-12-04T19"
+  },
+  {
+   "report_id": "loops:2026-W49",
+   "ps_slug": "loops",
+   "week": "2026-W49",
+   "change_date": null,
+   "urls": [
+    "https://pricingsaas.com/companies/loops/diffs/2026W49"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/loops__2026W49.txt"
+   ],
+   "article_files": [],
+   "title": "Loops includes ChatGPT, Claude and Codex integrations on every plan, even Free — Nov 30, 2026 · PricingSaaS Pulse",
+   "first_seen_run": "2026-12-04T19",
+   "status": "done",
+   "attempts": 0,
+   "waits": 0,
+   "company": "loops",
+   "decision": {
+    "kind": "new_feature",
+    "why": "A new 'every feature on every plan' table lists ChatGPT, Claude and Codex integrations as included on all plans; no price, limit or tier placement changed.",
+    "detail": "line",
+    "record": null,
+    "promo": null
+   },
+   "outcome": "dropped (new_feature)",
+   "decided_run": "2026-12-04T19"
   }
  ]
 }
