@@ -108227,7 +108227,7 @@
    ],
    "title": "Fireworks launches Flex tier at 50% off, expands Spot to Kimi K3 — Dec 4, 2026 · PricingSaaS Pulse",
    "first_seen_run": "2026-12-04T07",
-   "status": "decided",
+   "status": "done",
    "attempts": 0,
    "waits": 2,
    "company": "fireworks-ai",
@@ -108247,7 +108247,7 @@
     },
     "promo": null
    },
-   "outcome": null,
+   "outcome": "corroborates fireworks-ai-2026w50",
    "decided_run": "2026-12-04T07"
   },
   {
@@ -108368,6 +108368,45 @@
    },
    "outcome": "dropped (new_feature)",
    "decided_run": "2026-12-04T19"
+  },
+  {
+   "report_id": "baseten:2026-W50#2",
+   "ps_slug": "baseten",
+   "week": "2026-W50",
+   "change_date": "2026-12-05",
+   "urls": [
+    "https://pricingsaas.com/companies/baseten/diffs/2026D339"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/baseten__2026D339.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/baseten-raised-its-glm-5-4-cache-input-price.txt"
+   ],
+   "title": "Baseten raises GLM-5.4 cache input price to $0.18 from $0.14 — Dec 5, 2026 · PricingSaaS Pulse",
+   "first_seen_run": "2026-12-05T07",
+   "status": "done",
+   "attempts": 0,
+   "waits": 0,
+   "company": "baseten",
+   "decision": {
+    "kind": "price_increase",
+    "why": "Baseten raised the GLM-5.4 cache input price from $0.14 to $0.18 per unit (+29%) between the Dec 4 and Dec 5 captures.",
+    "detail": "line",
+    "record": {
+     "group": "up",
+     "delta": "+29%",
+     "short": "Baseten raised the GLM-5.4 cache input price from $0.14 → $0.18 per unit, three days after adding the model.",
+     "pattern": "Price increase",
+     "seg": "B2B",
+     "ai": true,
+     "planLevel": "all",
+     "reach": 1
+    },
+    "promo": null
+   },
+   "outcome": "corroborates baseten-2026w50",
+   "decided_run": "2026-12-05T07"
   }
  ]
 }
