@@ -108407,6 +108407,78 @@
    },
    "outcome": "corroborates baseten-2026w50",
    "decided_run": "2026-12-05T07"
+  },
+  {
+   "report_id": "mistral:2026-W50",
+   "ps_slug": "mistral",
+   "week": "2026-W50",
+   "change_date": "2026-12-06",
+   "urls": [
+    "https://pricingsaas.com/companies/mistral/diffs/2026D340"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/mistral__2026D340.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/mistral-cut-its-project-folders-limit-for-paid-plans.txt"
+   ],
+   "title": "Mistral AI cuts Project folders limit for Pro/Team from 1,000 to 100 — Dec 6, 2026 · PricingSaaS Pulse",
+   "first_seen_run": "2026-12-06T07",
+   "status": "done",
+   "attempts": 0,
+   "waits": 0,
+   "company": "mistral-ai",
+   "decision": {
+    "kind": "limit_change",
+    "why": "Project folders limit for Pro and Team cut from 1,000 to 100; Free now shows an explicit cap of 2.",
+    "detail": "line",
+    "record": {
+     "group": "up",
+     "delta": "−90%",
+     "short": "Project folders for Pro and Team drop from 1,000 to 100, and Free now shows an explicit cap of 2.",
+     "pattern": "Limits tighten",
+     "seg": "Both",
+     "ai": false,
+     "planLevel": "mid",
+     "reach": 2
+    },
+    "promo": null
+   },
+   "outcome": "added mistral-ai-2026w50",
+   "decided_run": "2026-12-06T07"
+  },
+  {
+   "report_id": "krea:2026-W50#3",
+   "ps_slug": "krea",
+   "week": "2026-W50",
+   "change_date": "2026-12-06",
+   "urls": [
+    "https://pricingsaas.com/companies/krea/diffs/2026D340"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/krea__2026D340.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/krea-quantified-its-welcome-discount-banner-for-new-users.txt"
+   ],
+   "title": "Krea now promises up to 50% off first plan in new-user promo banner — Dec 6, 2026 · PricingSaaS Pulse",
+   "first_seen_run": "2026-12-06T07",
+   "status": "done",
+   "attempts": 0,
+   "waits": 0,
+   "company": "krea",
+   "decision": {
+    "kind": "promo",
+    "why": "New-user welcome banner changed from an unquantified discount to 'up to 50% on your first plan'; no plan prices changed.",
+    "detail": "line",
+    "record": null,
+    "promo": {
+     "kind": "changed",
+     "text": "New-user banner now reads 'Save up to 50% on your first plan' (was 'Unlock a welcome discount')"
+    }
+   },
+   "outcome": "promo krea-promo-2026w50-2",
+   "decided_run": "2026-12-06T07"
   }
  ]
 }

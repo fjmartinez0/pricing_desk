@@ -1,0 +1,38 @@
+{
+ "type": "reports",
+ "run": "2026-12-06T07",
+ "items": [
+  {
+   "report_id": "mistral:2026-W50",
+   "company": "mistral-ai",
+   "new_company": null,
+   "kind": "limit_change",
+   "why": "Project folders limit for Pro and Team cut from 1,000 to 100; Free now shows an explicit cap of 2.",
+   "detail": "line",
+   "record": {
+    "group": "up",
+    "delta": "−90%",
+    "short": "Project folders for Pro and Team drop from 1,000 to 100, and Free now shows an explicit cap of 2.",
+    "pattern": "Limits tighten",
+    "seg": "Both",
+    "ai": false,
+    "planLevel": "mid",
+    "reach": 2
+   },
+   "promo": null
+  },
+  {
+   "report_id": "krea:2026-W50#3",
+   "company": "krea",
+   "new_company": null,
+   "kind": "promo",
+   "why": "New-user welcome banner changed from an unquantified discount to 'up to 50% on your first plan'; no plan prices changed.",
+   "detail": "line",
+   "record": null,
+   "promo": {
+    "kind": "changed",
+    "text": "New-user banner now reads 'Save up to 50% on your first plan' (was 'Unlock a welcome discount')"
+   }
+  }
+ ]
+}
