@@ -1,0 +1,46 @@
+Skip to content
+Sign in
+⌘K
+Sign inGet started
+Back
+Pricing briefing
+M
+Modal
+PACKAGING CHANGE
+Modal added Qwen4 35B A3B to its model API
+By Rob Litterst, Co-founder, PricingSaaS
+Published Dec 8, 2026
+Modal priced a new Qwen4 35B A3B model on its Model APIs table.
+See before and after
+Enlarge
+Modal’s pricing page · Change detected Dec 8, 2026
+QWEN4 35B A3B·first seen Dec 8, 2026
+What changed
+Modal added a new model, Qwen4 35B A3B, to its Model APIs pricing table, listed at $0.06 per 1M input (prompt) tokens, $0.003 per 1M cached prompt tokens and $0.36 per 1M output (completion) tokens, according to Modal's pricing page on Dec 8, 2026. It's priced purely per token, the same structure as the rest of the Model APIs table, with no separate plan or tier attached.
+No existing model row or plan price changed — this is purely an addition to the per-token model catalog Modal runs alongside its compute pricing.
+Why it matters
+Qwen4's $0.06 input price, per Modal's pricing page as of Dec 8, 2026, undercuts two of Modal's recent Model APIs additions: GLM 5.4 at $1.40 per 1M input tokens on Dec 3, 2026, and Inkling 2 Small at $0.30 per 1M input tokens on Nov 13, 2026. For a product leader pricing an AI feature on top of inference infrastructure, that widens the cheap end of what you can pass through to customers or absorb into a flat-rate plan.
+The pattern worth tracking is Modal turning its pricing page into a running leaderboard of model economics: every addition resets the cheapest-available baseline a competitor or a customer can point to, and the range between additions — $1.40 per 1M input tokens on Dec 3, 2026 down to $0.06 on Dec 8, 2026 — shows how wide that leaderboard already runs. Watch whether Modal keeps adding budget open-weight models at this end of the range, or whether it starts filling in the middle instead.
+In context
+Pulse has tracked 28 real Modal pricing changes since Jan 1, 2024, 11 of them in the last 90 days, averaging roughly one every 36 days. Several of the recent ones landed on the same Model APIs table this model just joined, per Modal's pricing page as of Dec 8, 2026: GLM 5.4 on Dec 3, 12 open-weight models priced at once in mid-November, and Inkling 2 Small on Nov 13. Credit and usage-billing moves are common market-wide too: Pulse tracked 604 such changes across 344 companies in the last 180 days. The sharper read is that Modal is using frequent, small model-catalog additions to stay the default answer to 'what's the cheapest API for this model,' rather than competing primarily on its GPU rental rates, and Qwen4's input price comes in below both GLM 5.4 and Inkling 2 Small.
+Common questions
+Is there a minimum spend or commitment to use Qwen4 on Modal?
+No — Modal's pricing page lists Qwen4 purely as a pay-per-token line item in its Model APIs table, the same structure as its other models there, with no minimum spend or commitment mentioned as of Dec 8, 2026.
+Should I switch an existing workload to Qwen4 just because it's new and cheap?
+Not on price alone — Modal's pricing page gives token rates, not benchmarks or context-length specs for the model, so validate output quality for your use case before moving production traffic off whatever you're running now.
+How stable is this price likely to be?
+Model pricing on Modal's Model APIs table has shifted before, and per-token rates aren't necessarily fixed long-term — check Modal's pricing page before locking a product price around today's rate, as of Dec 8, 2026.
+Sources
+Pulse: Modal pricing changes, Dec 8, 2026pricingsaas.com/companies/modal/diffs/2026D342
+Modal pricing pagemodal.com/pricing
+Keep exploring
+All changes from ModalAll pricing news
+D
+Deel
+Deel swapped its PEO discount banner for an event ad
+P
+Perplexity
+Perplexity swapped its Grok model for Gemini in Pro+ lineup
+M
+MindsDB
+MindsDB added Plus and Pro subscription plans to MindsHub

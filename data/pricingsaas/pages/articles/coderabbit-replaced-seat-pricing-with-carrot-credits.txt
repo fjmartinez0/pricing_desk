@@ -1,0 +1,45 @@
+Skip to content
+Sign in
+⌘K
+Sign inGet started
+Back
+Pricing briefing
+C
+Coderabbit
+PACKAGING CHANGE
+CodeRabbit replaced seat pricing with Carrot credits
+By Rob Litterst, Co-founder, PricingSaaS
+Published Dec 8, 2026
+CodeRabbit replaced per-seat plans with pay-per-review Carrot credits.
+See before and after
+Enlarge
+Coderabbit’s pricing page · Change detected Dec 8, 2026
+What changed
+CodeRabbit moved Essentials from $24, Team from $48 and Advanced from $72 per user per month to 'Carrot' credits (1 Carrot = $1) on Dec 8, 2026, according to CodeRabbit's pricing page. Essentials now costs 1 Carrot per review and Advanced costs 3 Carrots per review, per the same pricing page; the Team plan is discontinued, folded into Essentials, and Enterprise moves to an annual Carrot commitment instead of its previous seat-based contract.
+CodeRabbit also launched CodeRabbit Verify, an agentic QA platform that generates test scenarios from pull-request changes and user journeys from the codebase, runs them against the application, and generates recordings, screenshots and logs for regression testing. Verify is included in every plan, and per CodeRabbit's pricing page, PR test runs and repository journey runs are free for everyone during its public beta.
+Why it matters
+This is a full seat-to-usage switch: CodeRabbit is betting that review volume, not headcount, is the right unit to charge against as AI agents generate more of the pull requests a team merges. For a product leader running a seat-priced product, the read is that per-seat pricing breaks down once usage per seat varies wildly — a team running heavy agentic workflows will burn more Carrots than a team of the same size reviewing by hand, so CodeRabbit is pricing for the workload instead of the roster.
+Folding Team into Essentials also simplifies the ladder from three paid tiers to two plus Enterprise, which is worth copying if your own middle tier mostly duplicates the one below it. Watch whether CodeRabbit publishes Carrot-to-review ratios or usage dashboards next — a credit model without visible consumption data is hard for a buyer to budget against.
+In context
+Pulse has tracked 19 real pricing changes on CodeRabbit's page since it began watching the company on May 18, 2026, and this is its second move in nine days, after Nov 29 shifted Agent from per-minute billing to $1 credits. Pulse tracked 604 pricing changes tied to credits and usage billing across 344 companies in the last 180 days — 12.5% of everything it saw — with Lambdatest and Pika touching that pattern most often recently. CodeRabbit's own page had never touched seat pricing before today, so Essentials and Advanced moving off per-user rates is a first, not a tweak; the smaller piece of this diff, CodeRabbit Verify, ships free for everyone during its public beta rather than as a new line item. The sharper read: CodeRabbit spent the back half of 2026 shifting Agent, overage rates and add-ons onto credit billing one piece at a time, so a seat-pricing competitor watching this should read it as that unbundling finishing, not a one-off discount.
+Common questions
+How should we budget for Carrot pricing instead of seats?
+Estimate your monthly review volume per repo and multiply it by your plan's Carrot rate, since cost now tracks usage rather than headcount — pull that number from your CI logs before your next renewal rather than guessing from today's seat count.
+Is this part of a wider shift among AI coding tools?
+It echoes one, but the size of the shift varies a lot by vendor — before comparing providers on a credit model, check whether their rate is pegged to compute cost, review count or something else entirely.
+Does CodeRabbit say why it chose Carrots over a straight price cut?
+No — neither CodeRabbit's pricing page nor Pulse's record for the company carries a public statement on the reasoning, so the motivation behind the switch is undocumented.
+Sources
+Pulse: Coderabbit pricing changes, Dec 8, 2026pricingsaas.com/companies/coderabbit/diffs/2026D342
+Coderabbit pricing pagecoderabbit.ai/pricing
+Keep exploring
+All changes from CoderabbitAll pricing news
+B
+Baseten
+Baseten raised its GLM-5.4 cache input price
+C
+Captions
+Captions raised its Max plan price
+K
+Krea
+Krea ended its Cyber Monday discount
