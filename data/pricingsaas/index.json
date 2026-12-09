@@ -45393,7 +45393,8 @@
    "found_via": [],
    "articles": [
     "https://pricingsaas.com/news/article/wisprflow-split-its-growth-plan-into-separate-seat-tiers",
-    "https://pricingsaas.com/news/article/fireworks-launched-a-flex-tier-for-serverless-inference"
+    "https://pricingsaas.com/news/article/fireworks-launched-a-flex-tier-for-serverless-inference",
+    "https://pricingsaas.com/news/article/wisprflow-removed-the-option-to-turn-on-model-training"
    ],
    "fetched_at": "2026-12-01T07:51:40-05:00",
    "file": "data/pricingsaas/pages/diffs/wisprflow__2026D335.txt",
@@ -46477,7 +46478,8 @@
     "review 2026-W50"
    ],
    "articles": [
-    "https://pricingsaas.com/news/article/baseten-raised-its-glm-5-4-cache-input-price"
+    "https://pricingsaas.com/news/article/baseten-raised-its-glm-5-4-cache-input-price",
+    "https://pricingsaas.com/news/article/baseten-removed-its-t4-gpu-tier-from-dedicated-inference"
    ],
    "fetched_at": "2026-12-05T07:43:58-05:00",
    "file": "data/pricingsaas/pages/diffs/baseten__2026D339.txt",
@@ -46535,7 +46537,8 @@
    "first_seen": "2026-12-06T07",
    "found_via": [],
    "articles": [
-    "https://pricingsaas.com/news/article/krea-quantified-its-welcome-discount-banner-for-new-users"
+    "https://pricingsaas.com/news/article/krea-quantified-its-welcome-discount-banner-for-new-users",
+    "https://pricingsaas.com/news/article/krea-offered-unlimited-generations-on-select-models"
    ],
    "fetched_at": "2026-12-06T07:41:57-05:00",
    "file": "data/pricingsaas/pages/diffs/krea__2026D340.txt",
@@ -48830,7 +48833,10 @@
    "fetched_at": "2026-12-07T19:50:02-05:00",
    "file": "data/pricingsaas/pages/diffs/deepinfra__2026W50.txt",
    "title": "DeepInfra ends GLM-5.3-Flash 40% discount, drops phi-4 and Nemotron — Dec 7, 2026 · PricingSaaS Pulse",
-   "report_id": "deepinfra:2026-W50"
+   "report_id": "deepinfra:2026-W50",
+   "articles": [
+    "https://pricingsaas.com/news/article/baseten-removed-its-t4-gpu-tier-from-dedicated-inference"
+   ]
   },
   "https://pricingsaas.com/companies/deepbrain/diffs/2026W50": {
    "type": "diff",
@@ -49810,7 +49816,8 @@
    "first_seen": "2026-12-08T07",
    "found_via": [],
    "articles": [
-    "https://pricingsaas.com/news/article/openart-discounted-happywan-generations-on-wonder-and-pro"
+    "https://pricingsaas.com/news/article/openart-discounted-happywan-generations-on-wonder-and-pro",
+    "https://pricingsaas.com/news/article/krea-offered-unlimited-generations-on-select-models"
    ],
    "fetched_at": "2026-12-08T07:50:00-05:00",
    "file": "data/pricingsaas/pages/diffs/openart__2026D342.txt",
@@ -49855,6 +49862,253 @@
    "file": "data/pricingsaas/pages/diffs/artlist__2026W50.txt",
    "title": "Artlist ends Holiday Sale offering 40% off yearly AI plans and 2x credits — Dec 7, 2026 · PricingSaaS Pulse",
    "report_id": "artlist:2026-W50"
+  },
+  "https://pricingsaas.com/news/article/stripe-added-instant-payouts-for-platforms": {
+   "type": "article",
+   "status": "fetched",
+   "first_seen": "2026-12-09T07",
+   "found_via": [
+    "news"
+   ],
+   "fetched_at": "2026-12-09T07:48:41-05:00",
+   "file": "data/pricingsaas/pages/articles/stripe-added-instant-payouts-for-platforms.txt",
+   "title": "Stripe added Instant Payouts for platforms",
+   "published": "2026-12-09T12:02:43.424593+00:00",
+   "diffs": [
+    "https://pricingsaas.com/companies/stripe/diffs/2026D343"
+   ]
+  },
+  "https://pricingsaas.com/news/article/clay-launched-a-flex-plan-between-free-and-launch": {
+   "type": "article",
+   "status": "fetched",
+   "first_seen": "2026-12-09T07",
+   "found_via": [
+    "news"
+   ],
+   "fetched_at": "2026-12-09T07:48:41-05:00",
+   "file": "data/pricingsaas/pages/articles/clay-launched-a-flex-plan-between-free-and-launch.txt",
+   "title": "Clay launched a Flex plan between Free and Launch",
+   "published": "2026-12-09T07:22:33.539869+00:00",
+   "diffs": [
+    "https://pricingsaas.com/companies/clay/diffs/2026D343"
+   ]
+  },
+  "https://pricingsaas.com/news/article/databricks-launched-customerlake-a-new-customer-data-platform-category": {
+   "type": "article",
+   "status": "fetched",
+   "first_seen": "2026-12-09T07",
+   "found_via": [
+    "news"
+   ],
+   "fetched_at": "2026-12-09T07:48:41-05:00",
+   "file": "data/pricingsaas/pages/articles/databricks-launched-customerlake-a-new-customer-data-platform-category.txt",
+   "title": "Databricks launched CustomerLake, a new customer data platform category",
+   "published": "2026-12-09T07:15:07.212728+00:00",
+   "diffs": [
+    "https://pricingsaas.com/companies/databricks/diffs/2026D343"
+   ]
+  },
+  "https://pricingsaas.com/news/article/baseten-removed-its-t4-gpu-tier-from-dedicated-inference": {
+   "type": "article",
+   "status": "fetched",
+   "first_seen": "2026-12-09T07",
+   "found_via": [
+    "news"
+   ],
+   "fetched_at": "2026-12-09T07:48:41-05:00",
+   "file": "data/pricingsaas/pages/articles/baseten-removed-its-t4-gpu-tier-from-dedicated-inference.txt",
+   "title": "Baseten removed its T4 GPU tier from dedicated inference",
+   "published": "2026-12-09T07:09:34.978211+00:00",
+   "diffs": [
+    "https://pricingsaas.com/companies/baseten/diffs/2026D343",
+    "https://pricingsaas.com/companies/bolt/diffs/2026D343",
+    "https://pricingsaas.com/companies/deepinfra/diffs/2026W50",
+    "https://pricingsaas.com/companies/baseten/diffs/2026D339"
+   ]
+  },
+  "https://pricingsaas.com/news/article/krea-offered-unlimited-generations-on-select-models": {
+   "type": "article",
+   "status": "fetched",
+   "first_seen": "2026-12-09T07",
+   "found_via": [
+    "news"
+   ],
+   "fetched_at": "2026-12-09T07:48:41-05:00",
+   "file": "data/pricingsaas/pages/articles/krea-offered-unlimited-generations-on-select-models.txt",
+   "title": "Krea offered unlimited generations on select models",
+   "published": "2026-12-09T07:07:14.337186+00:00",
+   "diffs": [
+    "https://pricingsaas.com/companies/krea/diffs/2026D343",
+    "https://pricingsaas.com/companies/krea/diffs/2026D340",
+    "https://pricingsaas.com/companies/openart/diffs/2026D342"
+   ]
+  },
+  "https://pricingsaas.com/news/article/bolt-removed-seo-boosting-from-its-pro-plan": {
+   "type": "article",
+   "status": "fetched",
+   "first_seen": "2026-12-09T07",
+   "found_via": [
+    "news"
+   ],
+   "fetched_at": "2026-12-09T07:48:41-05:00",
+   "file": "data/pricingsaas/pages/articles/bolt-removed-seo-boosting-from-its-pro-plan.txt",
+   "title": "Bolt removed SEO boosting from its Pro plan",
+   "published": "2026-12-09T07:02:14.355824+00:00",
+   "diffs": [
+    "https://pricingsaas.com/companies/bolt/diffs/2026D343",
+    "https://pricingsaas.com/companies/baseten/diffs/2026D343"
+   ]
+  },
+  "https://pricingsaas.com/news/article/canva-added-free-trials-to-pro-and-business": {
+   "type": "article",
+   "status": "fetched",
+   "first_seen": "2026-12-09T07",
+   "found_via": [
+    "news"
+   ],
+   "fetched_at": "2026-12-09T07:48:41-05:00",
+   "file": "data/pricingsaas/pages/articles/canva-added-free-trials-to-pro-and-business.txt",
+   "title": "Canva switched its Pro and Business buttons to 'Start a free trial'",
+   "published": "2026-12-09T07:01:53.36631+00:00",
+   "diffs": [
+    "https://pricingsaas.com/companies/canva/diffs/2026D343",
+    "https://pricingsaas.com/companies/canva/diffs/2026W50"
+   ]
+  },
+  "https://pricingsaas.com/news/article/wisprflow-removed-the-option-to-turn-on-model-training": {
+   "type": "article",
+   "status": "fetched",
+   "first_seen": "2026-12-09T07",
+   "found_via": [
+    "news"
+   ],
+   "fetched_at": "2026-12-09T07:48:41-05:00",
+   "file": "data/pricingsaas/pages/articles/wisprflow-removed-the-option-to-turn-on-model-training.txt",
+   "title": "Wisprflow split its model-training controls and locked training off on Enterprise",
+   "published": "2026-12-09T07:00:46.898045+00:00",
+   "diffs": [
+    "https://pricingsaas.com/companies/wisprflow/diffs/2026D343",
+    "https://pricingsaas.com/companies/wisprflow/diffs/2026D335"
+   ]
+  },
+  "https://pricingsaas.com/companies/stripe/diffs/2026D343": {
+   "type": "diff",
+   "status": "fetched",
+   "first_seen": "2026-12-09T07",
+   "found_via": [],
+   "articles": [
+    "https://pricingsaas.com/news/article/stripe-added-instant-payouts-for-platforms"
+   ],
+   "fetched_at": "2026-12-09T07:48:41-05:00",
+   "file": "data/pricingsaas/pages/diffs/stripe__2026D343.txt",
+   "title": "Stripe: Pricing page now lists new products: Instant Payouts for platforms (1% of payout volume, $0.50 min),… — Dec 9, 2026 · PricingSaaS Pulse",
+   "report_id": "stripe:2026-W51"
+  },
+  "https://pricingsaas.com/companies/clay/diffs/2026D343": {
+   "type": "diff",
+   "status": "fetched",
+   "first_seen": "2026-12-09T07",
+   "found_via": [],
+   "articles": [
+    "https://pricingsaas.com/news/article/clay-launched-a-flex-plan-between-free-and-launch"
+   ],
+   "fetched_at": "2026-12-09T07:48:41-05:00",
+   "file": "data/pricingsaas/pages/diffs/clay__2026D343.txt",
+   "title": "Clay launches $50/mo Flex plan with 3,000 actions between Free and Launch — Dec 9, 2026 · PricingSaaS Pulse",
+   "report_id": "clay:2026-W51"
+  },
+  "https://pricingsaas.com/companies/databricks/diffs/2026D343": {
+   "type": "diff",
+   "status": "fetched",
+   "first_seen": "2026-12-09T07",
+   "found_via": [],
+   "articles": [
+    "https://pricingsaas.com/news/article/databricks-launched-customerlake-a-new-customer-data-platform-category"
+   ],
+   "fetched_at": "2026-12-09T07:48:41-05:00",
+   "file": "data/pricingsaas/pages/diffs/databricks__2026D343.txt",
+   "title": "Databricks adds CustomerLake CDP category with pricing from $0.35/DBU — Dec 9, 2026 · PricingSaaS Pulse",
+   "report_id": "databricks:2026-W51"
+  },
+  "https://pricingsaas.com/companies/baseten/diffs/2026D343": {
+   "type": "diff",
+   "status": "fetched",
+   "first_seen": "2026-12-09T07",
+   "found_via": [],
+   "articles": [
+    "https://pricingsaas.com/news/article/baseten-removed-its-t4-gpu-tier-from-dedicated-inference",
+    "https://pricingsaas.com/news/article/bolt-removed-seo-boosting-from-its-pro-plan"
+   ],
+   "fetched_at": "2026-12-09T07:48:41-05:00",
+   "file": "data/pricingsaas/pages/diffs/baseten__2026D343.txt",
+   "title": "Baseten: NVIDIA T4 GPU (16 GiB, $0.01052/min, ~$0.6312/hr) removed from the Dedicated GPU inference pricing table; L4… — Dec 9, 2026 · PricingSaaS Pulse",
+   "report_id": "baseten:2026-W51"
+  },
+  "https://pricingsaas.com/companies/bolt/diffs/2026D343": {
+   "type": "diff",
+   "status": "fetched",
+   "first_seen": "2026-12-09T07",
+   "found_via": [],
+   "articles": [
+    "https://pricingsaas.com/news/article/baseten-removed-its-t4-gpu-tier-from-dedicated-inference",
+    "https://pricingsaas.com/news/article/bolt-removed-seo-boosting-from-its-pro-plan"
+   ],
+   "fetched_at": "2026-12-09T07:48:41-05:00",
+   "file": "data/pricingsaas/pages/diffs/bolt__2026D343.txt",
+   "title": "Bolt drops SEO boosting from Pro plan features and comparison table — Dec 9, 2026 · PricingSaaS Pulse",
+   "report_id": "bolt:2026-W51"
+  },
+  "https://pricingsaas.com/companies/krea/diffs/2026D343": {
+   "type": "diff",
+   "status": "fetched",
+   "first_seen": "2026-12-09T07",
+   "found_via": [],
+   "articles": [
+    "https://pricingsaas.com/news/article/krea-offered-unlimited-generations-on-select-models"
+   ],
+   "fetched_at": "2026-12-09T07:48:41-05:00",
+   "file": "data/pricingsaas/pages/diffs/krea__2026D343.txt",
+   "title": "Krea offers unlimited Nano Banana 3 and Kling Image 4.0 on Pro, Max plans — Dec 9, 2026 · PricingSaaS Pulse",
+   "report_id": "krea:2026-W51"
+  },
+  "https://pricingsaas.com/companies/canva/diffs/2026D343": {
+   "type": "diff",
+   "status": "fetched",
+   "first_seen": "2026-12-09T07",
+   "found_via": [],
+   "articles": [
+    "https://pricingsaas.com/news/article/canva-added-free-trials-to-pro-and-business"
+   ],
+   "fetched_at": "2026-12-09T07:48:41-05:00",
+   "file": "data/pricingsaas/pages/diffs/canva__2026D343.txt",
+   "title": "Canva leads Pro and Business with free-trial CTAs, renames AI to Cora — Dec 9, 2026 · PricingSaaS Pulse",
+   "report_id": "canva:2026-W51"
+  },
+  "https://pricingsaas.com/companies/canva/diffs/2026W50": {
+   "type": "diff",
+   "status": "fetched",
+   "first_seen": "2026-12-09T07",
+   "found_via": [],
+   "articles": [
+    "https://pricingsaas.com/news/article/canva-added-free-trials-to-pro-and-business"
+   ],
+   "fetched_at": "2026-12-09T07:48:41-05:00",
+   "file": "data/pricingsaas/pages/diffs/canva__2026W50.txt",
+   "title": "Canva swaps AI usage multiples for vague High and Higher allowances — Dec 7, 2026 · PricingSaaS Pulse",
+   "report_id": "canva:2026-W50"
+  },
+  "https://pricingsaas.com/companies/wisprflow/diffs/2026D343": {
+   "type": "diff",
+   "status": "fetched",
+   "first_seen": "2026-12-09T07",
+   "found_via": [],
+   "articles": [
+    "https://pricingsaas.com/news/article/wisprflow-removed-the-option-to-turn-on-model-training"
+   ],
+   "fetched_at": "2026-12-09T07:48:41-05:00",
+   "file": "data/pricingsaas/pages/diffs/wisprflow__2026D343.txt",
+   "title": "Wispr Flow: Model-training row reworded (org control, no option to turn on training); added 30-days-of-notes and Set by… — Dec 9, 2026 · PricingSaaS Pulse",
+   "report_id": "wisprflow:2026-W51"
   }
  }
 }

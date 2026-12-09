@@ -1,0 +1,45 @@
+Skip to content
+Sign in
+⌘K
+Sign inGet started
+Back
+Pricing briefing
+B
+Baseten
+PACKAGING CHANGE
+Baseten removed its T4 GPU tier from dedicated inference
+By Rob Litterst, Co-founder, PricingSaaS
+Published Dec 9, 2026
+Baseten dropped the T4 GPU option from its dedicated inference pricing.
+See before and after
+Enlarge
+Baseten’s pricing page · Change detected Dec 9, 2026
+T4·first seen Dec 9, 2026
+What changed
+On Dec 9, 2026, Pulse detected that Baseten had removed the NVIDIA T4 GPU — 16 GiB of memory at $0.01052 per minute, about $0.6312 per hour — from its dedicated GPU inference pricing table. With T4 gone, the L4 GPU is now the first option listed in that table.
+Why it matters
+Dropping T4 removes what was Baseten's cheapest dedicated-GPU option on this page, so a team currently running lighter inference workloads on T4 will need to move up to L4 or another tier the next time it provisions — check Baseten's own pricing page for what a comparable workload costs now before assuming your current rate still holds.
+This is a narrow, mechanical change — one GPU removed from one table, not a repricing — but it lands four days after Baseten raised its GLM-5.4 cache input price on Dec 5, 2026, continuing a pace Pulse has clocked at about every 8 days since it started tracking Baseten on Jul 20, 2026. Watch whether Baseten keeps trimming older GPU tiers as it leans further into newer models and compute.
+In context
+Pulse has logged 19 real pricing changes for Baseten since it started tracking the company on Jul 20, 2026, averaging about one every 8 days. Pulse tracked 240 of 4,847 pricing changes across 208 companies as feature removals in the last 180 days (about 5%), including Bolt dropping SEO boosting the same day and Deepinfra ending a GLM-5.3-Flash discount and dropping phi-4 and Nemotron on Dec 7, 2026. Most of those removals trim a discount or a feature line, not a priced compute tier. Baseten's previous change was raising its GLM-5.4 cache input price on Dec 5, 2026. The sharper read: this is one GPU removed from one table, not a repricing, so the open question is whether Baseten keeps retiring older GPUs from its dedicated lineup.
+Common questions
+Should I expect L4 pricing to go up now that T4 is gone?
+The item doesn't give an L4 rate beyond what's on the page, so check Baseten's pricing page directly for the current L4 figure before re-costing a workload that used to run on T4.
+Is this part of a broader industry move away from older GPUs?
+Pulse's pattern lens for feature removals doesn't single out GPU tiers specifically — it only shows that removals of some kind touched about 5% of changes Pulse tracked in the last 180 days — so treat this as a Baseten-specific cleanup rather than a confirmed industry trend until more GPU-specific removals show up.
+What should I check before provisioning on Baseten today?
+Confirm which GPU tiers are still listed on Baseten's dedicated inference pricing page before provisioning, since Pulse's record only shows that T4 was removed, not what (if anything) replaced its exact price point.
+Sources
+Pulse: Baseten pricing changes, Dec 9, 2026pricingsaas.com/companies/baseten/diffs/2026D343
+Baseten pricing pagebaseten.co/pricing
+Keep exploring
+All changes from BasetenAll pricing news
+O
+OpenAI
+OpenAI removed ChatGPT Work from its comparison table
+L
+Loom
+Loom added billing and licensing support to its free Starter plan
+V
+Vercel
+Vercel added a paid Priority Projects add-on

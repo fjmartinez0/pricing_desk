@@ -1,0 +1,47 @@
+Skip to content
+Sign in
+⌘K
+Sign inGet started
+Back
+Pricing briefing
+S
+Stripe
+PACKAGING CHANGE
+Stripe added Instant Payouts for platforms
+By Rob Litterst, Co-founder, PricingSaaS
+Published Dec 9, 2026
+Stripe added Instant Payouts for platforms at 1% of payout volume.
+See before and after
+Enlarge
+Stripe’s pricing page · Change detected Dec 9, 2026
+INSTANT PAYOUTS FOR PLATFORMS·first seen Dec 9, 2026
+What changed
+Stripe's pricing page added Instant Payouts for platforms at 1% of payout volume with a $0.50 minimum fee, per the page Pulse saved on Dec 9, 2026, giving platforms a way to pay out their own merchants' earnings within minutes. The same update added Stablecoin cards, Orchestration by Bridge and Open Issuance by Bridge at custom pricing, along with Embedded wallets by Privy, included with Privy's own plan.
+Separately, the buy-now-pay-later example on the page changed: Stripe now shows Affirm at 6% plus $0.30 per successful transaction, replacing the prior example of Klarna at 5.99% plus 30 cents, per that same Dec 9, 2026 snapshot of Stripe's pricing page.
+Why it matters
+For a platform or marketplace business, Instant Payouts for platforms is the more consequential of today's additions: Stripe's pricing page lists it at 1% of payout volume with a $0.50 minimum, as of Dec 9, 2026, a concrete cost to model when deciding whether to build instant-payout capability in-house or pass it through on Stripe's rails. Pricing it as a percentage of volume rather than a flat per-payout fee means the economics scale with transaction size rather than payout count, which matters more for high-value, low-frequency platforms than for consumer marketplaces making many small payouts.
+The bigger packaging signal is that Stripe is listing Bridge- and Privy-branded stablecoin and wallet products directly on its own pricing page rather than keeping them in a separate integration. That puts stablecoin settlement and embedded wallets in the same buying conversation as core payments and payouts — a bundling move other payments platforms will need to match or explain why not.
+Watch whether Stripe moves any of the custom-priced additions to a published rate, the way Instant Payouts for platforms already has — that would be the clearer signal stablecoin infrastructure has moved from pilot to standard product.
+In context
+Pulse has tracked five changes to Stripe's pricing page in the last 90 days and 13 in the last 365, averaging one every 55 days since it started watching Stripe on Jan 1, 2024 Stripe. The Dec 9, 2026 change lands 37 days after Stripe restructured Global Payouts fees on Nov 2, 2026, per Pulse's record [[stripe/2026W45]]. Stacking new line items onto the core page is familiar for Stripe: it added a Postgres sync option to Data Pipeline on Oct 14, 2026 [[stripe/2026D287]] the same way. Pulse tracked 191 new-plan changes across 161 companies in the last 180 days, 3.9% of the 4,847 it logged — Databricks added a CustomerLake category the same day [[databricks/2026D343]]. The sharper read: Stablecoin cards, Orchestration and Open Issuance (Bridge-branded) and Embedded wallets (Privy-branded) are partner products Stripe now lists on its own pricing page rather than through a separate integration, folding stablecoin and wallet infrastructure into the core catalog alongside a newly priced Instant Payouts tier for platforms.
+Common questions
+Is this the same Instant Payouts that individual Stripe accounts already use?
+The record doesn't say — this entry is scoped to platforms paying out their own connected merchants, a different buyer than a single account requesting its own early payout.
+Does the Affirm example change what Stripe charges for card payments?
+No — it only swaps which BNPL provider's own rate Stripe shows as the example; the change doesn't touch Stripe's separate card-processing pricing.
+Should we expect more instant-payout fee tiers from competitors?
+The record doesn't show competitor responses yet — platforms that already lean on Stripe for payouts should check whether their own setup still uses an older flat fee or this new percentage-based one.
+Sources
+Pulse: Stripe pricing changes, Dec 9, 2026pricingsaas.com/companies/stripe/diffs/2026D343
+Stripe pricing pagestripe.com/pricing
+Keep exploring
+All changes from StripeAll pricing news
+O
+Openart
+Openart discounted HappyWan generations on Wonder and Pro
+O
+OpenAI
+OpenAI brought Dots to its Plus plan
+K
+Klaviyo
+Klaviyo revealed its Customer Agent add-on price

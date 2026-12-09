@@ -1,0 +1,177 @@
+{
+ "type": "reports",
+ "run": "2026-12-09T07",
+ "items": [
+  {
+   "report_id": "wisprflow:2026-W51",
+   "company": "wispr-flow",
+   "new_company": null,
+   "kind": "wording",
+   "why": "Security table model-training row was reworded and split, a notes-history entry and a user/organization column were added, and a BAA footnote was trimmed; no price, plan or tier placement changed.",
+   "detail": "card",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "stripe:2026-W51",
+   "company": "stripe",
+   "new_company": null,
+   "kind": "new_feature",
+   "why": "Pricing page now lists Instant Payouts for platforms (1% of payout volume, $0.50 min) and partner products as new additions; no existing price changed and the BNPL example swap is only an illustration.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "krea:2026-W51",
+   "company": "krea",
+   "new_company": null,
+   "kind": "new_feature",
+   "why": "Limited-time offer of unlimited generations on two models for Pro and Max, shown on plan cards.",
+   "detail": "line",
+   "record": null,
+   "promo": {
+    "kind": "new",
+    "text": "Unlimited generations for 7 days on Nano Banana 3 and Kling Image 4.0 for Pro and Max plans"
+   }
+  },
+  {
+   "report_id": "databricks:2026-W51",
+   "company": null,
+   "new_company": {
+    "name": "Databricks",
+    "category": "Cloud & DevOps",
+    "segment": "B2B",
+    "pricing_urls": [
+     "https://www.databricks.com/product/pricing"
+    ],
+    "domains": [
+     "databricks.com"
+    ],
+    "source_url": "https://pricingsaas.com/companies/databricks/diffs/2026D343",
+    "why": "reported by PricingSaaS"
+   },
+   "kind": "new_feature",
+   "why": "A new Customer Data Platform (CustomerLake) product category was added to the price list from $0.35/DBU; no existing price changed.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "clay:2026-W51",
+   "company": "clay",
+   "new_company": null,
+   "kind": "plan_change",
+   "why": "Clay added a Flex plan at $50/month with 3,000 actions and 500 data credits per month, between Free and Launch.",
+   "detail": "line",
+   "record": {
+    "group": "pack",
+    "delta": "New tier",
+    "short": "Clay added a $50/month Flex plan with 3,000 actions and 500 data credits per month between Free and the $54 Launch plan.",
+    "pattern": "New tier",
+    "seg": "B2B",
+    "ai": false,
+    "planLevel": "entry",
+    "reach": 2
+   },
+   "promo": null
+  },
+  {
+   "report_id": "canva:2026-W51",
+   "company": "canva",
+   "new_company": null,
+   "kind": "trial",
+   "why": "Pro and Business buttons changed from Get started to Start a free trial, a free-trial FAQ was added, and the AI label became Cora; no price or allowance changed.",
+   "detail": "card",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "bolt:2026-W51",
+   "company": "bolt",
+   "new_company": null,
+   "kind": "feature_move",
+   "why": "SEO boosting was removed from the Pro plan feature list and from the comparison row.",
+   "detail": "line",
+   "record": {
+    "group": "up",
+    "delta": "Feature removed",
+    "short": "Bolt dropped SEO boosting from the Pro plan feature list and comparison table; Pro stays at $18.",
+    "pattern": "Unbundling",
+    "seg": "Both",
+    "ai": false,
+    "planLevel": "mid",
+    "reach": 2
+   },
+   "promo": null
+  },
+  {
+   "report_id": "baseten:2026-W51",
+   "company": "baseten",
+   "new_company": null,
+   "kind": "plan_change",
+   "why": "The NVIDIA T4 GPU (16 GiB, $0.01052/min) was removed from the Dedicated GPU inference pricing table.",
+   "detail": "line",
+   "record": {
+    "group": "up",
+    "delta": "T4 GPU removed",
+    "short": "Baseten removed the NVIDIA T4 GPU (16 GiB, $0.01052/min) from its Dedicated inference price table, so L4 is now the first GPU listed.",
+    "pattern": "Tier consolidation",
+    "seg": "B2B",
+    "ai": true,
+    "planLevel": "add-on",
+    "reach": 1
+   },
+   "promo": null
+  },
+  {
+   "report_id": "canva:2026-W50",
+   "company": "canva",
+   "new_company": null,
+   "kind": "limit_change",
+   "why": "AI usage on plan cards changed from quantified multiples (Pro 10x, Business/Enterprise 20x Free) to unquantified High and Higher allowances.",
+   "detail": "card",
+   "record": {
+    "group": "up",
+    "delta": "10x → High",
+    "short": "Canva replaced the stated AI usage multiples (Pro 10x, Business and Enterprise 20x Free) with unquantified High and Higher labels.",
+    "pattern": "Limits tighten",
+    "seg": "Both",
+    "ai": true,
+    "planLevel": "all",
+    "reach": 3,
+    "plan": "Pro, Business, Enterprise",
+    "deltaSub": "AI usage allowance on plan cards",
+    "headline": "Canva stopped quantifying AI usage on its plan cards: Pro went from 10x Free to High, and Business and Enterprise from 20x Free to Higher.",
+    "rows": [
+     [
+      "AI usage, Pro",
+      "10x Free",
+      "High"
+     ],
+     [
+      "AI usage, Business and Enterprise",
+      "20x Free",
+      "Higher"
+     ],
+     [
+      "AI usage, Free",
+      "Limited access to Standard and Premium AI",
+      "Limited AI allowance"
+     ]
+    ],
+    "who": "All Canva plan cards: Free, Pro, Business and Enterprise.",
+    "stated": null,
+    "statedUrl": null,
+    "read": "The cards no longer say how much more AI usage a paid plan gives, so the allowance can change without a visible edit. The Free wording also became vaguer. Whether the real limits moved is not visible on the page.",
+    "caveat": "Only the card labels changed in the saved text; the underlying limits may be unchanged.",
+    "model": "Seat",
+    "modelBefore": "Seat",
+    "modelAfter": "Seat",
+    "appliesTo": "unknown",
+    "magnitude": null
+   },
+   "promo": null
+  }
+ ]
+}

@@ -1,0 +1,421 @@
+{
+ "type": "changes",
+ "run": "2026-12-09T07",
+ "items": [
+  {"diff_id": "aihr-2026-12-09T07", "kind": "noise", "why": "Course-list badges (Open/New) shifted, a review counter moved from 12,514 to 12,515 and a course name was added to a list; no price or plan change.", "detail": null, "record": null, "promo": null},
+  {"diff_id": "bolster-2026-12-09T07", "kind": "new_feature", "why": "Open Quotes was added to the feature menu (Lookbook moved to Other resources) and case-study copy was reworked; no price or plan change.", "detail": null, "record": null, "promo": null},
+  {"diff_id": "clarify-2026-12-09T07", "kind": "noise", "why": "Only the closing footer call-to-action (Let’s close / Start for free / Talk to sales) disappeared from the captured text.", "detail": null, "record": null, "promo": null},
+  {"diff_id": "coderabbit-2026-12-09T07", "kind": "noise", "why": "Two subtitle lines merged into one; the One Carrot is $1 wording is unchanged.", "detail": null, "record": null, "promo": null},
+  {
+   "diff_id": "contabo-2026-12-09T07",
+   "kind": "price_increase",
+   "why": "Cloud VPS entry price shown went from €4.40 to €5.76 a month and listed plan prices rose (Cloud VPS 4 €5.50 → €6.40, Cloud VPS 8 €14.00 → €15.50, Cloud VPS 16 €37.00 → €40.00); this may partly reflect the end of Black Friday pricing and the smaller discount shown for the first 24 months.",
+   "detail": "line",
+   "record": {
+    "group": "up",
+    "delta": "+31%",
+    "short": "Contabo’s entry Cloud VPS price goes from €4.40 to €5.76 a month, and listed Cloud VPS prices rise 6% to 16% (Cloud VPS 4 €5.50 → €6.40).",
+    "pattern": "Price increase",
+    "seg": "Both",
+    "ai": false,
+    "planLevel": "all",
+    "reach": 3
+   },
+   "promo": null
+  },
+  {
+   "diff_id": "datadog-2026-12-09T07",
+   "kind": "limit_change",
+   "why": "Flex Logs Starter minimum retention went from 3 months to 1 month, its bundled Starter Compute became one rate for storage and query compute, and out-of-the-box parsing grew from 200+ to 500+ log sources.",
+   "detail": "card",
+   "record": {
+    "group": "down",
+    "delta": "3 → 1 month",
+    "short": "Datadog Flex Logs Starter now allows a 1 month minimum retention instead of 3 months, with storage and query compute on one rate.",
+    "pattern": "Limits loosen",
+    "seg": "B2B",
+    "ai": false,
+    "planLevel": "add-on",
+    "reach": 2,
+    "plan": "Flex Logs Starter",
+    "deltaSub": "minimum log retention",
+    "headline": "Datadog’s Flex Logs Starter now offers retention from 1 month instead of a 3 month minimum, and describes storage and query compute as one rate with nothing to size.",
+    "rows": [
+     ["Flex Logs Starter, minimum retention", "3 months", "1 month"],
+     ["Flex Logs Starter, compute", "Bundled Starter Compute for log volumes below 2B per month", "One simple rate for storage and query compute"],
+     ["Log sources with out-of-the-box parsing", "200+", "500+"]
+    ],
+    "who": "Customers choosing Flex Logs Starter for log retention; the page does not say whether existing customers are affected.",
+    "stated": null,
+    "statedUrl": null,
+    "read": "A shorter minimum makes the Flex tier usable for logs that do not need long retention, which widens its appeal against the Standard tier. This is an inference from the page wording.",
+    "caveat": "The Flex Storage listing was also reworded and moved above Ingest as the recommended default; the $0.05 per million events price shown is unchanged.",
+    "model": "Usage",
+    "modelBefore": "Usage",
+    "modelAfter": "Usage",
+    "appliesTo": "unknown",
+    "magnitude": {"low": -67, "high": -67, "basis": "minimum"}
+   },
+   "promo": null
+  },
+  {
+   "diff_id": "dropbox-2026-12-09T07",
+   "kind": "promo",
+   "why": "The 3 free months offer on annual Plus, Standard and Advanced (CA$ page), which ended December 8, was removed along with its strikethrough prices; list prices CA$12.99, CA$21 and CA$33 are unchanged.",
+   "detail": null,
+   "record": null,
+   "promo": {"kind": "ended", "text": "3 free months on annual Plus, Standard or Advanced plans for new subscriptions, offer ended December 8 (Plus CA$12.99 → CA$10.39 / month while it ran)"}
+  },
+  {"diff_id": "fal-2026-12-09T07", "kind": "noise", "why": "Only a navigation menu model label changed (Wan 3.0 to HappyWan); no pricing change.", "detail": null, "record": null, "promo": null},
+  {
+   "diff_id": "glossgenius-2026-12-09T07",
+   "kind": "feature_move",
+   "why": "The pricing page was rebuilt: annual plan prices are unchanged, but the instant payout fee and free same-day payout lines, the Promo Codes row and many comparison rows no longer appear, Platinum switched to Talk to sales, and extra-location prices are now stated. It may be a condensed layout rather than withdrawn features.",
+   "detail": "line",
+   "record": {
+    "group": "pack",
+    "delta": "Page restructured",
+    "short": "GlossGenius rebuilt its pricing page: annual prices stay $24, $48 and $148, but the 1.8% instant payout fee and free same-day payout lines no longer appear and Platinum now says Talk to sales.",
+    "pattern": "Rename & reposition",
+    "seg": "B2B",
+    "ai": false,
+    "planLevel": "all",
+    "reach": 2
+   },
+   "promo": null
+  },
+  {"diff_id": "moodle-2026-12-09T07", "kind": "noise", "why": "Only converted euro and rupee amounts moved by small steps; the AUD billing prices ($230, $380, $700, $1,700, $3,000) are unchanged.", "detail": null, "record": null, "promo": null},
+  {
+   "diff_id": "scribe-2026-12-09T07",
+   "kind": "feature_move",
+   "why": "The Optimize section (Analyze your enterprise, map how it works, redesign) disappeared from the Enterprise listing and the Enterprise feature bullets were rewritten (Creator, Viewer and Admin roles replaced by role-based access controls; search API and MCP added).",
+   "detail": "card",
+   "record": {
+    "group": "up",
+    "delta": "Optimize removed",
+    "short": "Scribe’s Enterprise plan no longer lists the Optimize capability and swaps several governance bullets for new ones.",
+    "pattern": "Unbundling",
+    "seg": "B2B",
+    "ai": false,
+    "planLevel": "enterprise",
+    "reach": 1,
+    "plan": "Enterprise",
+    "deltaSub": "Enterprise feature list",
+    "headline": "Scribe’s Enterprise plan no longer shows the Optimize capability and now lists multi-team governance, an enterprise search API and MCP, domain control and approval workflows.",
+    "rows": [
+     ["Enterprise, Optimize (analyze and redesign the enterprise)", "Listed", "No longer listed"],
+     ["Enterprise, search API and MCP", "Not listed", "Listed"],
+     ["Enterprise, access roles", "Creator, Viewer and Admin roles", "Role-based access controls"]
+    ],
+    "who": "Prospective Enterprise buyers; Enterprise is custom-priced and the page says features vary.",
+    "stated": null,
+    "statedUrl": null,
+    "read": "Optimize may now be sold separately or from another page, and the list reads as a shift toward governance and admin controls. This is an inference from the feature list only.",
+    "caveat": "Enterprise is custom-priced and the page says its features vary, so the removal of Optimize may be a presentation change. No company statement was searched for.",
+    "model": "Seat",
+    "modelBefore": "Seat",
+    "modelAfter": "Seat",
+    "appliesTo": "unknown",
+    "magnitude": null
+   },
+   "promo": null
+  },
+  {"diff_id": "semrush-2026-12-09T07", "kind": "wording", "why": "Free plan tagline reworded (For trying out the platform to Try the platform for free); no number or limit changed.", "detail": null, "record": null, "promo": null},
+  {
+   "diff_id": "wispr-flow-2026-12-09T07",
+   "kind": "limit_change",
+   "why": "The MCP row (meeting notes in Claude, ChatGPT and other AI tools) now carries a 30 days of notes limit on a paid plan; the Collaboration seat was renamed Limited seat and several Enterprise security rows were rewritten (model training and BAA notes).",
+   "detail": "card",
+   "record": {
+    "group": "up",
+    "delta": "MCP: 30 days of notes",
+    "short": "Wispr Flow now lists MCP access to meeting notes as 30 days of notes on a paid plan, and renames the Collaboration seat to Limited seat.",
+    "pattern": "Limits tighten",
+    "seg": "B2C",
+    "ai": true,
+    "planLevel": "mid",
+    "reach": 2,
+    "plan": "Pro",
+    "deltaSub": "notes reachable through MCP",
+    "headline": "Wispr Flow’s plan table now shows that using meeting notes in Claude, ChatGPT and other AI tools through MCP reaches 30 days of notes, and the Growth Collaboration seat is now called Limited seat.",
+    "rows": [
+     ["MCP access to meeting notes, paid plan", "No limit stated", "30 days of notes"],
+     ["Growth seat type, per person per month", "Collaboration seat", "Limited seat"]
+    ],
+    "who": "Paid-plan users who connect meeting notes to AI tools through MCP; Growth and Enterprise teams using the seat type.",
+    "stated": null,
+    "statedUrl": null,
+    "read": "A look-back cap on MCP keeps the heavy use of long note history for higher tiers, and the seat rename looks like a repositioning of the lower-cost seat. Both are inferences from the table.",
+    "caveat": "The plan column for the 30 days limit is inferred from table order. Enterprise rows on model training, HIPAA terms and BAA accounts were also reworded and may carry further changes.",
+    "model": "Seat",
+    "modelBefore": "Seat",
+    "modelAfter": "Seat",
+    "appliesTo": "unknown",
+    "magnitude": null
+   },
+   "promo": null
+  },
+  {"diff_id": "tailscale-2026-12-09T07", "kind": "noise", "why": "Only the top banner changed (ReInvent event to an AWS access demo); no pricing change.", "detail": null, "record": null, "promo": null},
+  {
+   "diff_id": "baseten-2026-12-09T07",
+   "kind": "plan_change",
+   "why": "The T4 GPU row (16 GiB, $0.6312 an hour) was removed from the dedicated GPU pricing table; the security menu items and a Volumes label rename are not pricing.",
+   "detail": "line",
+   "record": {
+    "group": "up",
+    "delta": "T4 removed",
+    "short": "Baseten no longer lists the T4 GPU (16 GiB, $0.6312 an hour) in its dedicated GPU pricing.",
+    "pattern": "Tier consolidation",
+    "seg": "B2B",
+    "ai": true,
+    "planLevel": "entry",
+    "reach": 1
+   },
+   "promo": null
+  },
+  {
+   "diff_id": "fireworks-ai-2026-12-09T07",
+   "kind": "promo",
+   "why": "The Muse Glimmer 30B SFT free training offer (through December 7) was replaced by free training for Inkling 2 Small and GLM-5.3-Flash through January 7; training rates are unchanged.",
+   "detail": null,
+   "record": null,
+   "promo": {"kind": "changed", "text": "Free Serverless Training for Inkling 2 Small and GLM-5.3-Flash through January 7, replacing free Muse Glimmer 30B SFT through December 7"}
+  },
+  {
+   "diff_id": "clay-2026-12-09T07",
+   "kind": "plan_change",
+   "why": "A new Flex plan at $50/mo (monthly billing only, 3K actions and 500 data credits a month) now sits between Free and Launch; Free, Launch and Growth feature lists were also rewritten.",
+   "detail": "line",
+   "record": {
+    "group": "pack",
+    "delta": "New Flex tier $50/mo",
+    "short": "Clay adds a Flex plan at $50/mo, monthly billing only, with 3K actions and 500 data credits a month, between Free and Launch ($167/mo).",
+    "pattern": "New tier",
+    "seg": "B2B",
+    "ai": false,
+    "planLevel": "entry",
+    "reach": 2
+   },
+   "promo": null
+  },
+  {
+   "diff_id": "raycast-2026-12-09T07",
+   "kind": "free_plan",
+   "why": "Dictation changed from Not included to 2,000 words on the Free plan and 2,000 words per user on Teams Free; extensions count now reads 3,000+ and new shared AI items appear for Teams Pro.",
+   "detail": "line",
+   "record": {
+    "group": "down",
+    "delta": "Dictation: 2,000 words",
+    "short": "Raycast’s Free and Teams Free plans now list 2,000 words of dictation, where dictation was Not included before.",
+    "pattern": "Free plans as funnels",
+    "seg": "Both",
+    "ai": true,
+    "planLevel": "free",
+    "reach": 3
+   },
+   "promo": null
+  },
+  {"diff_id": "stripe-2026-12-09T07", "kind": "new_feature", "why": "The pricing page switched to a summary layout (Pricing that fits your business) that adds Instant Payouts for platforms, Capital for platforms, stablecoin cards and Privy wallets; the listed fees for existing products are unchanged and dropped detail looks like layout, not removals.", "detail": null, "record": null, "promo": null},
+  {"diff_id": "less-accounting-2026-12-09T07", "kind": "wording", "why": "Company name respelled from LessAccounting to Less Accounting in one FAQ answer.", "detail": null, "record": null, "promo": null},
+  {"diff_id": "leadmagic-2026-12-09T07", "kind": "trial", "why": "A free-workspace trial (250 or 750 credits within seven days, 2 requests per minute) and a 14-day unmetered Search offer for paid workspaces were described; plan prices ($99/month for 5,000 credits) are unchanged.", "detail": null, "record": null, "promo": null},
+  {"diff_id": "kinsta-2026-12-09T07", "kind": "noise", "why": "Rotating customer testimonials and one existing-customer link changed; no pricing change.", "detail": null, "record": null, "promo": null},
+  {"diff_id": "se-ranking-2026-12-09T07", "kind": "noise", "why": "Only a new banner promoting SE Visible was added.", "detail": null, "record": null, "promo": null},
+  {
+   "diff_id": "pulumi-2026-12-09T07",
+   "kind": "feature_move",
+   "why": "Pulumi Agents moved from the Pro feature list into the Essentials feature list, and the separate Neo $3 per million tokens line was removed from the Infrastructure AI table.",
+   "detail": "line",
+   "record": {
+    "group": "down",
+    "delta": "Agents → Essentials",
+    "short": "Pulumi Agents now appears in the Essentials plan feature list instead of Pro, and the separate Neo $3 per million tokens line is gone.",
+    "pattern": "AI moves between tiers",
+    "seg": "B2B",
+    "ai": true,
+    "planLevel": "entry",
+    "reach": 2
+   },
+   "promo": null
+  },
+  {"diff_id": "ashby-2026-12-09T07", "kind": "new_feature", "why": "A new People Workflows paid add-on (onboarding and employee lifecycle automation) was added and a table section was renamed; no existing price changed.", "detail": null, "record": null, "promo": null},
+  {"diff_id": "abacus-ai-2026-12-09T07", "kind": "wording", "why": "A listed image model name changed from Nano Banana Pro to Nano Banana 3; no price or limit changed.", "detail": null, "record": null, "promo": null},
+  {"diff_id": "huntress-2026-12-09T07", "kind": "noise", "why": "Only the order of the form legal text lines changed.", "detail": null, "record": null, "promo": null},
+  {"diff_id": "pdq-2026-12-09T07", "kind": "wording", "why": "A banner now says PDQ Connect is now PDQ and the See PDQ in action tagline was replaced; a rename with no price change.", "detail": null, "record": null, "promo": null},
+  {
+   "diff_id": "on1-2026-12-09T07",
+   "kind": "promo",
+   "why": "The Cyber Week Prices banner ended; sale prices rose (Photo RAW 2027 $59.99 → $64.99, Photo RAW MAX 2027 $109.99 → $119.99) while list prices $99.99 and $169.99 are unchanged.",
+   "detail": null,
+   "record": null,
+   "promo": {"kind": "ended", "text": "Cyber Week sale ended: Photo RAW 2027 $59.99 → $64.99 and Photo RAW MAX 2027 $109.99 → $119.99 (list $99.99 and $169.99)"}
+  },
+  {"diff_id": "airwallex-2026-12-09T07", "kind": "non_software", "why": "Only the indicative USD Yield rates moved by 0.01 points (for example 3.55% to 3.54%) with the as-of date; interest rates, no plan fee change.", "detail": null, "record": null, "promo": null},
+  {"diff_id": "cin7-2026-12-09T07", "kind": "noise", "why": "The per-plan expanded feature view was dropped and the combined comparison table now shows Included labels; user and order limits per plan are unchanged.", "detail": null, "record": null, "promo": null},
+  {
+   "diff_id": "browse-ai-2026-12-09T07",
+   "kind": "limit_change",
+   "why": "Credit top-ups, previously for annual plans only, are now offered on monthly and annual plans (1,000 credit minimum).",
+   "detail": "line",
+   "record": {
+    "group": "down",
+    "delta": "Top-ups on monthly plans",
+    "short": "Browse AI credit top-ups, previously for annual plans only, are now offered on monthly and annual plans, with a 1,000 credit minimum.",
+    "pattern": "Limits loosen",
+    "seg": "B2B",
+    "ai": false,
+    "planLevel": "mid",
+    "reach": 2
+   },
+   "promo": null
+  },
+  {"diff_id": "brevo-2026-12-09T07", "kind": "noise", "why": "The same plan blocks and prices ($18 Standard, $499 Professional) were re-ordered in the captured text; no content change.", "detail": null, "record": null, "promo": null},
+  {"diff_id": "avoma-2026-12-09T07", "kind": "noise", "why": "Only the top announcement banner changed.", "detail": null, "record": null, "promo": null},
+  {
+   "diff_id": "speechify-2026-12-09T07",
+   "kind": "free_plan",
+   "why": "The Free card now lists voice typing on mobile, desktop and web where it said text to speech features only; Premium stays $29 a month or $139 billed yearly and the page copy was rewritten.",
+   "detail": "line",
+   "record": {
+    "group": "down",
+    "delta": "Free adds voice typing",
+    "short": "Speechify Free now lists voice typing on mobile, desktop and web, where it said text to speech features only; Premium stays $29 a month or $139 billed yearly.",
+    "pattern": "Free plans as funnels",
+    "seg": "B2C",
+    "ai": true,
+    "planLevel": "free",
+    "reach": 3
+   },
+   "promo": null
+  },
+  {
+   "diff_id": "narrative-2026-12-09T07",
+   "kind": "promo",
+   "why": "The Cyber Week banner (30% off every plan, ended Dec 7) was removed.",
+   "detail": null,
+   "record": null,
+   "promo": {"kind": "ended", "text": "Cyber Week: 30% off every plan, monthly or yearly, ended Dec 7"}
+  },
+  {
+   "diff_id": "docebo-2026-12-09T07",
+   "kind": "plan_change",
+   "why": "Skills Intelligence was repackaged into Skills Intelligence, Talent Transformation and Talent Transformation+ (Career Developer and Talent Marketplace previously add-ons), priced by active users on request; the Enterprise bullets for sandboxes, API calls and dedicated database no longer appear.",
+   "detail": "line",
+   "record": {
+    "group": "pack",
+    "delta": "Skills packages",
+    "short": "Docebo bundles Skills Intelligence, Career Developer and Talent Marketplace (add-ons before) into three packages priced by active users on request.",
+    "pattern": "Bundling",
+    "seg": "B2B",
+    "ai": false,
+    "planLevel": "add-on",
+    "reach": 1
+   },
+   "promo": null
+  },
+  {"diff_id": "missive-2026-12-09T07", "kind": "noise", "why": "Customer testimonials reordered and rotated; no pricing change.", "detail": null, "record": null, "promo": null},
+  {"diff_id": "uplisting-2026-12-09T07", "kind": "noise", "why": "Only footer links changed (Jobs and iGMS Alternative removed, Referral Programme respelled).", "detail": null, "record": null, "promo": null},
+  {"diff_id": "logrocket-2026-12-09T07", "kind": "noise", "why": "Only the Last updated date moved from December 7 to December 8; all listed prices are unchanged.", "detail": null, "record": null, "promo": null},
+  {"diff_id": "aws-2026-12-09T07", "kind": "noise", "why": "Unlimited-mode CPU credit rates shown to fewer decimals ($0.0496 to $0.05, $0.1152 to $0.115), one up and one down, which reads as display rounding.", "detail": null, "record": null, "promo": null},
+  {
+   "diff_id": "amplitude-2026-12-09T07",
+   "kind": "limit_change",
+   "why": "FAQ now says Plus requires a credit card at sign-up even within the first 2 million free monthly events (earlier text said a card was needed only beyond the free limits), and names 10,000 session replays on Free; may be a clarification of existing terms.",
+   "detail": "line",
+   "record": {
+    "group": "up",
+    "delta": "Plus needs a card",
+    "short": "Amplitude’s FAQ now says Plus requires a credit card at sign-up even within the first 2 million free monthly events; earlier text said a card was needed only beyond the free limits.",
+    "pattern": "Billing terms",
+    "seg": "B2B",
+    "ai": false,
+    "planLevel": "entry",
+    "reach": 2
+   },
+   "promo": null
+  },
+  {"diff_id": "simplelocalize-2026-12-09T07", "kind": "noise", "why": "Footer call-to-action and testimonial quote marks reworded; no pricing change.", "detail": null, "record": null, "promo": null},
+  {"diff_id": "boomi-2026-12-09T07", "kind": "wording", "why": "Header call-to-action changed from Start free trial to Contact sales and the Most Popular badge moved position beside Pay-As-You-Go; the $99 per month price is unchanged.", "detail": null, "record": null, "promo": null},
+  {
+   "diff_id": "static-forms-2026-12-09T07",
+   "kind": "promo",
+   "why": "The banner offer for the sister product Terndesk changed from a holiday price of $29 instead of $49 to a launch offer of $49 once for life (then $99); Static Forms plan prices are unchanged.",
+   "detail": null,
+   "record": null,
+   "promo": {"kind": "changed", "text": "Terndesk (from the Static Forms team): holiday offer $29 instead of $49 replaced by launch offer $49 once for life, then $99"}
+  },
+  {
+   "diff_id": "novu-2026-12-09T07",
+   "kind": "limit_change",
+   "why": "The page was redesigned; the Free plan uptime SLA now reads 99% (99.9% from Pro) where the old table showed 99.9% for Free, and the Enterprise threshold moved from 10M+ to 5M+ runs. Plan prices ($0, $30, $250) and run allowances are unchanged.",
+   "detail": "line",
+   "record": {
+    "group": "up",
+    "delta": "Free SLA 99.9% → 99%",
+    "short": "Novu’s Free plan uptime SLA is now listed as 99% instead of 99.9%; Pro and Team keep 99.9%.",
+    "pattern": "Limits tighten",
+    "seg": "B2B",
+    "ai": false,
+    "planLevel": "free",
+    "reach": 2
+   },
+   "promo": null
+  },
+  {"diff_id": "ghost-2026-12-09T07", "kind": "noise", "why": "Only the weekly new publications counter changed (27,837 to 31,467).", "detail": null, "record": null, "promo": null},
+  {"diff_id": "google-gemini-api-2026-12-09T07", "kind": "new_feature", "why": "A new Gemini Nano Banana 3 image model section with its own prices was added; no existing model price changed.", "detail": null, "record": null, "promo": null},
+  {
+   "diff_id": "uxpin-2026-12-09T07",
+   "kind": "free_plan",
+   "why": "Free plan AI credits went from 50 to 20, now described as one-time, non-resetting and limited to basic AI models.",
+   "detail": "line",
+   "record": {
+    "group": "up",
+    "delta": "50 → 20 AI credits",
+    "short": "UXPin Free plan AI credits fall from 50 to 20, now described as one-time, non-resetting and limited to basic AI models.",
+    "pattern": "Limits tighten",
+    "seg": "B2B",
+    "ai": true,
+    "planLevel": "free",
+    "reach": 2
+   },
+   "promo": null
+  },
+  {
+   "diff_id": "truedialog-2026-12-09T07",
+   "kind": "metering",
+   "why": "Voice Calling was added to every plan, billed per minute at 2 credits per minute drawn from existing message credits.",
+   "detail": "line",
+   "record": {
+    "group": "pack",
+    "delta": "Voice: 2 credits / min",
+    "short": "TrueDialog adds Voice Calling to every plan, billed per minute at 2 credits per minute drawn from existing message credits.",
+    "pattern": "New billing units",
+    "seg": "B2B",
+    "ai": false,
+    "planLevel": "all",
+    "reach": 2
+   },
+   "promo": null
+  },
+  {"diff_id": "budibase-2026-12-09T07", "kind": "noise", "why": "Only a new banner about a Deloitte Fast 50 ranking was added.", "detail": null, "record": null, "promo": null},
+  {"diff_id": "marketman-2026-12-09T07", "kind": "noise", "why": "Only an obfuscated email address in the footer contact line disappeared.", "detail": null, "record": null, "promo": null},
+  {"diff_id": "dropified-2026-12-09T07", "kind": "wording", "why": "One sentence about comparing dropshipping app prices was added to a footnote; no price or limit changed.", "detail": null, "record": null, "promo": null},
+  {
+   "diff_id": "assemblyai-2026-12-09T07",
+   "kind": "price_cut",
+   "why": "In the LLM model price list, Gemini 3.6 Flash went from $1.50 / $7.50 to $0.75 / $3.75 per 1M tokens and Gemini 3.5 Flash input went from $1.25 to $1.50 (output $9.00 unchanged).",
+   "detail": "line",
+   "record": {
+    "group": "pack",
+    "delta": "−50% / +20%",
+    "short": "AssemblyAI lists Gemini 3.6 Flash at $0.75 / $3.75 per 1M tokens (was $1.50 / $7.50) and Gemini 3.5 Flash input at $1.50 (was $1.25).",
+    "pattern": "AI costs pass through",
+    "seg": "B2B",
+    "ai": true,
+    "planLevel": "all",
+    "reach": 1
+   },
+   "promo": null
+  },
+  {"diff_id": "newswire-2026-12-09T07", "kind": "noise", "why": "Only a link to a guide on press release distribution services was added.", "detail": null, "record": null, "promo": null}
+ ]
+}
