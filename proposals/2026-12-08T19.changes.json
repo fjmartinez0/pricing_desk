@@ -1,0 +1,309 @@
+{
+ "type": "changes",
+ "run": "2026-12-08T19",
+ "items": [
+  {
+   "diff_id": "calendly-2026-12-08T19",
+   "kind": "limit_change",
+   "why": "FAQ answers now appear on the page, including a first-seen statement that invoice payment needs $5,000 (Standard/Teams) or $15,000 (Enterprise); may be newly captured text rather than a new policy.",
+   "detail": "card",
+   "record": {
+    "group": "pack",
+    "delta": "$5,000 / $15,000",
+    "short": "Calendly now states that invoice payment is available at $5,000 on Standard or Teams and $15,000 on Enterprise.",
+    "pattern": "Minimums",
+    "seg": "Both",
+    "ai": false,
+    "planLevel": "all",
+    "reach": 1,
+    "plan": "Standard, Teams, Enterprise",
+    "deltaSub": "invoice payment threshold",
+    "headline": "The pricing FAQ now says paying by invoice is available on Standard or Teams for $5,000 and on Enterprise for $15,000.",
+    "rows": [
+     ["Invoice payment, Standard or Teams", "Not stated", "$5,000"],
+     ["Invoice payment, Enterprise", "Not stated", "$15,000"]
+    ],
+    "who": "Customers who want to pay by invoice instead of card.",
+    "stated": null,
+    "statedUrl": null,
+    "read": "Invoice billing looks reserved for larger commitments, which steers smaller teams to card payment. This is an inference from the FAQ wording.",
+    "caveat": "The FAQ answers are all new in the captured text, so this may be copy that was previously collapsed rather than a new rule.",
+    "model": "Seat",
+    "modelBefore": "Seat",
+    "modelAfter": "Seat",
+    "appliesTo": "unknown",
+    "magnitude": null
+   },
+   "promo": null
+  },
+  {
+   "diff_id": "chargeflow-2026-12-08T19",
+   "kind": "noise",
+   "why": "Case-study and customer-logo text re-laid out; no pricing change.",
+   "detail": null,
+   "record": null,
+   "promo": null
+  },
+  {
+   "diff_id": "cohere-2026-12-08T19",
+   "kind": "noise",
+   "why": "Only a new announcement banner about the Transcribe 2 model; no pricing change.",
+   "detail": null,
+   "record": null,
+   "promo": null
+  },
+  {
+   "diff_id": "eccentex-2026-12-08T19",
+   "kind": "noise",
+   "why": "Only a duplicated Contact Us / Ask Anything header element.",
+   "detail": null,
+   "record": null,
+   "promo": null
+  },
+  {
+   "diff_id": "freshbooks-2026-12-08T19",
+   "kind": "feature_move",
+   "why": "The Checkout Links row disappeared from both plan comparison lists (and Cash App Pay was added as a payment method).",
+   "detail": "line",
+   "record": {
+    "group": "up",
+    "delta": "Feature removed",
+    "short": "FreshBooks no longer lists Checkout Links in its plan comparison tables; Cash App Pay was added as a payment method.",
+    "pattern": "Unbundling",
+    "seg": "Both",
+    "ai": false,
+    "planLevel": "all",
+    "reach": 2
+   },
+   "promo": null
+  },
+  {
+   "diff_id": "langchain-2026-12-08T19",
+   "kind": "noise",
+   "why": "Top banner swapped from a survey to an Engine Goals announcement; no pricing change.",
+   "detail": null,
+   "record": null,
+   "promo": null
+  },
+  {
+   "diff_id": "padlet-2026-12-08T19",
+   "kind": "limit_change",
+   "why": "Classroom free student accounts went from 100 to 50 per teacher, and additional teachers now cost $120 each instead of an unpriced seat purchase.",
+   "detail": "card",
+   "record": {
+    "group": "pack",
+    "delta": "100 → 50 / teacher",
+    "short": "Padlet Classroom free student accounts go from 100 to 50 per teacher, and each additional teacher is $120.",
+    "pattern": "Billing terms",
+    "seg": "B2B",
+    "ai": false,
+    "planLevel": "mid",
+    "reach": 2,
+    "plan": "Classroom",
+    "deltaSub": "free student accounts, Classroom",
+    "headline": "Padlet Classroom now gives 50 free student accounts per teacher instead of 100 in total, and prices extra teachers at $120 each.",
+    "rows": [
+     ["Free student accounts, Classroom", "100 free student accounts", "50 free student accounts per teacher"],
+     ["Additional teachers, Classroom", "Additional seats can be purchased", "Each additional teacher is $120"]
+    ],
+    "who": "Classroom plan customers, especially schools adding teachers beyond the 2 included.",
+    "stated": null,
+    "statedUrl": null,
+    "read": "With the 2 included teachers the student allowance is unchanged, but it now scales with teacher seats. Extra teachers add student capacity and a visible seat price.",
+    "caveat": "Price and allowance for the 2 included teachers are unchanged; the effect depends on how many teachers a school has.",
+    "model": "Seat",
+    "modelBefore": "Seat",
+    "modelAfter": "Seat",
+    "appliesTo": "unknown",
+    "magnitude": null
+   },
+   "promo": null
+  },
+  {
+   "diff_id": "langfuse-2026-12-08T19",
+   "kind": "new_feature",
+   "why": "A new AI Gateway row (Group Budgets, Group Policies, Group Guardrail Targets) was added to plan tables, with a Teams add-on label on two; it is a new capability, no existing price changed.",
+   "detail": null,
+   "record": null,
+   "promo": null
+  },
+  {
+   "diff_id": "koordinates-2026-12-08T19",
+   "kind": "price_cut",
+   "why": "AI Pro User now shows a Monthly/Annual toggle with 10% off yearly: $13.50/mo billed $162 a year versus $15/mo before.",
+   "detail": "line",
+   "record": {
+    "group": "down",
+    "delta": "−10%",
+    "short": "Koordinates AI Pro User adds a 10% yearly discount: $13.50 a month billed yearly as $162, versus $15 a month before.",
+    "pattern": "Billing terms",
+    "seg": "B2B",
+    "ai": true,
+    "planLevel": "entry",
+    "reach": 2
+   },
+   "promo": null
+  },
+  {
+   "diff_id": "clueso-2026-12-08T19",
+   "kind": "noise",
+   "why": "Only duplicated or garbled button text; the Thanksgiving banner was already present.",
+   "detail": null,
+   "record": null,
+   "promo": null
+  },
+  {
+   "diff_id": "puzzle-2026-12-08T19",
+   "kind": "promo",
+   "why": "Top banner replaced by a sign-up offer of up to $360 for Full Service or Catch-Up.",
+   "detail": null,
+   "record": null,
+   "promo": {"kind": "new", "text": "Get up to $360 when you sign up for Full Service or Catch-Up"}
+  },
+  {
+   "diff_id": "pictory-2026-12-08T19",
+   "kind": "promo",
+   "why": "The Product Hunt 50% off all plans offer ended; a limited offer of 40% off Pro Annual replaced it, and list Was prices ($29, $59, $199) are unchanged.",
+   "detail": null,
+   "record": null,
+   "promo": {"kind": "changed", "text": "Product Hunt 50% off all plans replaced by Limited Offer: 40% off Pro Annual"}
+  },
+  {
+   "diff_id": "zscaler-2026-12-08T19",
+   "kind": "new_feature",
+   "why": "One new capability line (Performance over SIPA and full path visibility) added to a plan feature list; no price change.",
+   "detail": null,
+   "record": null,
+   "promo": null
+  },
+  {
+   "diff_id": "redocly-2026-12-08T19",
+   "kind": "noise",
+   "why": "Only a hidden line for AI agents pointing to the docs index.",
+   "detail": null,
+   "record": null,
+   "promo": null
+  },
+  {
+   "diff_id": "openenvoy-2026-12-08T19",
+   "kind": "noise",
+   "why": "Navigation menu items (Accounts Payable, Cash Application) added; no pricing change.",
+   "detail": null,
+   "record": null,
+   "promo": null
+  },
+  {
+   "diff_id": "omniconvert-2026-12-08T19",
+   "kind": "wording",
+   "why": "Product tagline and positioning copy reworded; no price, plan or limit changed.",
+   "detail": null,
+   "record": null,
+   "promo": null
+  },
+  {
+   "diff_id": "clickhouse-2026-12-08T19",
+   "kind": "noise",
+   "why": "Only a GitHub star counter ticked from 51.4k to 51.5k.",
+   "detail": null,
+   "record": null,
+   "promo": null
+  },
+  {
+   "diff_id": "announcekit-2026-12-08T19",
+   "kind": "became_paid",
+   "why": "Audience targeting was removed from the NPS ($59/mo) and In-app Notifications ($99/mo) inclusions and now points to the Segmentation & User Tracking add-on at $49/mo.",
+   "detail": "line",
+   "record": {
+    "group": "up",
+    "delta": "Targeting +$49/mo",
+    "short": "AnnounceKit no longer lists audience targeting as included in NPS ($59/mo) and In-app Notifications ($99/mo); it now sits with the $49/mo Segmentation & User Tracking add-on.",
+    "pattern": "Unbundling",
+    "seg": "B2B",
+    "ai": false,
+    "planLevel": "add-on",
+    "reach": 2
+   },
+   "promo": null
+  },
+  {
+   "diff_id": "voices-2026-12-08T19",
+   "kind": "noise",
+   "why": "Only a cookie consent banner, email obfuscation and terms link markup differ; no pricing change.",
+   "detail": null,
+   "record": null,
+   "promo": null
+  },
+  {
+   "diff_id": "appsignal-2026-12-08T19",
+   "kind": "trial",
+   "why": "Free trial length changed from 30 days to 14 days.",
+   "detail": null,
+   "record": null,
+   "promo": null
+  },
+  {
+   "diff_id": "browserless-2026-12-08T19",
+   "kind": "wording",
+   "why": "One FAQ answer reworded about changing plans, cancelling and refunds; no price or limit changed.",
+   "detail": null,
+   "record": null,
+   "promo": null
+  },
+  {
+   "diff_id": "blues-2026-12-08T19",
+   "kind": "wording",
+   "why": "Typo fix (inlcuded to included).",
+   "detail": null,
+   "record": null,
+   "promo": null
+  },
+  {
+   "diff_id": "bittitan-2026-12-08T19",
+   "kind": "promo",
+   "why": "The new-customer Buy 2, get 1 free offer on the User Migration Bundle was removed and replaced by a free Migration Assessment Tool message.",
+   "detail": null,
+   "record": null,
+   "promo": {"kind": "ended", "text": "Buy 2, get 1 free on the User Migration Bundle, up to 100 free licenses, for new customers"}
+  },
+  {
+   "diff_id": "smoobu-2026-12-08T19",
+   "kind": "noise",
+   "why": "Only USD and GBP display amounts shifted slightly; the EUR prices are unchanged, so it is currency rendering.",
+   "detail": null,
+   "record": null,
+   "promo": null
+  },
+  {
+   "diff_id": "medrecords-ai-2026-12-08T19",
+   "kind": "wording",
+   "why": "A new video walkthrough block explains the existing per-page credit price; no price changed.",
+   "detail": null,
+   "record": null,
+   "promo": null
+  },
+  {
+   "diff_id": "constant-contact-2026-12-08T19",
+   "kind": "noise",
+   "why": "Only the cookie declaration list changed in both versions; no pricing change.",
+   "detail": null,
+   "record": null,
+   "promo": null
+  },
+  {
+   "diff_id": "assembla-2026-12-08T19",
+   "kind": "duplicate",
+   "why": "Starter $11.50 to $12.50 and Growth $17.50 to $19.00 per user per month is already recorded as assembla-2026w50.",
+   "detail": null,
+   "record": null,
+   "promo": null
+  },
+  {
+   "diff_id": "alpaca-2026-12-08T19",
+   "kind": "noise",
+   "why": "Only a docs freshness counter changed (13 days ago to 14 days ago).",
+   "detail": null,
+   "record": null,
+   "promo": null
+  }
+ ]
+}
