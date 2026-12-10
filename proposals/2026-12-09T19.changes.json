@@ -1,0 +1,194 @@
+{
+ "type": "changes",
+ "run": "2026-12-09T19",
+ "items": [
+  {
+   "diff_id": "bird-2026-12-09T19",
+   "kind": "limit_change",
+   "why": "Email pricing page adds an Other limits row, email broadcasts concurrent max, with values 1, 3, 5 and 10 across the plan columns; the rest is a new tagline line.",
+   "detail": "line",
+   "record": {
+    "group": "pack",
+    "delta": "Broadcast cap",
+    "short": "Email pricing now lists a concurrent email broadcasts maximum of 1, 3, 5 and 10 by plan.",
+    "pattern": "Limits tighten",
+    "seg": "B2B",
+    "ai": false,
+    "planLevel": "all",
+    "reach": 2,
+    "magnitude": null
+   },
+   "promo": null
+  },
+  {
+   "diff_id": "chargeflow-2026-12-09T19",
+   "kind": "wording",
+   "why": "Typo fixes (transaction/transactions, stray character) and a rewritten blurb under SOC 2 and GDPR; the SSO and User Provisioning label is still on the page and no numbers or plans changed.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "diff_id": "cursor-2026-12-09T19",
+   "kind": "noise",
+   "why": "A duplicate Contact Sales button label was added in the Enterprise block; no price, limit or plan content changed.",
+   "detail": "card",
+   "record": null,
+   "promo": null
+  },
+  {
+   "diff_id": "expressvpn-2026-12-09T19",
+   "kind": "noise",
+   "why": "Unstable: the Holiday Sale banner is gone in one version of the page and present in the other within the same run, so the banner end is unconfirmed; the added Your Digital Shield feature strip is layout and plan prices are unchanged.",
+   "detail": "card",
+   "record": null,
+   "promo": null
+  },
+  {
+   "diff_id": "google-workspace-2026-12-09T19",
+   "kind": "promo",
+   "why": "The 50% off for 3 months offer on Starter, Standard and Plus keeps its terms but its dates moved from 15 Dec 2026 - 15 Mar 2027 to 23 Dec 2026 - 23 Mar 2027; list prices are unchanged.",
+   "detail": "card",
+   "record": null,
+   "promo": {
+    "kind": "changed",
+    "text": "50% off Starter, Standard and Plus for 3 months, now Dec 23, 2026 to Mar 23, 2027 (was Dec 15, 2026 to Mar 15, 2027)"
+   }
+  },
+  {
+   "diff_id": "synthesia-2026-12-09T19",
+   "kind": "promo",
+   "why": "The Black Friday / Cyber Week offer was replaced by a Holiday Season offer (Pro from $19, Team from $29, valid 9 to 21 Dec 2026, Team includes 2 extra members); list prices are unchanged and the new monthly minute lines only restate yearly allowances.",
+   "detail": "card",
+   "record": null,
+   "promo": {
+    "kind": "changed",
+    "text": "Holiday Season offer: Pro from $19 or Team from $29 until 21 Dec 2026, with 2 extra Team members included (replaces Black Friday / Cyber Week)"
+   }
+  },
+  {
+   "diff_id": "bolt-2026-12-09T19",
+   "kind": "wording",
+   "why": "Unstable run, but the page is a redesign: Free, Pro $25 and Teams $30 keep the same tokens, limits and features, now shown in cards plus a comparison table; no price, allowance or tier placement changed.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "diff_id": "protopie-2026-12-09T19",
+   "kind": "noise",
+   "why": "A blog banner and a duplicated navigation block were added; no pricing content changed.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "diff_id": "airslate-2026-12-09T19",
+   "kind": "wording",
+   "why": "airSlate SignNow was shortened to SignNow across the page copy; no prices, limits or plans changed.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "diff_id": "browser-use-2026-12-09T19",
+   "kind": "feature_move",
+   "why": "EU data residency was listed under Enterprise and is now listed as EU region (Frankfurt) on Pay as you go; the page was also reorganised and the pre-13 Nov $0.02 legacy note was dropped, with the $0.06 hourly price unchanged.",
+   "detail": "line",
+   "record": {
+    "group": "down",
+    "delta": "EU region → PAYG",
+    "short": "EU data residency moves from the Enterprise list to the Pay as you go plan as EU region (Frankfurt).",
+    "pattern": "Bundling",
+    "seg": "B2B",
+    "ai": false,
+    "planLevel": "entry",
+    "reach": 2,
+    "magnitude": null
+   },
+   "promo": null
+  },
+  {
+   "diff_id": "chaos-2026-12-09T19",
+   "kind": "noise",
+   "why": "A news banner about an acquisition was added; no pricing content changed.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "diff_id": "ukko-fi-2026-12-09T19",
+   "kind": "wording",
+   "why": "Menu call-to-action copy was regrouped by Business ID status and contact form field labels changed; no prices, limits or plans changed.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "diff_id": "plentyone-2026-12-09T19",
+   "kind": "noise",
+   "why": "A stray separator line was removed; no content changed.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "diff_id": "patchstack-2026-12-09T19",
+   "kind": "price_cut",
+   "why": "Builder fell from $9 to $5 per license a month and Professional from $99 to $79 a month; the money-back guarantee also shortened from 60 to 30 days.",
+   "detail": "line",
+   "record": {
+    "group": "down",
+    "delta": "$9 → $5 / $99 → $79",
+    "short": "Builder dropped from $9 → $5 per license a month and Professional from $99 → $79 a month, while the money-back guarantee went from 60 → 30 days.",
+    "pattern": "Price cut",
+    "seg": "B2B",
+    "ai": false,
+    "planLevel": "all",
+    "reach": 3,
+    "magnitude": {"low": -44, "high": -20, "basis": "list price"}
+   },
+   "promo": null
+  },
+  {
+   "diff_id": "smoobu-2026-12-09T19",
+   "kind": "noise",
+   "why": "Only the USD and GBP conversions moved by a few cents; the EUR prices are unchanged.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "diff_id": "medrecords-ai-2026-12-09T19",
+   "kind": "noise",
+   "why": "Rotating customer testimonial clips and a plan-picker quiz were added; the 10 cents a page price is unchanged.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "diff_id": "coast-2026-12-09T19",
+   "kind": "noise",
+   "why": "The existing Annual -15% toggle now also shows in the comparison table, with $50 and $200 monthly against $42 and $170 annual; the Start and Plus prices themselves are unchanged.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "diff_id": "alpaca-2026-12-09T19",
+   "kind": "noise",
+   "why": "Only the Updated 14 days ago relative timestamp changed.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "diff_id": "invicti-2026-12-09T19",
+   "kind": "noise",
+   "why": "The $5,000/yr for 4,000 credits offer ending Dec 31 is only reworded and reordered; terms are the same.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  }
+ ]
+}
