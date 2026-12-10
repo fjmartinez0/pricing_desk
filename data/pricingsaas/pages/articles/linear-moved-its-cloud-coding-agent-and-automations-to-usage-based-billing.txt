@@ -1,0 +1,45 @@
+Skip to content
+Sign in
+⌘K
+Sign inGet started
+Back
+Pricing briefing
+L
+Linear
+A/B TEST
+Linear moved its Cloud coding agent and Automations to usage-based billing
+By Rob Litterst, Co-founder, PricingSaaS
+Published Dec 10, 2026
+Linear switched its Cloud coding agent and Automations to usage-based billing.
+See before and after
+Enlarge
+Linear’s pricing page · Change detected Dec 10, 2026
+What changed
+Linear's Cloud coding agent and Automations were included in every plan, billed through Linear's AI credits. Both now run on usage-based billing instead, and Linear added a bring-your-own-key (BYOK) option so teams can route the coding agent through their own model API key rather than drawing down credits.
+Linear also reworked its plan comparison table: it added rows for Documents, Workbench, Review queue and Review agent, and removed the Diffs row. Pulse ties that table change to an A/B test it has been watching on Linear's comparison table since May 2026, so those rows may change again.
+Why it matters
+For a product leader, this is the same shift AI-heavy tools keep making as usage costs outpace seat revenue: an AI feature moves from an included feature that drew on AI credits to a metered, pay-as-you-go line. Teams that lean hard on Linear's coding agent or Automations will now see that usage show up as its own usage-based charge — easier for Linear to protect margin on heavy users, harder for customers to forecast the monthly bill.
+The BYOK option is the release valve: a team willing to supply its own model key can keep that usage off Linear's meter entirely. Watch whether more of Linear's AI features follow the same path, from included-with-credits to metered or BYOK.
+In context
+Per Pulse's tracked history, Linear introduced AI-credit requirements with the Coding Sessions beta on Jun 15, 2026 [[linear/2026W25]], folded Agent automations into Loops under the same credit requirement on Jul 27, 2026 [[linear/2026W31]], and renamed Loops to Automations last week [[linear/2026W50]]. Pulse tracked 611 pricing changes across 345 companies that touched credits or usage billing in the last 180 days — 12.6% of the 4,855 changes tracked in that window — with Pika [[pika]] and Lambdatest among the companies touching it most often. Moving the coding agent and Automations from included-in-plan credits to usage-based billing, with a bring-your-own-key option alongside it, puts Linear closer to the metered end of that spectrum than the all-you-can-use end most seat-based tools still sit on. The sharper read: Linear now prices its coding agent as its own metered line rather than as an included feature, so its cost to a team depends on usage, not plan.
+Common questions
+How much extra would this cost a team that relies heavily on the coding agent?
+Linear hasn't published a per-unit rate for the new usage-based billing, so the way to size it is to look at how much of your team's current AI-credit spend already comes from the coding agent and Automations — that's the slice of usage that moves off the included allotment and onto the new metered charge.
+Does bringing our own model key let us skip the new billing altogether?
+BYOK only covers the coding agent — Automations has no BYOK option mentioned here, so its usage still runs through Linear's meter. The decision really comes down to cost: compare your model provider's own per-token rate against what Linear's usage-based charge would be, since BYOK only helps when your own rate is cheaper.
+Is this part of a broader shift in how Linear prices AI features?
+Per Pulse's tracked history, Linear first required AI credits for its coding tools with the Coding Sessions beta in June 2026, then folded Agent automations into the same credit requirement that July — so this usage-based switch looks like the next step in a pattern, not an isolated change.
+Sources
+Pulse: Linear pricing changes, Dec 10, 2026pricingsaas.com/companies/linear/diffs/2026D344
+Linear pricing pagelinear.app/pricing
+Keep exploring
+All changes from LinearAll pricing news
+G
+Granola
+Granola added Salesforce integration to its Business plan
+P
+Pika
+Pika removed its Black Friday discount banner
+O
+Otter
+Otter expanded Automatic Transcription from 6 to 17 languages

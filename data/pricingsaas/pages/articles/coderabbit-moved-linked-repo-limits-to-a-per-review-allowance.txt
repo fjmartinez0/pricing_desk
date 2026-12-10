@@ -1,0 +1,45 @@
+Skip to content
+Sign in
+⌘K
+Sign inGet started
+Back
+Pricing briefing
+C
+Coderabbit
+PRICING METRIC
+CodeRabbit moved linked-repo limits to a per-review allowance
+By Rob Litterst, Co-founder, PricingSaaS
+Published Dec 10, 2026
+CodeRabbit switched its linked-repo limit to a per-review allowance with overage fees.
+See before and after
+Enlarge
+Coderabbit’s pricing page · Change detected Dec 10, 2026
+What changed
+CodeRabbit's Linked Repositories limit used to be fixed per plan — a flat ceiling you configured once that didn't change from review to review. On the pricing page Pulse detected on Dec 10, 2026, it now reads as a per-review allowance instead: each code review gets a set number of linked repositories included, and a review that pulls in more repositories than that allowance covers now triggers a new overage charge.
+The item doesn't give the specific allowance size or the overage rate, so the practical impact depends on how many linked repos a typical review in your org actually touches relative to whatever CodeRabbit sets as the per-review included count.
+Why it matters
+For a product leader, this is the same playbook CodeRabbit has run twice already in recent weeks: seat pricing gave way to Carrot credits, Agent's per-minute billing gave way to credit-based billing, and now a flat per-plan repo limit gives way to a per-review allowance with overage. Each move trades a predictable, seat- or plan-shaped cap for a usage-metered one that can charge more as usage grows.
+If your team reviews pull requests that touch many linked repositories — a monorepo-adjacent workflow, or services split across many small repos — this is the change to model first: a review that used to sit comfortably within a flat limit can now carry an overage charge simply because of how many repos it happened to touch, not because your team grew. Watch whether CodeRabbit publishes the allowance size and overage rate before you commit to a renewal.
+In context
+Per Pulse's tracked history, this is CodeRabbit's latest move toward usage-metered billing in recent weeks: seat pricing became Carrot credits on Dec 8, 2026 [[coderabbit/2026D342]], Agent's $0.40-per-minute billing became credit-based on Nov 29, 2026 [[coderabbit/2026D333]], and now a flat per-plan repo limit becomes a per-review allowance with overage. CodeRabbit has changed its pricing page roughly every 10 days on average since May 18, 2026, with 8 of its 20 real changes landing in the last 90 days alone [[coderabbit]]. Pulse tracked 611 pricing changes across 345 companies that touched credits or usage billing in the last 180 days — 12.6% of the 4,855 changes tracked, with Pika and Lambdatest the most frequent names on that pattern [[pika]] [[lambdatest]] — so CodeRabbit is riding a market-wide shift rather than inventing one. The sharper read: each of these changes removes a flat ceiling and replaces it with something that scales with usage, so what a team pays now depends more on how it uses the product than on its plan.
+Common questions
+What counts as one 'linked repository' against the new per-review allowance?
+The item doesn't define the unit beyond repositories a review reads beyond the allowance, so check CodeRabbit's docs or your account settings for whether a repo only counts when a review actually pulls context from it, or whenever it's linked at all — that changes how easy the allowance is to exceed.
+What should we check before our next review cycle to avoid a surprise overage charge?
+Audit how many linked repositories your review workflows typically touch per review, not per plan, and compare that against whatever per-review allowance CodeRabbit sets — the item doesn't give that number, so you'll need it from CodeRabbit directly or your account dashboard.
+Does this affect Enterprise plans the same way as smaller tiers?
+The item describes the change as applying to the Linked Repositories row generally, without carving out Enterprise or any other tier, so there's no indication in this diff that Enterprise is treated differently — confirm on CodeRabbit's live pricing page if your plan is Enterprise.
+Sources
+Pulse: Coderabbit pricing changes, Dec 10, 2026pricingsaas.com/companies/coderabbit/diffs/2026D344
+Coderabbit pricing pagecoderabbit.ai/pricing
+Keep exploring
+All changes from CoderabbitAll pricing news
+W
+Wisprflow
+Wisprflow split its model-training controls and locked training off on Enterprise
+S
+Shopify
+Shopify raised its Grow and Advanced annual prices
+B
+Braintrust
+Braintrust simplified credit overage pricing on Starter and Pro
