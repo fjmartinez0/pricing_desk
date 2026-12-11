@@ -1,0 +1,44 @@
+Skip to content
+Sign in
+⌘K
+Sign inGet started
+Back
+Pricing briefing
+B
+Baseten
+PACKAGING CHANGE
+Baseten added RTX-PRO-6000 GPUs and boosted B200 memory
+By Rob Litterst, Co-founder, PricingSaaS
+Published Dec 11, 2026
+Baseten added a new RTX-PRO-6000 GPU option and increased B200 memory capacity.
+See before and after
+Enlarge
+Baseten’s pricing page · Change detected Dec 11, 2026
+RTX-PRO-6000·first seen Dec 11, 2026
+What changed
+Baseten added a new RTX-PRO-6000 GPU instance (96 GiB VRAM) to its dedicated deployment pricing at $0.06667 per minute (about $4.00/hr), per Baseten's pricing page as Pulse detected the change on Dec 11, 2026. On the same pricing page, as of Dec 11, 2026, Baseten's B200 instance's listed memory rose to 192 GiB VRAM from 180 GiB, with its per-GPU rate unchanged.
+Why it matters
+For teams running inference or training workloads, a new GPU tier changes unit economics as much as a price move: Baseten's RTX-PRO-6000, priced at $4.00/hr per its pricing page as of Dec 11, 2026, gives customers a cheaper on-ramp below its B200-class pricing, while B200's VRAM increase to 192 GiB from 180 GiB, per that same pricing page as of Dec 11, 2026, changes how large a model fits on one card before you need to shard across more GPUs. Pulse tracked 226 new-add-on changes across 181 companies in the last 180 days (4.7% of the 4,858 pricing changes it tracked in that window) -- infra and AI vendors are routinely widening their catalogs rather than only moving price, so teams benchmarking GPU or inference contracts should check whether a vendor's move is a genuine cost cut or just a new SKU sitting alongside the old ones. Watch whether Baseten's existing GPU tiers get discounted or retired now that a cheaper option sits below them.
+In context
+Pulse has tracked 20 real pricing changes from Baseten since Jul 20, 2026, averaging one every 7 days. Recent new add-ons include adding GLM-5.4 to Model APIs on Dec 2, 2026 and Volumes storage pricing on Nov 6, 2026. This change lands 2 days after a Dec 9, 2026 change, per Pulse's tracked history of Baseten. Pulse tracked 226 of the 4,858 pricing changes across the companies it tracks as new add-ons in the last 180 days (4.7%). The sharper read: Baseten isn't repricing its GPUs so much as filling in the catalog around them -- a new instance tier and a capacity bump on an existing one, both easy to miss unless you re-check the rate card every week or two.
+Common questions
+How do I size this GPU option for my workload?
+Multiply the $4.00/hr RTX-PRO-6000 rate, per Baseten's pricing page as of Dec 11, 2026, by your expected GPU-hours per month -- the diff doesn't show a volume discount on this instance, so it's an hourly-only comparison against your current tier for now.
+Does Baseten's B200 memory increase cost more?
+No -- Baseten's page lists it purely as a capacity increase; the per-GPU rate is unchanged, only the VRAM figure moved.
+What should I check before switching to this GPU tier?
+Confirm the workload actually needs the extra headroom: Baseten prices this instance by the minute, so idle or bursty use may not see much benefit from a lower hourly rate. This diff doesn't change Baseten's instance-selection flow or minimum commitment.
+Sources
+Pulse: Baseten pricing changes, Dec 11, 2026pricingsaas.com/companies/baseten/diffs/2026D345
+Baseten pricing pagebaseten.co/pricing
+Keep exploring
+All changes from BasetenAll pricing news
+T
+Together
+Together cut its GLM-5.3 token prices
+S
+Stripe
+Stripe added Instant Payouts for platforms
+C
+Coreweave
+CoreWeave revealed Spot prices for its newest GPU instances

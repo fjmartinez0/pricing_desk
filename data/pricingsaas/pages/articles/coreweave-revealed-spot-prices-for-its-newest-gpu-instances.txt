@@ -1,0 +1,43 @@
+Skip to content
+Sign in
+⌘K
+Sign inGet started
+Back
+Pricing briefing
+C
+Coreweave
+PRICE REVEALED
+CoreWeave revealed Spot prices for its newest GPU instances
+By Rob Litterst, Co-founder, PricingSaaS
+Published Dec 11, 2026
+Coreweave began publishing Spot prices for GPU instances that previously showed none.
+See before and after
+Enlarge
+Coreweave’s pricing page · Change detected Dec 11, 2026
+What changed
+CoreWeave's pricing page now shows Spot prices of $30.76/hr for GB300 NVL72 and $23.40/hr for GB200 NVL72, replacing cells that previously read N/A, per CoreWeave's pricing page as Pulse detected the change on Dec 11, 2026. The diff also lists a $4.10/hr Spot price for GH200, also replacing N/A on CoreWeave's pricing page as of Dec 11, 2026; On-Demand prices for all three instances are unchanged.
+Why it matters
+For AI teams evaluating GPU capacity, this reveal turns advanced Blackwell-class Spot instances -- GB300 NVL72 at $30.76/hr and GB200 NVL72 at $23.40/hr, per CoreWeave's pricing page as Pulse detected the change on Dec 11, 2026 -- from a quote-only unknown into a line-item you can model directly against your pipeline's volatility. Spot capacity can be interrupted, so treat these as best-case rates rather than a locked price. CoreWeave first published Spot rates for its earlier GPUs on Mar 16, 2026, starting at $1.25/hr for L40. Pulse tracked 140 price-reveal changes across 125 companies in the last 180 days (2.9% of the 4,858 pricing changes it tracked in that window) -- a public Spot price is still the exception in GPU/infra pricing, so teams negotiating compute contracts should ask directly whether a vendor's advertised number is a floor, a Spot rate, or a quote-only starting point.
+In context
+Pulse has tracked 12 real pricing changes from CoreWeave since Nov 17, 2024, averaging one every 64 days, and this one lands just 10 days after a Dec 1, 2026 change that raised CoreWeave's GB200 on-demand price from $42 to $55 an hour, per that same tracked change. CoreWeave's only earlier prices-revealed moment was Mar 16, 2026, when it first showed Spot pricing publicly for its GPU and CPU lineup on its pricing page, with rates from $1.25/hr (L40) to $9.24/hr (RTX PRO 6000). Pulse tracked 140 of 4,858 pricing changes across the companies it tracks as prices-revealed moves in the last 180 days (2.9%). The sharper read: CoreWeave is filling gaps in an already-public rate card rather than overhauling it -- showing Spot rates for its newest GPU instances removes one more 'contact sales' step from a pricing page that, after last week's on-demand increase, increasingly reads like a cloud provider's, not an enterprise quote shop.
+Common questions
+How volatile is Coreweave's Spot pricing likely to be?
+The diff doesn't say -- Spot rates by definition track live GPU capacity, so treat today's listed rate as a ceiling to budget against, not a locked price, and recheck Coreweave's page periodically rather than assuming it holds steady.
+Were these rates available before, just hidden?
+No -- per the diff, these cells previously read N/A, which more often signals a capacity or listing gap than a quote-only price; worth confirming with your rep that Spot capacity, not just the listing, is actually live before committing a workload to it.
+Should I expect On-Demand prices to follow this same reveal pattern?
+Not from this diff -- it only touches the Spot column. Coreweave's On-Demand rates for these instances aren't addressed here, and its most recent On-Demand move was a price increase, not a reveal, on [[coreweave/2026D335|Dec 1, 2026]].
+Sources
+Pulse: Coreweave pricing changes, Dec 11, 2026pricingsaas.com/companies/coreweave/diffs/2026D345
+Coreweave pricing pagecoreweave.com/gpu-cloud-pricing
+Keep exploring
+All changes from CoreweaveAll pricing news
+M
+Mistral
+Mistral removed its Pro student discount
+F
+Fireworks
+Fireworks expanded its Spot tier to more models
+V
+Vercel
+Vercel added a paid Priority Projects add-on

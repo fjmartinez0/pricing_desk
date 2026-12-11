@@ -1,0 +1,45 @@
+Skip to content
+Sign in
+⌘K
+Sign inGet started
+Back
+Pricing briefing
+F
+Fireworks
+PRICE REVEALED
+Fireworks expanded its Spot tier to more models
+By Rob Litterst, Co-founder, PricingSaaS
+Published Dec 11, 2026
+Fireworks expanded its discounted Spot tier from 4 to 13 models.
+See before and after
+Enlarge
+Fireworks’ pricing page · Change detected Dec 11, 2026
+What changed
+Fireworks widened which models are eligible for its discounted Spot tier from 4 to 13, per the item Pulse logged on Dec 11, 2026: GLM 5.3 Flash, Kimi K3.1 Pro, HY4 Flash, Inkling 2 Mini, Muse Spark Open, Nemotron 3 Ultra, Nemotron 3.5 Lightning 30B A3B, Qwen 4 Max and Ember-1 all join the Spot lineup. Spot is Fireworks's discounted serving tier that uses spare capacity instead of guaranteed availability, so requests under heavy load may need to retry.
+Per Pulse's tracked history, Fireworks deepened the Spot discount to 50% off Standard on Nov 25, 2026 while narrowing eligibility to GLM-5.3 alone, then added Kimi K3 back on Dec 4, 2026. This change takes the list to 13 models.
+Why it matters
+For a product leader running inference workloads, this is a reminder that infra pricing increasingly segments by reliability and latency rather than by who's using it: Spot's bet is that evals, batch jobs and other retryable workloads will take a lower, best-effort price over a guaranteed one, and widening eligibility to a much longer list of models extends that bet to a broader slice of traffic rather than redesigning the tier itself.
+For a SaaS or AI product thinking about its own packaging, the lesson travels: segmenting by urgency or tolerance for failure, not just by seat or feature, is a packaging axis that doesn't require new infrastructure, only a pricing rule. Watch whether competitors hosting the same open-weight models (GLM, Kimi, Nemotron, Qwen) answer with their own discounted, best-effort tiers, or whether Fireworks keeps widening Spot on its own cadence as new models ship.
+In context
+Fireworks has repeatedly adjusted its serving-tier pricing in recent weeks: Pulse recorded a Nov 25, 2026 change that deepened the Spot discount to 50% off while narrowing eligibility to GLM-5.3 alone (Nov 25 Spot change), a Dec 4, 2026 launch of a new Flex tier at 50% off that also reopened Spot to Kimi K3 (Dec 4 Flex launch), and, per Pulse's Dec 11, 2026 detection, this widening of Spot to 13 models. That's faster than Fireworks's own long-run pace: Pulse has tracked 25 real pricing changes on Fireworks since Nov 2024, about one every 29 days on average. The sharper read is that Fireworks isn't competing on one headline price — it's tuning which models get cheap, best-effort serving almost model-by-model as new open-weight releases ship, turning Spot into a rolling discount shelf rather than a fixed plan. For a buyer, the cheapest way to run a given model can now change week to week, not just at renewal.
+Common questions
+Does this Spot discount also cover the Flex tier Fireworks launched this month?
+No — per Pulse's tracked history, Flex ([[fireworks/2026D338|launched Dec 4, 2026]]) is a separate discounted tier for slower, non-realtime jobs, while Spot targets bursty, retryable workloads; the two tiers don't stack and aren't interchangeable.
+Should we expect Fireworks to keep adding models to Spot?
+Pulse has tracked 8 changes to Fireworks's pricing in the last 90 days, so another expansion is plausible, but that's historical cadence, not a commitment — check Fireworks's pricing page before planning a workload around a model that isn't on Spot yet.
+Do GLM 5.3 Flash and Kimi K3.1 Pro cost the same once they're on Spot?
+No — Spot's discount is proportional to each model's own Standard rate, so the two land at different dollar prices even under the same discount; check each model's Standard per-token rate on Fireworks's pricing page to size it for your workload.
+Sources
+Pulse: Fireworks pricing changes, Dec 11, 2026pricingsaas.com/companies/fireworks/diffs/2026D345
+Fireworks pricing pagefireworks.ai/pricing
+Keep exploring
+All changes from FireworksAll pricing news
+C
+Canva
+Canva switched its Pro and Business buttons to 'Start a free trial'
+P
+Pika
+Pika added its Team plans to the pricing comparison table
+K
+Krea
+Krea quantified its welcome discount banner for new users

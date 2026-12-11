@@ -1,0 +1,43 @@
+Skip to content
+Sign in
+⌘K
+Sign inGet started
+Back
+Pricing briefing
+I
+Intercom
+A/B TEST
+Intercom ran a live pricing test on its startup discount
+By Rob Litterst, Co-founder, PricingSaaS
+Published Dec 11, 2026
+Intercom is running a live pricing test on its Early Stage startup discount.
+See before and after
+Enlarge
+Intercom’s pricing page · Change detected Dec 11, 2026
+What changed
+The version of Intercom's pricing page Pulse saved on Dec 11, 2026 shows its Early Stage startup discount banner at 93% off, down from the 96% off banner on the version Pulse saved before it, per Intercom's pricing page. Re-fetching Intercom's live pricing page on Dec 11, 2026 turned up a front-end experiment marker, team-self-serve-es-v3-pricing-model, with the page serving the Essential plan's startup example at $30/mo on some visits and $65/mo on others that same day -- 93% off and 96% off are different arms of one running test, not a sequential discount cut.
+Why it matters
+For product leaders, this is a reminder that a single saved page can land on either arm of a live test: Intercom's Early Stage banner read 96% off on the version Pulse saved before this one and 93% off on the version Pulse saved on Dec 11, 2026, but the front-end experiment marker team-self-serve-es-v3-pricing-model, found on Intercom's page right after detection, shows both numbers are being served from the same page at once, not a committed change. Before quoting a competitor's discount or price move publicly, recheck the live page to rule out a test -- Intercom's own history on its pricing page shows why: after the banner rose from 90% to 93% off on Jun 8, 2026, Pulse logged it moving between 93% and 96% off on Nov 24, 2026, Dec 3, 2026 and again now, which is a lot of 'discount changes' for one promo if it's really just test-arm noise. Pulse tracked 261 of 4,858 pricing changes across the companies it tracks as discount changes in the last 180 days (5.4%) -- some unknown share of that total is probably this same phenomenon: a live pricing test being read as a discrete discount change.
+In context
+Pulse has tracked 23 real pricing changes from Intercom since Nov 14, 2023, averaging a change every 49 days, and this change lands 8 days after a Dec 3, 2026 change that itself read as a 96%-to-93% discount cut -- the same move this diff appears to repeat. Intercom's own discount-changes pattern shows its Early Stage banner moving from 90% to 93% off on Jun 8, 2026, from 93% to 96% off on Nov 24, 2026, and now back to 93% off here. The Nov 24 and Dec 3 moves and this one line up with the live experiment marker on Intercom's page rather than separate pricing decisions. Pulse tracked 261 of 4,858 pricing changes across the companies it tracks as discount changes in the last 180 days (5.4%). The sharper read: what Pulse's diff engine logs as a sequence of Intercom discount changes may really be one standing test (team-self-serve-es-v3-pricing-model) whose arm differs by save day -- worth discounting this history when judging how often Intercom actually revisits this offer.
+Common questions
+How can I tell if a competitor's banner like this is a test rather than a real move?
+Reload the page a few times from different sessions (incognito windows, different networks) in a short window; seeing more than one price or percentage for the same plan is the signature of a live front-end experiment, not a committed change.
+Is Intercom deliberately raising prices on startups?
+Not provably -- the live experiment marker means Pulse can't tell whether this is a real decision or a test cell; Intercom hasn't published which arm is the lasting price, so treat it as unresolved rather than a confirmed increase.
+What should sales or BD teams watching Intercom take from this?
+Not much yet -- until the test resolves to one arm consistently across saved pages, there's no stable number to cite in competitive positioning; revisit once Pulse's saved pages agree on a single discount for a few weeks running.
+Sources
+Pulse: Intercom pricing changes, Dec 11, 2026pricingsaas.com/companies/intercom/diffs/2026D345
+Intercom pricing pageintercom.com/pricing
+Keep exploring
+All changes from IntercomAll pricing news
+D
+Descript
+Descript ended its Cyber Monday bonus AI credit deal
+M
+Modal
+Modal added Qwen4 35B A3B to its model API
+D
+Databricks
+Databricks launched CustomerLake, a new customer data platform category
