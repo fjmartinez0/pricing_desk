@@ -1,0 +1,45 @@
+Skip to content
+Sign in
+⌘K
+Sign inGet started
+Back
+Pricing briefing
+K
+Krea
+PACKAGING CHANGE
+Krea uncapped concurrency and swapped in Seedance access
+By Rob Litterst, Co-founder, PricingSaaS
+Published Dec 12, 2026
+Krea made concurrency unlimited on its higher-tier plans.
+See before and after
+Enlarge
+Krea’s pricing page · Change detected Dec 12, 2026
+UNLIMITED CONCURRENCY·first seen Jun 22, 2026
+What changed
+Krea's Pro and Max plans moved from “Expanded concurrency and queueing” to “Unlimited concurrency” for running generations, while Free and Basic plans continue to show “Limited concurrency.” Krea's pricing page also rewrote the included-feature rows for every plan: the earlier list of Krea 3, Agent, Nodes, App Builder, image upscaling and LoRA access was replaced with rows for Seedance access, compute pack discounts, model training and access-level tiers.
+Why it matters
+Dropping the concurrency cap on Pro and Max removes a throttle that pushed heavy users toward a plan upgrade just to run batch generation work — a lever product teams often hold in reserve as a later monetization step, not something typically given away. Pairing it with a full rewrite of the included-feature rows, swapping named model and tool rows for broader Seedance access and compute-pack discounts, suggests Krea is simplifying its plan page around a smaller set of entitlements rather than a long checklist — worth copying if your own plan page has grown hard to scan.
+Watch whether the unlimited-concurrency language survives past this one refresh: Pulse has tracked 25 real pricing changes to Krea since tracking began on Jun 15, 2026, including a capacity cut on Basic on Nov 23, 2026, so a generous grant on the top plans can still sit beside tightening lower down.
+In context
+Pulse logged this Krea update three days after the previous pricing-page change, a Nano Banana 3 and Kling Image 4.0 access grant on Dec 9, 2026 [[krea/2026D343]], continuing a cadence tracked since Jun 15, 2026: 17 changes in the last 90 days, roughly one every 7 days. Per Pulse's tracked history, Krea has loosened limits before: a rewrite of per-plan model allowance examples on Oct 19, 2026 [[krea/2026D292]] and a roughly quadrupled MiniMax H3 Max video quota on Sep 2, 2026 [[krea/2026D245]], continuing a pattern, not starting one. Pulse tracked 296 of 4,865 pricing changes (6.1%) at 237 companies as limit increases in the last 180 days, most often at companies like Framer Framer and Synthesia Synthesia — real but a minority pattern. The sharper read: Krea loosened a usage throttle on Pro and Max the same stretch Pulse recorded a near-halving of Basic's Seedance video allotment, to 16, on Nov 23, 2026 [[krea/2026D327]], widening the gap between entry and top-tier buyers rather than moving list prices.
+Common questions
+What would this cost a team running many concurrent jobs on Pro?
+Nothing extra for concurrency itself, since it's no longer metered — the real cost driver becomes compute-pack spend: multiply your typical concurrent job count by cost per job against Krea's 2K–500K top-up slider, priced on its pricing page since Dec 2, 2026.
+Is this part of a broader pattern at Krea or a one-off?
+Part of a pattern — but Pulse's record only shows the plan-page wording, not whether concurrency was ever backend-constrained, so there's no way to tell from this change alone whether it reflects more capacity or just a packaging choice; the next few updates should show which.
+Should we size our own concurrency limits around a similar unlimited-on-top-tier approach?
+Only if usage data shows top-tier customers are actually queue-constrained — Krea paired this grant with real tightening elsewhere, cutting Basic's Seedance allotment sharply on Nov 23, 2026, so generosity at the top can fund restriction at the bottom rather than reflect lower costs overall.
+Sources
+Pulse: Krea pricing changes, Dec 12, 2026pricingsaas.com/companies/krea/diffs/2026D346
+Krea pricing pagekrea.ai/pricing
+Keep exploring
+All changes from KreaAll pricing news
+L
+Linear
+Linear moved its Cloud coding agent and Automations to usage-based billing
+S
+Shopify
+Shopify raised Balance earnings rate across its plans
+L
+Loom
+Loom added billing and licensing support to its free Starter plan

@@ -1,0 +1,49 @@
+Skip to content
+Sign in
+⌘K
+Sign inGet started
+Back
+Pricing briefing
+C
+Cerebras
+PACKAGING CHANGE
+Cerebras added a new model to its Developer tier rate table
+By Rob Litterst, Co-founder, PricingSaaS
+Published Dec 12, 2026
+Cerebras added a new per-token model called Inkling 2 Small to its API.
+See before and after
+Enlarge
+Cerebras’ pricing page · Change detected Dec 12, 2026
+INKLING 2 SMALL·first seen Dec 12, 2026
+What changed
+Cerebras added Inkling 2 Small, built by Thinking Machines Lab, as a new row in its Developer tier per-token pricing table on Dec 12, 2026, per its pricing page: $0.19 per million input tokens, $1.50 per million output tokens, and roughly 2,000 tokens per second. The listing flags the model as available for evaluation only until Jan 13, 2027, per the same page, alongside Cerebras's existing per-model pricing rows.
+Why it matters
+Pricing a brand-new model below Cerebras's cheapest existing row — $0.19 per million input tokens for Inkling 2 Small versus $0.35 for GPT OSS 120B, both on Cerebras's pricing page as of Dec 12, 2026 — while flagging it eval-only until Jan 13, 2027, reads as demand-testing: get usage data from price-sensitive buyers during a time-boxed window, then decide standard pricing once that eval period ends, rather than committing margin on a brand-new model from day one.
+For a product leader watching per-token inference costs, the open question is what happens after Jan 13, 2027: whether Inkling 2 Small's rate holds, rises to match Cerebras's other rows, or the model disappears the way Cerebras pulled its Code coding plans in its Aug 24, 2026 cleanup. Watch whether Cerebras converts this eval listing to a standard row, since that is the more durable signal than the launch price itself.
+In context
+Pulse tracked just 1 pricing-page change for Cerebras in the last 90 days, this one, and 7 in the last 365, since tracking began on Jul 13, 2026, with an average gap near 25 days between moves. Pulse recorded its previous change 91 days before this one: a retirement of the old plan-card layout for the same per-model rate table Inkling 2 Small now joins [[cerebras/2026D255]], a table first revealed on Jul 24, 2026 [[cerebras/2026D205]]. Credits-and-usage billing like this per-token table is a real pattern elsewhere: Pulse tracked 611 of 4,865 pricing changes (12.6%) across 345 companies moving to it in the last 180 days, led by Pika, which logged 15 such moves in that window Pika. The sharper read: an eval-only listing that expires Jan 13, 2027 reads as Cerebras hedging on a brand-new model's economics, not a promise to keep it priced below its other rows long-term.
+Common questions
+Why is Inkling 2 Small marked eval-only instead of permanent?
+Cerebras time-boxed the listing with a Jan 13, 2027 cutoff, per its pricing page, which typically signals the company is still validating demand or GPU capacity before committing to a standing rate — expect either a reprice or a quiet removal once that window closes, as happened when Cerebras pulled its Code coding plans on Aug 24, 2026.
+What would switching a workload to Inkling 2 Small cost at scale?
+Multiply your expected monthly input and output token volumes by $0.19 and $1.50 per million respectively, per Cerebras's pricing page on Dec 12, 2026 — there's no minimum commitment mentioned, but the eval-only flag means that rate isn't guaranteed to hold past Jan 13, 2027.
+Is Cerebras's per-token pricing cheap compared with the broader shift toward usage billing?
+The record doesn't say. Pulse's pattern lens shows plenty of companies have moved to usage-based billing recently, but it tracks who adopted the pattern, not how their per-token rates compare — check specific peers' rate cards directly before concluding Cerebras is cheap or expensive here.
+What people are saying
+@marcel_butuceaX
+“inkling 2 small costs less to prompt on cerebras, more to generate: $0.19/M input, $1.50/M output. the bet is that up to 2,000 tokens/sec makes the pricier output worth it for agent loops.”
+View original
+Sources
+Pulse: Cerebras pricing changes, Dec 12, 2026pricingsaas.com/companies/cerebras/diffs/2026D346
+Cerebras pricing pagecerebras.ai/pricing
+Keep exploring
+All changes from CerebrasAll pricing news
+O
+Otter
+Otter removed its Cyber Monday discount banner
+D
+Databricks
+Databricks launched CustomerLake, a new customer data platform category
+M
+Modal
+Modal added Qwen4 35B A3B to its model API
