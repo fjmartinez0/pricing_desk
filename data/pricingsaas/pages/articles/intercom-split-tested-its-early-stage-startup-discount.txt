@@ -1,0 +1,43 @@
+Skip to content
+Sign in
+⌘K
+Sign inGet started
+Back
+Pricing briefing
+I
+Intercom
+A/B TEST
+Intercom split-tested its Early Stage startup discount
+By Rob Litterst, Co-founder, PricingSaaS
+Published Dec 13, 2026
+Intercom's Early Stage startup discount varies by test arm, currently 96% off.
+See before and after
+Enlarge
+Intercom’s pricing page · Change detected Dec 13, 2026
+What changed
+Intercom's pricing page now shows its Early Stage startup discount at 96% off, according to the page as of Dec 13, 2026. Two days earlier, on Dec 11, 2026, the same banner showed the discount at 93% off, per Pulse's record.
+A direct fetch of Intercom's pricing page on Dec 13, 2026 turned up client-side experiment markers in the page code, including one labeled 'team-self-serve-es-v3-pricing-model,' present on every fetch — evidence that the 93%/96% swing is one arm of a live price test, not a straight repricing.
+Why it matters
+For a product leader eyeing Intercom's startup pricing as a comp, the swing is noise: Intercom is testing different discount depths against each other, not settling on a new startup rate. Which number a visitor sees depends on which arm of the test they land in, so a single snapshot, 96% off on Dec 13, 2026 or 93% off on Dec 11, 2026, can't be read as Intercom's new published rate.
+Watch what Intercom ships once the test ends, not the swings while it runs. And if you run pricing tests of your own, client-side experiment tools leave visible markers in page code, which is how this one was caught.
+In context
+Pulse has tracked 24 real pricing changes at Intercom since Nov 2023, including 12 in the last 90 days — a far faster clip than its 47-day average gap — and four changes have swung the Early Stage discount alone: 90% to 93% off on Jun 8, 2026 [[intercom/2026W24]], 93% to 96% off on Nov 24, 2026 [[intercom/2026D328]], back to 93% off on Dec 11, 2026 [[intercom/2026D345]], and now to 96% off again as of Dec 13, 2026. Pulse tracked 264 discount changes across 150 companies in the last 180 days — 5.4% of the 4,872 changes it tracked in that window, 4 of them at Intercom. The sharper read: Intercom isn't deciding how generous to be with early-stage startups, it's running a live price test on them, and Pulse's daily snapshot is catching whichever arm happens to be live that day.
+Common questions
+Should we treat 96% off as Intercom's real Early Stage rate going forward?
+No — both 93% off (per the page on Dec 11, 2026) and 96% off (per the page on Dec 13, 2026) are test arms; check back in a few weeks once the page holds one number steady before using either as a benchmark.
+What should we watch for once Intercom's test ends?
+Whether the Early Stage cost-estimate example settles on one number instead of swinging between the two shown so far — and whether Intercom keeps testing discount depth elsewhere, like its Pro add-on or Fin Voice AI pricing, rather than just this one program.
+Sources
+Pulse: Intercom pricing changes, Dec 13, 2026pricingsaas.com/companies/intercom/diffs/2026D347
+Intercom pricing pageintercom.com/pricing
+Keep exploring
+All changes from IntercomAll pricing news
+O
+OpenAI
+OpenAI removed ChatGPT Work from its comparison table
+O
+Openart
+Openart discounted HappyWan generations on Wonder and Pro
+C
+Coderabbit
+CodeRabbit moved linked-repo limits to a per-review allowance

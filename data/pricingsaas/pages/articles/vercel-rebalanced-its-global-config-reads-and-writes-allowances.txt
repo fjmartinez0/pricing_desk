@@ -1,0 +1,43 @@
+Skip to content
+Sign in
+⌘K
+Sign inGet started
+Back
+Pricing briefing
+V
+Vercel
+PACKAGING CHANGE
+Vercel rebalanced its Global Config Reads and Writes allowances
+By Rob Litterst, Co-founder, PricingSaaS
+Published Dec 13, 2026
+Vercel halved its included Global Config Reads allowance to 50K per month.
+See before and after
+Enlarge
+Vercel’s pricing page · Change detected Dec 13, 2026
+What changed
+Vercel cut the included Global Config Reads allowance from 100K to 50K per month, according to its pricing page as of Dec 13, 2026. The included Global Config Writes allowance rose from 100 to 250 writes per month over the same change, per the same page as of Dec 13, 2026.
+Overage pricing for both metrics was unchanged: $3 per 1M reads and $1 per 100 writes, per Vercel's pricing page as of Dec 13, 2026.
+Why it matters
+For teams that lean on Vercel's Global Config for feature flags or app settings, the Reads cut matters more than the Writes increase: most apps read configuration far more often than they write it, so halving the free reads allowance from 100K to 50K per month, per Vercel's pricing page as of Dec 13, 2026, pushes typical workloads into the $3-per-1M-reads overage rate (also per that page) sooner, even as the Writes allowance gets a bigger cushion, 250 a month instead of 100, before the $1-per-100-writes overage applies.
+It's a metric-level tweak, not a plan reshuffle, which is the more common move lately as usage-based products refine individual limits rather than headline prices. Watch whether your own Global Config read volume is closer to the old 100K ceiling or the new 50K one before you budget for overage.
+In context
+Pulse has tracked 12 Vercel pricing-page changes in the last 90 days, a cadence of about one every 11 days, including a $200/month Priority Projects add-on nine days before this one [[vercel/2026D338]] and a 12.5% cut to Blob overage rates on Nov 18, 2026 [[vercel/2026D322]]. Pulse tracked 244 limit cuts across 197 companies in the last 180 days — about 5% of the 4,872 pricing changes it tracked in that window — so Vercel [[vercel]] is tightening a widely-used lever, not an unusual one. The sharper read: Vercel tightened the meter most apps lean on hardest, reads, while loosening the one they touch far less often, writes — the kind of meter-tuning a usage-based platform does instead of touching headline seat prices. For a product leader watching Vercel as a pricing comp, the signal here is less about a price increase and more about Vercel still tuning where its usage meters should sit.
+Common questions
+Is this an isolated tweak or part of a broader pattern at Vercel?
+Part of a broader pattern: beyond this change, Vercel also cut Firewall limits on Oct 26, 2026 and launched usage-based Daemons billing on Oct 16, 2026, per Pulse's record of its pricing-page history — so expect more granular usage-metric adjustments like this one rather than a single headline price move.
+What should I watch for next from Vercel?
+Whether the next change touches a metric closer to what a typical app actually uses — Edge Requests or Function Duration, say — rather than a lightly-used one like Global Config; that would signal Vercel testing willingness-to-pay rather than tidying a rarely-hit limit.
+Sources
+Pulse: Vercel pricing changes, Dec 13, 2026pricingsaas.com/companies/vercel/diffs/2026D347
+Vercel pricing pagevercel.com/pricing
+Keep exploring
+All changes from VercelAll pricing news
+C
+Coreweave
+CoreWeave revealed Spot prices for its newest GPU instances
+K
+Krea
+Krea uncapped concurrency and swapped in Seedance access
+M
+Mistral
+Mistral removed its Pro student discount

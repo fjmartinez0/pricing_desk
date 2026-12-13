@@ -117177,7 +117177,7 @@
    "first_seen_run": "2026-12-10T07",
    "status": "decided",
    "attempts": 0,
-   "waits": 2,
+   "waits": 3,
    "company": "shopify",
    "decision": {
     "kind": "price_increase",
@@ -117461,7 +117461,7 @@
    "first_seen_run": "2026-12-11T07",
    "status": "decided",
    "attempts": 0,
-   "waits": 2,
+   "waits": 3,
    "company": "intercom",
    "decision": {
     "kind": "price_increase",
@@ -117708,6 +117708,173 @@
    },
    "outcome": "added krea-2026w51",
    "decided_run": "2026-12-12T12"
+  },
+  {
+   "report_id": "intercom:2026-W51#2",
+   "ps_slug": "intercom",
+   "week": "2026-W51",
+   "change_date": "2026-12-13",
+   "urls": [
+    "https://pricingsaas.com/companies/intercom/diffs/2026D347"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/intercom__2026D347.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/intercom-split-tested-its-early-stage-startup-discount.txt"
+   ],
+   "title": "Intercom boosts startup discount to 96%, Essential plan drops to $30/mo — Dec 13, 2026 · PricingSaaS Pulse",
+   "first_seen_run": "2026-12-13T07",
+   "status": "decided",
+   "attempts": 0,
+   "waits": 1,
+   "company": "intercom",
+   "decision": {
+    "kind": "price_cut",
+    "why": "Early Stage startup discount shown at 96% off again (from 93%), Essential example price $65/mo → $30/mo; page carries an experiment marker, so likely a test arm.",
+    "detail": "card",
+    "record": {
+     "group": "down",
+     "delta": "93% → 96% off",
+     "short": "Intercom’s Early Stage startup discount reads 96% off instead of 93%, and the Essential example price drops from $65/mo to $30/mo, probably one arm of a live test.",
+     "pattern": "Price cut",
+     "seg": "B2B",
+     "ai": false,
+     "planLevel": "entry",
+     "reach": 1,
+     "plan": "Essential (Early Stage startup program)",
+     "deltaSub": "startup discount depth",
+     "headline": "Intercom’s pricing page now shows its Early Stage startup discount at 96% off instead of 93%, which brings the Essential example cost from $65/mo to $30/mo, in what looks like a split test.",
+     "rows": [
+      [
+       "Early Stage startup discount",
+       "93% off",
+       "96% off"
+      ],
+      [
+       "Essential example price under the program",
+       "$65/mo",
+       "$30/mo"
+      ]
+     ],
+     "who": "Startups applying to the Early Stage program; depends on which test arm a visitor sees.",
+     "stated": null,
+     "statedUrl": null,
+     "read": "The discount has flipped between 93% and 96% several times in recent weeks, which points to Intercom testing discount depth rather than settling on a new rate. Treat 96% as one arm, not a decided price.",
+     "caveat": "Likely an A/B test: experiment markers were reported in the page code and the discount has swung back and forth since Nov 2026. List prices ($29 Essential) are unchanged.",
+     "model": "Seat",
+     "modelBefore": "Seat",
+     "modelAfter": "Seat",
+     "appliesTo": "new",
+     "magnitude": {
+      "low": -54,
+      "high": -54,
+      "basis": "unit price"
+     }
+    },
+    "promo": null
+   },
+   "outcome": null,
+   "decided_run": "2026-12-13T07"
+  },
+  {
+   "report_id": "modal:2026-W51#2",
+   "ps_slug": "modal",
+   "week": "2026-W51",
+   "change_date": "2026-12-13",
+   "urls": [
+    "https://pricingsaas.com/companies/modal/diffs/2026D347"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/modal__2026D347.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/modal-clarified-how-it-bills-sandbox-compute.txt"
+   ],
+   "title": "Modal: Sandbox pricing reframed as active billing; removed 3x non-preemptible note; added equivalent fixed-billing… — Dec 13, 2026 · PricingSaaS Pulse",
+   "first_seen_run": "2026-12-13T07",
+   "status": "done",
+   "attempts": 0,
+   "waits": 0,
+   "company": "modal",
+   "decision": {
+    "kind": "wording",
+    "why": "Sandbox billing copy reframed (3x non-preemptible note removed, fixed-billing equivalents shown) with list rates unchanged.",
+    "detail": "line",
+    "record": null,
+    "promo": null
+   },
+   "outcome": "dropped (wording)",
+   "decided_run": "2026-12-13T07"
+  },
+  {
+   "report_id": "replit:2026-W51",
+   "ps_slug": "replit",
+   "week": "2026-W51",
+   "change_date": "2026-12-13",
+   "urls": [
+    "https://pricingsaas.com/companies/replit/diffs/2026D347"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/replit__2026D347.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/replit-added-bring-your-own-cloud-to-its-enterprise-plan.txt"
+   ],
+   "title": "Replit Enterprise adds Bring Your Own Cloud option to its feature list — Dec 13, 2026 · PricingSaaS Pulse",
+   "first_seen_run": "2026-12-13T07",
+   "status": "done",
+   "attempts": 0,
+   "waits": 0,
+   "company": "replit",
+   "decision": {
+    "kind": "new_feature",
+    "why": "A Bring Your Own Cloud bullet was added to the custom-quote Enterprise feature list; no price or allowance changed.",
+    "detail": "line",
+    "record": null,
+    "promo": null
+   },
+   "outcome": "dropped (new_feature)",
+   "decided_run": "2026-12-13T07"
+  },
+  {
+   "report_id": "vercel:2026-W51",
+   "ps_slug": "vercel",
+   "week": "2026-W51",
+   "change_date": "2026-12-13",
+   "urls": [
+    "https://pricingsaas.com/companies/vercel/diffs/2026D347"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/vercel__2026D347.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/vercel-rebalanced-its-global-config-reads-and-writes-allowances.txt"
+   ],
+   "title": "Vercel halves Global Config Reads allowance to 50K, triples Writes to 250 — Dec 13, 2026 · PricingSaaS Pulse",
+   "first_seen_run": "2026-12-13T07",
+   "status": "done",
+   "attempts": 0,
+   "waits": 0,
+   "company": "vercel",
+   "decision": {
+    "kind": "limit_change",
+    "why": "Global Config Reads included allowance cut from 100K to 50K per month while Writes rose from 100 to 250; overage rates unchanged.",
+    "detail": "line",
+    "record": {
+     "group": "pack",
+     "delta": "−50%",
+     "short": "Global Config Reads included allowance halves (100K → 50K per month) while Writes rise from 100 to 250 per month.",
+     "pattern": "Limits tighten",
+     "seg": "B2B",
+     "ai": false,
+     "planLevel": "all",
+     "reach": 1
+    },
+    "promo": null
+   },
+   "outcome": "corroborates vercel-2026w51",
+   "decided_run": "2026-12-13T07"
   }
  ]
 }

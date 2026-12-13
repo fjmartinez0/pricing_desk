@@ -1,0 +1,19 @@
+{"type": "changes", "run": "2026-12-13T07", "items": [
+{"diff_id": "aihr-2026-12-13T07", "kind": "noise", "why": "Only a rotating review counter changed (12,516 → 12,517).", "detail": "line", "record": null, "promo": null},
+{"diff_id": "n8n-2026-12-13T07", "kind": "noise", "why": "Only the community edition counter changed (213,819 → 213,948).", "detail": "line", "record": null, "promo": null},
+{"diff_id": "kinsta-2026-12-13T07", "kind": "noise", "why": "Only the rotating customer testimonials changed; no prices or plan details.", "detail": "line", "record": null, "promo": null},
+{"diff_id": "airwallex-2026-12-13T07", "kind": "noise", "why": "Indicative Yield rates drift daily (3.54% → 3.61% etc., as-of date moved one day); variable market return, not a pricing change.", "detail": "line", "record": null, "promo": null},
+{"diff_id": "buffer-2026-12-13T07", "kind": "wording", "why": "Pricing page headline and subheading copy changed; no price, plan or limit changed.", "detail": "line", "record": null, "promo": null},
+{"diff_id": "vercel-2026-12-13T07", "kind": "limit_change", "why": "Global Config Reads included 100K → 50K per month while Writes included 100 → 250 per month; overage prices unchanged.", "detail": "line",
+ "record": {"group": "pack", "delta": "50K reads / 250 writes", "short": "Vercel Global Config included reads fall from 100K to 50K a month, while included writes rise from 100 to 250 a month.", "pattern": "Limits tighten", "seg": "B2B", "ai": false, "planLevel": "all", "reach": 2},
+ "promo": null},
+{"diff_id": "bird-2026-12-13T07", "kind": "metering", "why": "Competitive Insights moved from a custom agreement/custom quote to usage billing per watched brand and request; no rates shown yet.", "detail": "line",
+ "record": {"group": "pack", "delta": "Custom → Usage", "short": "Competitive Insights moves from a custom quote to usage rates billed per watched brand and request.", "pattern": "New billing units", "seg": "B2B", "ai": false, "planLevel": "add-on", "reach": 1},
+ "promo": null},
+{"diff_id": "salesmotion-2026-12-13T07", "kind": "feature_move", "why": "API and MCP access, previously Enterprise only, is now also included in the Life Sciences package.", "detail": "line",
+ "record": {"group": "down", "delta": "API/MCP wider", "short": "API and MCP access, previously included in Enterprise only, is now also included in the Life Sciences package.", "pattern": "Bundling", "seg": "B2B", "ai": true, "planLevel": "enterprise", "reach": 1},
+ "promo": null},
+{"diff_id": "pdq-2026-12-13T07", "kind": "limit_change", "why": "Discount banner listing 500+ devices was replaced by a volume discounts section starting at 250 devices; the threshold appears lower, but there is no list price change.", "detail": "line",
+ "record": {"group": "down", "delta": "500+ → 250 devices", "short": "The volume discount mention moves from a 500+ devices chip to a section saying volume and multi-year pricing starts at 250 devices.", "pattern": "Limits loosen", "seg": "B2B", "ai": false, "planLevel": "all", "reach": 1},
+ "promo": null}
+]}

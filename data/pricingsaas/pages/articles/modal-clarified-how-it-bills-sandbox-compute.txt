@@ -1,0 +1,43 @@
+Skip to content
+Sign in
+⌘K
+Sign inGet started
+Back
+Pricing briefing
+M
+Modal
+POSITIONING
+Modal clarified how it bills Sandbox compute
+By Rob Litterst, Co-founder, PricingSaaS
+Published Dec 13, 2026
+Modal now shows the fixed-billing rate equivalent for its non-preemptible Sandbox pricing.
+See before and after
+Enlarge
+Modal’s pricing page · Change detected Dec 13, 2026
+What changed
+Modal reframed how it explains Sandbox compute billing on its pricing page, according to the page as of Dec 13, 2026. The intro copy that said Sandboxes are billed at non-preemptible rates of '3x list price' is gone, replaced with language about active billing on CPU and memory, per Modal's pricing page as of Dec 13, 2026.
+The page's list rates are unchanged, but it now also shows each rate's fixed-billing equivalent: $0.00001389 per core per second for CPU and $0.000005 per GiB per second for memory, per the same page as of Dec 13, 2026. It also now states that a default-sized Sandbox costs $0.0207 per hour, per Modal's pricing page as of Dec 13, 2026.
+Why it matters
+This isn't a price change — Modal says its list rates are unchanged — but it is a packaging-language shift: showing the fixed-billing equivalent next to the per-second active-billing rate gives buyers coming from reserved-capacity clouds a number they can compare against a flat hourly commitment, without Modal having to actually launch a reserved SKU.
+Dropping the '3x non-preemptible' framing that sat on Modal's pricing page until Dec 13, 2026 also softens a number that read like a penalty; stating the default Sandbox's hourly cost directly, per Modal's pricing page, reads like a product spec, not a markup. Watch whether Modal follows this kind of relabeling with an actual fixed-billing or reserved-capacity plan for Sandboxes, the way it already reveals per-token pricing for some of its model APIs.
+In context
+Pulse has tracked 29 real pricing changes at Modal since Jan 2024, including 10 in the last 90 days; the last, a new model added at $0.06/1M input and $0.36/1M output tokens, landed 5 days earlier on Dec 8, 2026, per Pulse's record [[modal/2026D342]]. Per Pulse's record, relabeling how it explains a price, rather than changing the price itself, is a repeat move for Modal: it renamed 'free credits' to 'free compute' and added an included-token-usage row on Sep 12, 2026 [[modal/2026D255]], and relabeled 'Crons and web endpoints' as 'Scheduled and Web Functions' on May 18, 2026 without touching the underlying limits [[modal/2026W21]]. Pulse tracked 390 positioning changes across 324 companies in the last 180 days — 8% of the 4,872 changes it tracked in that window — led by OpenAI [[openai]] at 17 mentions, far ahead of the next-most-frequent movers. The sharper read: infrastructure vendors billing by the second increasingly feel pressure to translate that into numbers a reserved-capacity buyer recognizes, and Modal's new 'fixed billing equivalent' line is that translation, not a price move.
+Common questions
+Did Modal actually raise or lower Sandbox prices?
+No — Modal says its sticker prices for Sandbox compute haven't moved; what's different is the explanation, which now pairs each per-second rate with a flat comparison figure instead of the old multiplier note.
+What kind of pricing changes does Modal make most often?
+Per Pulse's data, Modal's two most common move types since Jan 2024 are feature additions (18 of its tracked events) and price cuts (15) — a pure relabeling like this one is a smaller share of its history than either.
+Sources
+Pulse: Modal pricing changes, Dec 13, 2026pricingsaas.com/companies/modal/diffs/2026D347
+Modal pricing pagemodal.com/pricing
+Keep exploring
+All changes from ModalAll pricing news
+B
+Baseten
+Baseten added RTX-PRO-6000 GPUs and boosted B200 memory
+R
+Runway
+Runway added HappyWan to its video model lineup
+K
+Krea
+Krea quantified its welcome discount banner for new users
