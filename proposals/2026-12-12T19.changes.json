@@ -1,0 +1,113 @@
+{
+ "type": "changes",
+ "run": "2026-12-12T19",
+ "items": [
+  {
+   "diff_id": "asana-2026-12-12T19",
+   "kind": "noise",
+   "why": "The $5.99 per user on-demand line was on the page in every earlier snapshot; the 12-10 capture simply missed it, so this is a capture glitch, not a change.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "diff_id": "crystal-2026-12-12T19",
+   "kind": "wording",
+   "why": "Only the taglines under the Personality, Growth and Chemistry product names were reworded; no price, limit or feature placement changed.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "diff_id": "runpod-2026-12-12T19",
+   "kind": "noise",
+   "why": "Only the \"Updated\" date on the GPU pricing table changed (December 3 → December 11); no price lines differ in this diff.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "diff_id": "shopify-2026-12-12T19",
+   "kind": "limit_change",
+   "why": "The built-in AI allowance \"Millions of tokens\" was replaced by the unquantified \"Generous AI usage\" in the plan cards and comparison table; the dual CA$ prices are a monthly/yearly toggle rendering and the Balance earnings-rate update is an interest rate, so both are ignored.",
+   "detail": "card",
+   "record": {
+    "group": "pack",
+    "delta": "Token count hidden",
+    "short": "The stated AI allowance \"Millions of tokens\" is now \"Generous AI usage\", with no number shown.",
+    "pattern": "Rename & reposition",
+    "seg": "Both",
+    "ai": true,
+    "planLevel": "all",
+    "reach": 3,
+    "plan": "All plans (built-in AI)",
+    "deltaSub": "AI allowance wording, all plans",
+    "headline": "Shopify stopped quoting its built-in AI allowance as \"Millions of tokens\" and now calls it \"Generous AI usage\".",
+    "rows": [
+      ["AI usage allowance", "Millions of tokens", "Generous AI usage"],
+      ["AI features list", "Website builder", "AI store builder"]
+    ],
+    "who": "All merchants on Basic, Grow, Advanced and Plus; unclear whether the real allowance changed.",
+    "stated": null,
+    "statedUrl": null,
+    "read": "Removing the only quantified AI allowance leaves Shopify free to change or cap AI usage later without a visible price-page change. This is an inference; the page does not say the allowance changed.",
+    "caveat": "Prices on the page are shown in CAD. The text may only be a copy change and no actual limit change is confirmed. The new text also adds \"Works with your favorite AI tools\".",
+    "model": "Flat",
+    "modelBefore": "Flat",
+    "modelAfter": "Flat",
+    "appliesTo": "unknown",
+    "magnitude": null
+   },
+   "promo": null
+  },
+  {
+   "diff_id": "bolt-2026-12-12T19",
+   "kind": "feature_move",
+   "why": "The page was redesigned with prices and limits unchanged, but \"SEO boosting\" no longer appears in the Pro plan feature list or the comparison table.",
+   "detail": "line",
+   "record": {
+    "group": "up",
+    "delta": "SEO boosting removed",
+    "short": "Pro no longer lists SEO boosting among its features after a pricing page redesign.",
+    "pattern": "Unbundling",
+    "seg": "Both",
+    "ai": false,
+    "planLevel": "mid",
+    "reach": 2
+   },
+   "promo": null
+  },
+  {
+   "diff_id": "builtwith-2026-12-12T19",
+   "kind": "support",
+   "why": "Plan prices and limits are unchanged; the only functional change is the support line, which went from \"Telephone and Email Support\" to email support only, plus copy rewrites and CAD rendering differences.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "diff_id": "veo3-ai-2026-12-12T19",
+   "kind": "wording",
+   "why": "Only one FAQ question was reworded to mention music, audio and images; no price or plan changed.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "diff_id": "landbot-2026-12-12T19",
+   "kind": "wording",
+   "why": "A new marketing FAQ entry (\"If my AI can build the bot, why pay for Landbot?\") was added; it has no price, limit or plan content.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "diff_id": "archbee-2026-12-12T19",
+   "kind": "support",
+   "why": "The \"< 12 hours\" response-time cell was removed from the support table; the added plan calculator repeats prices already on the page ($49, $199, $16 seat, $79 add-ons) and the rest is testimonials and a form.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  }
+ ]
+}
