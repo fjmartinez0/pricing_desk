@@ -1,0 +1,22 @@
+{"type": "changes", "run": "2026-12-13T19", "items": [
+{"diff_id": "intercom-2026-12-13T19", "kind": "price_increase", "why": "Intercom’s Early Stage startup discount shrank from 96% to 93% off, so the example Essential price for startups went from $30/mo to $65/mo (page showed two versions in this run; both carry the new 93% figure).", "detail": "card",
+ "record": {"group": "up", "delta": "96% → 93% off", "deltaSub": "Early Stage startup discount", "short": "Intercom’s Early Stage startup discount falls from 96% to 93% off, lifting the example Essential price from $30/mo to $65/mo.", "pattern": "Price increase", "seg": "B2B", "ai": false, "planLevel": "entry", "reach": 1,
+  "plan": "Early Stage program (Essential example)",
+  "headline": "Intercom cut the startup discount on its Early Stage program from 96% to 93%, and the page now shows $65/mo instead of $30/mo for the example Essential plan.",
+  "rows": [["Early Stage discount", "96%", "93%"], ["Essential example with Early Stage, per month", "$30", "$65"]],
+  "who": "Startups under $10M raised with 15 employees or fewer applying to Early Stage; list prices are unchanged.",
+  "stated": null, "statedUrl": null,
+  "read": "Startup pricing gets less generous while list prices stay put. The program’s headline 1 year of Fin free is still advertised.",
+  "caveat": "The page showed two versions in the same run (unstable capture). Both versions show the 93% and $65 figures, but treat this as not fully settled until a later run confirms it.",
+  "model": "Seat", "modelBefore": "Seat", "modelAfter": "Seat", "appliesTo": "new",
+  "magnitude": {"low": 117, "high": 117, "basis": "unit price"}},
+ "promo": null},
+{"diff_id": "replit-2026-12-13T19", "kind": "new_feature", "why": "A “Bring Your Own Cloud option” line was added to the Enterprise feature list; no price or existing plan content changed.", "detail": "card", "record": null, "promo": null},
+{"diff_id": "elevenlabs-2026-12-13T19", "kind": "noise", "why": "Only the countdown text on the “First month for $1” banner changed (“Ends December 15” → a live timer showing 00h 00m 00s); the offer itself is still displayed, so this is a rendering difference.", "detail": "card", "record": null, "promo": null},
+{"diff_id": "modal-2026-12-13T19", "kind": "wording", "why": "Sandbox section copy was reworded and equivalent fixed-billing comparison rates were added; the CPU ($0.00003942/core/sec) and memory ($0.00000667/GiB/sec) rates are unchanged.", "detail": "line", "record": null, "promo": null},
+{"diff_id": "simplepractice-2026-12-13T19", "kind": "promo", "why": "The “Get free credentialing when you sign up” banner with a “Claim this offer” button was removed from the pricing page.", "detail": "line", "record": null, "promo": {"kind": "ended", "text": "Free credentialing when you sign up for SimplePractice"}},
+{"diff_id": "builtwith-2026-12-13T19", "kind": "noise", "why": "Technology count ticked up (129,139 → 129,151) and the FAQ example dates rolled forward; no pricing change.", "detail": "line", "record": null, "promo": null},
+{"diff_id": "appfollow-2026-12-13T19", "kind": "noise", "why": "A stray “1” was appended at the bottom of the page; no pricing content changed.", "detail": "line", "record": null, "promo": null},
+{"diff_id": "elementor-2026-12-13T19", "kind": "wording", "why": "A multi-year plan selector label (1-year, 2-year, 3-year) appeared on the page; the multi-year SKUs already existed in the earlier snapshot and no number changed.", "detail": "card", "record": null, "promo": null},
+{"diff_id": "alpaca-2026-12-13T19", "kind": "noise", "why": "Only the relative “Updated 18 days ago” → “19 days ago” text changed.", "detail": "line", "record": null, "promo": null}
+]}
