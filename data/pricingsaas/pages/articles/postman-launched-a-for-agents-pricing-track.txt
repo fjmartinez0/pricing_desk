@@ -1,0 +1,48 @@
+Skip to content
+Sign in
+⌘K
+Sign inGet started
+Back
+Pricing briefing
+P
+Postman
+PACKAGING CHANGE
+Postman launched a For agents pricing track
+By Rob Litterst, Co-founder, PricingSaaS
+Published Dec 15, 2026
+Postman launched a For agents pricing track that bills mock servers and simulations by usage.
+See before and after
+Enlarge
+Postman’s pricing page · Change detected Dec 15, 2026
+FOR AGENTS·first seen Dec 15, 2026
+What changed
+Postman added a For agents track to its pricing page, billing two new features by usage instead of folding them into its existing per-seat plans. Pulse detected the change on Dec 15, 2026.
+The plan-comparison table now lists two new usage-metered line items under that track, both marked "New": Hosted mock servers at 0.0002 PCU per call and Deployed Simulations at 0.0005 PCU per call, per Postman's pricing page as of Dec 15, 2026.
+Why it matters
+This pushes Postman further along the seat-to-usage arc: agent workloads that spin up many short-lived mock servers or simulations get billed per call instead of being absorbed into a flat seat price. For a product leader shipping agent-facing APIs, that matters because spend now scales with how often an agent calls these two features, not with how many humans are on the plan — a team whose agents run heavy simulation workloads could see cost move from a predictable seat line to a variable usage line.
+Postman has used usage-metering for new capabilities before: Pulse recorded it unbundling cloud load testing into a $0.04/VuH usage-based add-on on Aug 29, 2026, and raising the Free plan's AI credits in its comparison table from 50 to 100 per month on Dec 1, 2026, to match the plan card. Watch whether Postman extends per-call PCU pricing to other agent features next, or keeps it limited to mock servers and simulations.
+Their rationale
+“Give your agent the context, simulation, verification and security it needs to ship working APIs. Pay only for what it uses in the cloud.”
+In context
+Pulse has recorded 14 real pricing changes for Postman since tracking began on Apr 1, 2024, averaging one every 69 days, and this move lands 14 days after it raised the Free plan's listed AI credits to 100 on Dec 1, 2026. Its only earlier pricing restructure in that record was the Jul 1, 2024 move that folded four Enterprise tiers into one $49-per-user plan, per Pulse's tracked history Enterprise consolidation. Restructures like this are common across the companies Pulse tracks: 552 changes at 459 companies in the last 180 days, 10.4% of the 5,302 changes tracked in that window, with Vercel (5), Lyzr (4) and Microsoft (4) restructuring most often. Postman's version is narrower than most peers' — rather than re-tiering its whole lineup, it adds a parallel, usage-metered track for agent workloads alongside its existing seat-based plans, extending the same metered-add-on pattern it used for cloud load testing in August.
+Common questions
+Does Pulse's record show how many calls a typical team would rack up?
+No — Pulse's record only shows the per-call rate itself; it doesn't show real-world usage volumes, so sizing an actual monthly bill means plugging in your own agent traffic rather than reading it off the comparison table.
+Why add a separate track instead of folding this into existing plans?
+Keeping it separate lets Postman meter agent-specific usage without re-pricing the per-seat plans most customers are already on — the four existing plans keep their listed prices, and only usage inside the new track is billed per call.
+Should we price our own agent features by usage this way?
+It's worth considering for features where usage is genuinely variable call-by-call — Postman confined usage pricing to two specific features here rather than restructuring its whole plan lineup, which keeps the change narrow and lets existing per-seat customers opt in only if their agents use these features.
+Sources
+Pulse: Postman pricing changes, Dec 15, 2026pricingsaas.com/companies/postman/diffs/2026D349
+Postman pricing pagepostman.com/pricing
+Keep exploring
+All changes from PostmanAll pricing news
+C
+Coderabbit
+CodeRabbit moved linked-repo limits to a per-review allowance
+D
+Deel
+Deel introduced a per-hire Talent recruiting plan
+S
+Synthesia
+Synthesia ended its Cyber Week discount on Pro yearly plans

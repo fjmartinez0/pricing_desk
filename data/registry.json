@@ -7130,7 +7130,8 @@
    "ps_slugs": [
     "zoom.rooms",
     "zoom.events",
-    "zoom.phone"
+    "zoom.phone",
+    "zoom"
    ]
   },
   "shopify": {
@@ -35505,7 +35506,7 @@
    "domains": [
     "cedreo.com"
    ],
-   "capture": "static",
+   "capture": "browser",
    "status": "active",
    "aiNative": null,
    "ownership": null,
@@ -35780,7 +35781,8 @@
    "notes": "reported by PricingSaaS",
    "ps_slugs": [
     "aws.mwaa",
-    "aws.polly"
+    "aws.polly",
+    "aws.lex"
    ]
   },
   "atlas-hxm": {
@@ -48263,10 +48265,14 @@
    "category": "Cybersecurity & Identity Management",
    "segment": "B2C",
    "watch": false,
-   "pricing_urls": [],
-   "domains": [],
+   "pricing_urls": [
+    "https://brave.com/search/api/"
+   ],
+   "domains": [
+    "brave.com"
+   ],
    "capture": "static",
-   "status": "needs_url",
+   "status": "candidate",
    "aiNative": null,
    "ownership": null,
    "hq": null,
@@ -48280,6 +48286,195 @@
    "notes": "reported by PricingSaaS",
    "ps_slugs": [
     "brave"
+   ]
+  },
+  "blaze": {
+   "name": "Blaze",
+   "tier": 3,
+   "category": "Marketing & Content",
+   "segment": "B2B",
+   "watch": false,
+   "pricing_urls": [],
+   "domains": [
+    "blaze.ai"
+   ],
+   "capture": "static",
+   "status": "needs_url",
+   "aiNative": null,
+   "ownership": null,
+   "hq": null,
+   "funding": null,
+   "employees": null,
+   "ignore_patterns": [],
+   "added": "2026-12-15",
+   "source": "agent 2026-12-15T07",
+   "source_url": "https://pricingsaas.com/companies/blaze/diffs/2026W51",
+   "url_attempts": 0,
+   "notes": "reported by PricingSaaS",
+   "ps_slugs": [
+    "blaze"
+   ]
+  },
+  "autodesk": {
+   "name": "Autodesk",
+   "tier": 3,
+   "category": "Software Development & Testing",
+   "segment": "Both",
+   "watch": false,
+   "pricing_urls": [],
+   "domains": [
+    "autodesk.ca"
+   ],
+   "capture": "static",
+   "status": "needs_url",
+   "aiNative": null,
+   "ownership": null,
+   "hq": null,
+   "funding": null,
+   "employees": null,
+   "ignore_patterns": [],
+   "added": "2026-12-15",
+   "source": "agent 2026-12-15T07",
+   "source_url": "https://pricingsaas.com/companies/autodesk/diffs/2026W51",
+   "url_attempts": 0,
+   "notes": "reported by PricingSaaS",
+   "ps_slugs": [
+    "autodesk"
+   ]
+  },
+  "asset-map": {
+   "name": "Asset-Map",
+   "tier": 3,
+   "category": "Finance & Accounting",
+   "segment": "B2B",
+   "watch": false,
+   "pricing_urls": [],
+   "domains": [
+    "asset-map.com"
+   ],
+   "capture": "static",
+   "status": "needs_url",
+   "aiNative": null,
+   "ownership": null,
+   "hq": null,
+   "funding": null,
+   "employees": null,
+   "ignore_patterns": [],
+   "added": "2026-12-15",
+   "source": "agent 2026-12-15T07",
+   "source_url": "https://pricingsaas.com/companies/assetmap/diffs/2026W51",
+   "url_attempts": 0,
+   "notes": "reported by PricingSaaS",
+   "ps_slugs": [
+    "assetmap"
+   ]
+  },
+  "akia": {
+   "name": "Akia",
+   "tier": 3,
+   "category": "Sales & Customer Relationship Management (CRM)",
+   "segment": "B2B",
+   "watch": false,
+   "pricing_urls": [],
+   "domains": [
+    "akia.com"
+   ],
+   "capture": "static",
+   "status": "needs_url",
+   "aiNative": null,
+   "ownership": null,
+   "hq": null,
+   "funding": null,
+   "employees": null,
+   "ignore_patterns": [],
+   "added": "2026-12-15",
+   "source": "agent 2026-12-15T07",
+   "source_url": "https://pricingsaas.com/companies/akia/diffs/2026W51",
+   "url_attempts": 0,
+   "notes": "reported by PricingSaaS",
+   "ps_slugs": [
+    "akia"
+   ]
+  },
+  "agora": {
+   "name": "Agora",
+   "tier": 3,
+   "category": "Cloud & DevOps",
+   "segment": "B2B",
+   "watch": false,
+   "pricing_urls": [],
+   "domains": [
+    "agora.io"
+   ],
+   "capture": "static",
+   "status": "needs_url",
+   "aiNative": null,
+   "ownership": null,
+   "hq": null,
+   "funding": null,
+   "employees": null,
+   "ignore_patterns": [],
+   "added": "2026-12-15",
+   "source": "agent 2026-12-15T07",
+   "source_url": "https://pricingsaas.com/companies/agora/diffs/2026W51",
+   "url_attempts": 0,
+   "notes": "reported by PricingSaaS",
+   "ps_slugs": [
+    "agora"
+   ]
+  },
+  "adit": {
+   "name": "Adit",
+   "tier": 3,
+   "category": "Business Operations",
+   "segment": "B2B",
+   "watch": false,
+   "pricing_urls": [],
+   "domains": [
+    "adit.com"
+   ],
+   "capture": "static",
+   "status": "needs_url",
+   "aiNative": null,
+   "ownership": null,
+   "hq": null,
+   "funding": null,
+   "employees": null,
+   "ignore_patterns": [],
+   "added": "2026-12-15",
+   "source": "agent 2026-12-15T07",
+   "source_url": "https://pricingsaas.com/companies/adit/diffs/2026W51",
+   "url_attempts": 0,
+   "notes": "reported by PricingSaaS",
+   "ps_slugs": [
+    "adit"
+   ]
+  },
+  "ultravpn": {
+   "name": "UltraVPN",
+   "tier": 3,
+   "category": "Cybersecurity & Identity Management",
+   "segment": "B2C",
+   "watch": false,
+   "pricing_urls": [],
+   "domains": [
+    "account.ultravpn.com"
+   ],
+   "capture": "static",
+   "status": "needs_url",
+   "aiNative": null,
+   "ownership": null,
+   "hq": null,
+   "funding": null,
+   "employees": null,
+   "ignore_patterns": [],
+   "added": "2026-12-15",
+   "source": "agent 2026-12-15T07",
+   "source_url": "https://pricingsaas.com/companies/account.ultravpn/diffs/2026W51",
+   "url_attempts": 0,
+   "notes": "reported by PricingSaaS",
+   "ps_slugs": [
+    "account.ultravpn"
    ]
   }
  }

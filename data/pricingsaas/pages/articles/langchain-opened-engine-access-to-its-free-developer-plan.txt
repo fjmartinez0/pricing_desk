@@ -1,0 +1,45 @@
+Skip to content
+Sign in
+⌘K
+Sign inGet started
+Back
+Pricing briefing
+L
+LangChain
+PACKAGING CHANGE
+LangChain opened Engine access to its free Developer plan
+By Rob Litterst, Co-founder, PricingSaaS
+Published Dec 15, 2026
+LangChain opened Engine access on its free Developer plan, metered by usage.
+See before and after
+Enlarge
+LangChain’s pricing page · Change detected Dec 15, 2026
+ENGINE·first seen Jun 1, 2026
+What changed
+LangChain's pricing page previously listed Engine access as "N/A" on the free Developer plan. It now shows Engine as available there, metered in LSUs — the same usage-based unit LangChain already uses to bill Engine access on its paid Plus plan, according to its pricing page. Developer-tier teams can now run workloads through Engine and pay per unit of usage, instead of having no access.
+Why it matters
+Opening a usage-metered feature to the free tier, instead of locking it to a paid plan, is a land-and-expand move: product leaders can now try Engine on LangChain's Developer plan without buying a seat, while their cost still scales with how much they actually run through it, rather than coming bundled free or gated entirely. For a team weighing its own packaging, it's a signal that usage-based metering — not seat count — is becoming the default way an AI infrastructure vendor opens a new capability to its free tier, since it expands access without discounting the paid plan's subscription price.
+This also comes alongside a separate promotional discount LangChain is running on its Plus plan, per Pulse's tracked history — together, they read as a push for top-of-funnel adoption heading into year-end. Watch whether this metered-but-open Engine access holds once usage on the free tier ramps up, or whether LangChain narrows it later.
+In context
+LangChain has been making frequent pricing moves lately: Pulse has tracked 4 changes in the last 90 days, averaging about 35 days between changes since it began tracking the company on Jan 3, 2025 LangChain. Its usage-billing history goes back further than this one line: a $1.50-per-compute-unit launch in Jun 2026, per Pulse's tracked history, and a full LangSmith billing overhaul in Jul 2026 that introduced the LSU unit itself, so metering Engine on the free tier continues that shift rather than starting a new one. The pattern isn't unique to LangChain: Pulse tracked 675 pricing changes tied to credits and usage billing across 376 companies in the last 180 days — 12.7% of the 5,302 changes it tracked in that window — with Pika (16 mentions) and Lambdatest (15) moving on it most. The sharper read: LangChain isn't simply adding a feature to its free plan, it's testing how far usage-metered access can go on a free tier before a Developer team's bill nudges them toward a paid plan.
+Common questions
+How much would Engine usage actually cost on the free Developer plan?
+LangChain priced its merged LSU/LCU usage unit at $1.00 per Standard Unit when it combined the two metrics on Oct 2, 2026, per Pulse's tracked history; multiply that rate by however many units your workload consumes to estimate the bill once any included allowance runs out.
+Does this change tell us why LangChain is doing it?
+Pulse's record shows the change itself but not LangChain's internal reasoning — there's no public blog post or changelog entry quoted alongside this update, so it isn't possible to say whether this is framed internally as a growth play or a routine parity fix with the Plus plan.
+Could my own free tier use usage-based metering instead of a hard cap?
+If you're considering it, check whether your product has a clean, explainable usage unit the way LangChain's LSU is — a confusing unit makes it harder for a free-tier user to trust a metered feature won't surprise them with a bill. Watch how Engine's free-tier terms evolve on LangChain's pricing page as a real-world test case before copying the approach.
+Sources
+Pulse: LangChain pricing changes, Dec 15, 2026pricingsaas.com/companies/langchain/diffs/2026D349
+LangChain pricing pagelangchain.com/pricing-langsmith
+Keep exploring
+All changes from LangChainAll pricing news
+C
+Coderabbit
+CodeRabbit replaced seat pricing with Carrot credits
+I
+Ideogram
+Ideogram added a Max plan between Pro and Team
+C
+Clay
+Clay launched a Flex plan between Free and Launch

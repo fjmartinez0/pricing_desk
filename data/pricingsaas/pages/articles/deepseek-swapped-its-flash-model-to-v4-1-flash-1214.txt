@@ -1,0 +1,57 @@
+Skip to content
+Sign in
+⌘K
+Sign inGet started
+Back
+Pricing briefing
+D
+DeepSeek
+PACKAGING CHANGE
+DeepSeek swapped its Flash model to V4.1-Flash-1214
+By Rob Litterst, Co-founder, PricingSaaS
+Published Dec 15, 2026
+DeepSeek now serves Flash requests with model V4.1-Flash-1214 instead of V4.1-Flash-1017.
+See before and after
+Enlarge
+DeepSeek’s pricing page · Change detected Dec 15, 2026
+What changed
+DeepSeek retired the V4.1-Flash-1017 build behind its deepseek-flash endpoint and moved callers to V4.1-Flash-1214, according to DeepSeek's pricing page on Dec 15, 2026. The API's calling method and Flash pricing are unchanged, so existing integrations continue to hit the same endpoint and see the same rate card, just answered by the newer checkpoint.
+Why it matters
+For a product leader billing against DeepSeek's Flash endpoint, nothing changes on the invoice: deepseek-flash keeps its current pricing and calling method, so no code or budget changes are needed. But the model actually generating the output moved from V4.1-Flash-1017 to V4.1-Flash-1214 on Dec 15, 2026, according to DeepSeek's pricing page — teams that benchmark quality, latency or safety behavior against deepseek-flash should re-test, since a swap like this can change outputs even when nothing shows up on the bill.
+DeepSeek has logged 11 pricing-page changes in the last 365 days, averaging about 13 days apart, according to Pulse's tracked history. Most of that activity has been restructured billing, discount and add-on moves rather than a model swap behind an existing endpoint. Watch whether DeepSeek keeps using this swap-the-model-not-the-price pattern, or whether a future swap arrives with a rate change attached.
+In context
+DeepSeek has made 11 pricing-page changes in the last 365 days, averaging about 13 days between moves according to Pulse's tracked history, and its last change added discounted OCR and Speech APIs on Nov 14, 2026, 31 days before this one [[deepseek/2026D318]]. This swap is different in kind from most of that record, which leans toward price, discount and add-on moves. It's also part of a broader pattern: Pulse counted 546 feature changes among 5,302 pricing changes tracked across 421 companies in the last 180 days — about 10.3% of all moves — and Perplexity logged the most of any company, with 11, in that window Perplexity. The sharper read for a product leader: swapping the model behind a named, stably-priced endpoint is becoming a normal way vendors ship upgrades without touching the rate card or starting a repricing conversation, which is worth watching if you treat a vendor's endpoint name as a proxy for a fixed model.
+Common questions
+Should we re-test anything now that deepseek-flash points to a new model?
+There's no new pricing or integration step to take; if your workflow depends on exact outputs, compare a few saved deepseek-flash responses from before Dec 15, 2026 against new calls to catch any behavior change the swap introduced.
+What would turn this into a pattern instead of a one-off?
+Watch whether DeepSeek repeats this on another named endpoint in its change log within the next few months; a second same-price model swap would mark a pattern, not just a single quiet update.
+What people are saying
+@Akashik_devX
+“DeepSeek just swapped the model behind deepseek-flash.
+V4.1-Flash-1214 is live in app, web and API at the same price — with computer use, parallel tool calls, and MIT open weights.
+Terminal-Bench 4.1: 39.2 → 61.1 in DeepSeek's own scores. Cheap agents just got much stronger.”
+View original
+@Web3KyamiX
+“DeepSeek just pushed V4.1-Flash-1214 live on web, app and API.
+Same price, same deepseek-flash model name.
+OSWorld 83.3 and Terminal Bench 61.1, plus parallel tool calls so agent tasks finish faster.
+Long computer-use runs at Flash prices now👀”
+View original
+u/ReanerZenReddit
+“trailing behind the frontier while still cheap enough to use. goat deepseek.”
+View original
+Sources
+Pulse: DeepSeek pricing changes, Dec 15, 2026pricingsaas.com/companies/deepseek/diffs/2026D349
+DeepSeek pricing pageapi-docs.deepseek.com/quick_start/pricing
+Keep exploring
+All changes from DeepSeekAll pricing news
+O
+Openart
+Openart discounted HappyWan generations on Wonder and Pro
+C
+Coderabbit
+CodeRabbit moved review billing to per-file tiers
+C
+Canva
+Canva switched its Pro and Business buttons to 'Start a free trial'
