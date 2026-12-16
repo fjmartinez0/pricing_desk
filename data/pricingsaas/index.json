@@ -50675,7 +50675,8 @@
    "first_seen": "2026-12-12T07",
    "found_via": [],
    "articles": [
-    "https://pricingsaas.com/news/article/krea-uncapped-concurrency-and-swapped-in-seedance-access"
+    "https://pricingsaas.com/news/article/krea-uncapped-concurrency-and-swapped-in-seedance-access",
+    "https://pricingsaas.com/news/article/krea-rewrote-its-plan-card-feature-lists"
    ],
    "fetched_at": "2026-12-12T07:50:20-05:00",
    "file": "data/pricingsaas/pages/diffs/krea__2026D346.txt",
@@ -54135,7 +54136,8 @@
    "first_seen": "2026-12-15T07",
    "found_via": [],
    "articles": [
-    "https://pricingsaas.com/news/article/lumaai-restructured-its-gpt-image-credit-pricing"
+    "https://pricingsaas.com/news/article/lumaai-restructured-its-gpt-image-credit-pricing",
+    "https://pricingsaas.com/news/article/lumaai-raised-its-max-quality-image-generation-price"
    ],
    "fetched_at": "2026-12-15T07:52:13-05:00",
    "file": "data/pricingsaas/pages/diffs/lumaai__2026D349.txt",
@@ -54265,12 +54267,100 @@
    "first_seen": "2026-12-15T07",
    "found_via": [],
    "articles": [
-    "https://pricingsaas.com/news/article/baseten-added-qwen4-35b-a3b-fine-tuning-to-serverless-loops"
+    "https://pricingsaas.com/news/article/baseten-added-qwen4-35b-a3b-fine-tuning-to-serverless-loops",
+    "https://pricingsaas.com/news/article/baseten-raised-dedicated-inference-gpu-prices"
    ],
    "fetched_at": "2026-12-15T07:52:13-05:00",
    "file": "data/pricingsaas/pages/diffs/baseten__2026D349.txt",
    "title": "Baseten adds Qwen4-35B-A3B fine-tuning at $0.12 prefill, $0.65 train per 1M — Dec 15, 2026 · PricingSaaS Pulse",
    "report_id": "baseten:2026-W52"
+  },
+  "https://pricingsaas.com/news/article/baseten-raised-dedicated-inference-gpu-prices": {
+   "type": "article",
+   "status": "fetched",
+   "first_seen": "2026-12-16T07",
+   "found_via": [
+    "news"
+   ],
+   "fetched_at": "2026-12-16T07:56:49-05:00",
+   "file": "data/pricingsaas/pages/articles/baseten-raised-dedicated-inference-gpu-prices.txt",
+   "title": "Baseten raised Dedicated Inference GPU prices",
+   "published": "2026-12-16T07:18:17.871404+00:00",
+   "diffs": [
+    "https://pricingsaas.com/companies/baseten/diffs/2026D350",
+    "https://pricingsaas.com/companies/baseten/diffs/2026D349"
+   ]
+  },
+  "https://pricingsaas.com/news/article/krea-rewrote-its-plan-card-feature-lists": {
+   "type": "article",
+   "status": "fetched",
+   "first_seen": "2026-12-16T07",
+   "found_via": [
+    "news"
+   ],
+   "fetched_at": "2026-12-16T07:56:49-05:00",
+   "file": "data/pricingsaas/pages/articles/krea-rewrote-its-plan-card-feature-lists.txt",
+   "title": "Krea rewrote its plan-card feature lists",
+   "published": "2026-12-16T07:14:55.007845+00:00",
+   "diffs": [
+    "https://pricingsaas.com/companies/krea/diffs/2026D350",
+    "https://pricingsaas.com/companies/krea/diffs/2026D346"
+   ]
+  },
+  "https://pricingsaas.com/news/article/lumaai-raised-its-max-quality-image-generation-price": {
+   "type": "article",
+   "status": "fetched",
+   "first_seen": "2026-12-16T07",
+   "found_via": [
+    "news"
+   ],
+   "fetched_at": "2026-12-16T07:56:49-05:00",
+   "file": "data/pricingsaas/pages/articles/lumaai-raised-its-max-quality-image-generation-price.txt",
+   "title": "Luma AI raised its Max quality image generation price",
+   "published": "2026-12-16T07:12:46.583436+00:00",
+   "diffs": [
+    "https://pricingsaas.com/companies/lumaai/diffs/2026D350",
+    "https://pricingsaas.com/companies/lumaai/diffs/2026D349"
+   ]
+  },
+  "https://pricingsaas.com/companies/baseten/diffs/2026D350": {
+   "type": "diff",
+   "status": "fetched",
+   "first_seen": "2026-12-16T07",
+   "found_via": [],
+   "articles": [
+    "https://pricingsaas.com/news/article/baseten-raised-dedicated-inference-gpu-prices"
+   ],
+   "fetched_at": "2026-12-16T07:56:49-05:00",
+   "file": "data/pricingsaas/pages/diffs/baseten__2026D350.txt",
+   "title": "Baseten raises L4 and RTX-PRO-6000 GPU prices, adds B300 and GB300, drops A100 — Dec 16, 2026 · PricingSaaS Pulse",
+   "report_id": "baseten:2026-W52#2"
+  },
+  "https://pricingsaas.com/companies/krea/diffs/2026D350": {
+   "type": "diff",
+   "status": "fetched",
+   "first_seen": "2026-12-16T07",
+   "found_via": [],
+   "articles": [
+    "https://pricingsaas.com/news/article/krea-rewrote-its-plan-card-feature-lists"
+   ],
+   "fetched_at": "2026-12-16T07:56:49-05:00",
+   "file": "data/pricingsaas/pages/diffs/krea__2026D350.txt",
+   "title": "Krea: Plan card feature lists rewritten: Krea Nodes, App Builder, upscaling and commercial-license rows dropped… — Dec 16, 2026 · PricingSaaS Pulse",
+   "report_id": "krea:2026-W52"
+  },
+  "https://pricingsaas.com/companies/lumaai/diffs/2026D350": {
+   "type": "diff",
+   "status": "fetched",
+   "first_seen": "2026-12-16T07",
+   "found_via": [],
+   "articles": [
+    "https://pricingsaas.com/news/article/lumaai-raised-its-max-quality-image-generation-price"
+   ],
+   "fetched_at": "2026-12-16T07:56:49-05:00",
+   "file": "data/pricingsaas/pages/diffs/lumaai__2026D350.txt",
+   "title": "Luma AI raises GPT Image 2.6 4K Max price to 179 credits per image — Dec 16, 2026 · PricingSaaS Pulse",
+   "report_id": "lumaai:2026-W52#2"
   }
  }
 }

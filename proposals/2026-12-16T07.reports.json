@@ -1,0 +1,54 @@
+{
+ "type": "reports",
+ "run": "2026-12-16T07",
+ "items": [
+  {
+   "report_id": "lumaai:2026-W52#2",
+   "company": "lumaai",
+   "new_company": null,
+   "kind": "price_increase",
+   "why": "GPT Image 2.6 Max quality at 4K rose from 175 to 179 credits per image on 16 Dec; the existing W52 record covers the separate 15 Dec repricing (Max-4K 254 → 175), so this is a different change.",
+   "detail": "line",
+   "record": {
+    "group": "up",
+    "delta": "+2%",
+    "short": "Luma AI raised GPT Image 2.6 Max quality at 4K from 175 → 179 credits per image.",
+    "pattern": "AI costs pass through",
+    "seg": "Both",
+    "ai": true,
+    "planLevel": "all",
+    "reach": 1
+   },
+   "promo": null
+  },
+  {
+   "report_id": "krea:2026-W52",
+   "company": "krea",
+   "new_company": null,
+   "kind": "wording",
+   "why": "Plan-card feature lists were rewritten (tool rows dropped, concurrency and Seedance rows added) with no price, limit or plan change shown; the concurrency and Seedance change is already recorded in W51.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "baseten:2026-W52#2",
+   "company": "baseten",
+   "new_company": null,
+   "kind": "price_increase",
+   "why": "Dedicated GPU hourly prices rose on 16 Dec: L4 $0.8484 → $1.70 and RTX-PRO-6000 $4.00 → $5.00; differs from the W51 T4 removal record.",
+   "detail": "line",
+   "record": {
+    "group": "up",
+    "delta": "+100%",
+    "short": "Baseten raised dedicated GPU prices: L4 from $0.8484 → $1.70 an hour and RTX-PRO-6000 from $4.00 → $5.00 an hour.",
+    "pattern": "Price increase",
+    "seg": "B2B",
+    "ai": true,
+    "planLevel": "add-on",
+    "reach": 2
+   },
+   "promo": null
+  }
+ ]
+}

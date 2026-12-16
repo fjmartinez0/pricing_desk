@@ -1,0 +1,44 @@
+Skip to content
+Sign in
+⌘K
+Sign inGet started
+Back
+Pricing briefing
+B
+Baseten
+PRICE INCREASE
+Baseten raised Dedicated Inference GPU prices
+By Rob Litterst, Co-founder, PricingSaaS
+Published Dec 16, 2026
+Baseten raised its Dedicated Inference GPU hourly prices.
+See before and after
+Enlarge
+Baseten’s pricing page · Change detected Dec 16, 2026
+What changed
+Baseten raised Dedicated Inference and Training GPU prices on its pricing page, per the page Pulse saved on Dec 16, 2026: the L4 rate rose from $0.8484 to $1.70 per hour ($0.01414 to $0.02833 per minute), and RTX-PRO-6000 rose from $4.00 to $5.00 per hour ($0.06667 to $0.08333 per minute). In the same update, Baseten added B300 and GB300 GPUs and DeepSeek V4.1 Flash 1017 to its Loops pricing, and removed the A100 GPU along with the 1x2 to 16x64 CPU instance sizes.
+Why it matters
+This is the second price increase Pulse has recorded for Baseten, after an earlier hike to GLM-5.4's cache input rate [[baseten/2026D339]]. Pulse counts 22 real changes to Baseten's page in the last 365 days, about one every 7 days. For a team budgeting GPU-hour spend, the jump on L4 ($0.8484 to $1.70 per hour on Baseten's pricing page as of Dec 16, 2026) is proportionally larger than the RTX-PRO-6000 increase, even though RTX-PRO-6000 remains the pricier card in absolute dollars, a reminder to model cost by rate of change per SKU, not just by headline price.
+Watch whether GPU-rental vendors keep repricing specific chips upward while retiring older cards. Pulse's price-increase lens shows this kind of move is still a small slice of the market (89 changes across 78 companies in the last 180 days, 1.7% of all 5,313 tracked changes), so one vendor's move is not yet a market-wide pattern.
+In context
+Pulse counts 22 real pricing changes on Baseten's page in the last 365 days — about once a week — and this is the company's second move Pulse classifies as a pure price increase, after Baseten's Dec 5, 2026 hike to GLM-5.4's cache input rate. The two increases both fall inside Baseten's usual weekly cadence rather than reading as a one-off correction, following just a day after Baseten's most recent change, an unrelated fine-tuning addition. Pulse's price-increase lens is still a small slice of the market overall — 89 changes across 78 companies in the last 180 days, 1.7% of the 5,313 pricing changes Pulse tracked in that window, led by X-Ways — so a GPU-rental vendor raising rates on specific chips is not yet the norm. The sharper read, per Baseten's pricing page on Dec 16, 2026: Baseten repriced an older card and a newer high-end card in the same update it retires older hardware and adds new chips — rate increases and hardware turnover moving together, not separately.
+Common questions
+How much more would a heavy L4 user pay?
+Multiply the new hourly L4 rate by your expected GPU-hours to size the impact — Baseten does not publish a volume discount tier for Dedicated Inference on this page.
+Should a team switch to a different GPU tier instead?
+Compare the new per-minute rates against your actual job length before assuming a smaller card is cheaper — short jobs favor the per-minute figure, long ones favor the hourly one.
+What else changed in this same update besides price?
+Baseten's Loops catalog gained newer chips and a new model option, while an older GPU and several small CPU instance sizes were retired — worth a dashboard check if your workload pinned to the retired options.
+Sources
+Pulse: Baseten pricing changes, Dec 16, 2026pricingsaas.com/companies/baseten/diffs/2026D350
+Baseten pricing pagebaseten.co/pricing
+Keep exploring
+All changes from BasetenAll pricing news
+P
+Postman
+Postman launched a For agents pricing track
+V
+Vercel
+Vercel rebalanced its Global Config Reads and Writes allowances
+R
+Runway
+Runway added HappyWan to its video model lineup
