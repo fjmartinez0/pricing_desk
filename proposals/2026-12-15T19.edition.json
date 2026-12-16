@@ -1,0 +1,298 @@
+{
+ "type": "edition",
+ "run": "2026-12-15T19",
+ "week": "2026-W51",
+ "news": [
+  {
+   "id": "gbb-vercel-agents",
+   "lead": true,
+   "src": "PricingSaaS newsletter (Good Better Best)",
+   "by": "Rob Litterst",
+   "date": "11 Dec",
+   "topic": "AI pricing",
+   "rel": true,
+   "title": "How Vercel Monetizes Agents",
+   "url": "https://newsletter.pricingsaas.com/p/how-vercel-monetizes-agents",
+   "gist": "Vercel’s head of monetization says outside agents that deploy on Vercel pay only for consumption, like people do, while Vercel’s own agents draw on one dollar-denominated credit pool priced by how intensive each job is.",
+   "points": [
+    "Vercel dropped most quotas and rate limits over the past year, since a limit set for human pace becomes a wall for an agent",
+    "Answers from the docs stay free; real work such as configuring the platform uses credits, tested by whether a customer would balk at the charge",
+    "Vercel is exploring a fixed-price Token Pass that slows down under heavy use, for buyers who want predictable spend",
+    "Enterprise deals are sized in expected outcomes, such as PR reviews, and then turned into a credit budget"
+   ],
+   "nums": [
+    ["13 million", "deployments a day on Vercel, up from about 2 million a year earlier"],
+    ["60%", "share of those deployments that come from agents rather than people"],
+    ["$200", "monthly price per project of Vercel’s new Priority Projects add-on, per the roundup"],
+    ["$0.50", "minimum fee on Stripe’s new Instant Payouts for platforms, priced at 1% of volume, per the roundup"]
+   ],
+   "why": "When a vendor sells its own agent, ask which actions are billable and whether a fixed-price, speed-limited option exists, since that decides whether agent spend can be budgeted."
+  },
+  {
+   "id": "clay-flex-plan",
+   "lead": false,
+   "src": "PricingSaaS Pulse",
+   "by": "Rob Litterst",
+   "date": "9 Dec",
+   "topic": "Packaging",
+   "rel": true,
+   "title": "Clay launched a Flex plan between Free and Launch",
+   "url": "https://pricingsaas.com/news/article/clay-launched-a-flex-plan-between-free-and-launch",
+   "gist": "Clay added a Flex tier below Launch, which PricingSaaS calls a staircase move: a smaller first step out of the free tier that trades a lower price for a smaller allowance instead of cutting an existing plan’s price.",
+   "points": [
+    "It is Clay’s first new plan since the March overhaul that replaced Starter, Explorer and Pro with Launch and Growth",
+    "The article gives no overage or upgrade terms for a Flex user who runs out mid-month",
+    "The open question is whether Flex converts free users or pulls buyers down from Launch"
+   ],
+   "nums": [
+    ["$50", "monthly price of the Flex plan"],
+    ["3,000", "actions a month on Flex, alongside 500 data credits"],
+    ["608", "credit and usage-billing changes Pulse tracked across 344 companies in 180 days"],
+    ["64 days", "Clay’s average gap between pricing changes"]
+   ],
+   "why": "Small teams leaving Clay’s free tier can start on Flex, but should compare their monthly action and credit use with its allowance, since the page doesn’t say what happens when it runs out."
+  },
+  {
+   "id": "intercom-startup-discount-test",
+   "lead": false,
+   "src": "PricingSaaS Pulse",
+   "by": "Rob Litterst",
+   "date": "11 Dec",
+   "topic": "Price testing",
+   "rel": true,
+   "title": "Intercom ran a live pricing test on its startup discount",
+   "url": "https://pricingsaas.com/news/article/intercom-ran-a-live-pricing-test-on-its-startup-discount",
+   "gist": "Intercom’s Early Stage startup banner swung between two discount levels within days, and PricingSaaS now reads them as two arms of a live test rather than a settled cut, warning against citing a rival’s price move from one capture.",
+   "points": [
+    "A re-fetch found a front-end experiment marker naming a self-serve pricing model",
+    "The same Essential startup example showed two different monthly prices on the same day",
+    "The banner has moved up and down several times since June",
+    "Suggested check: reload the page from different sessions or networks in a short window before trusting a price"
+   ],
+   "nums": [
+    ["93%", "Early Stage discount shown on 11 Dec, against 96% on the version saved before"],
+    ["$65", "monthly Essential startup example on some visits, against $30 on others"],
+    ["49 days", "Intercom’s average gap between tracked pricing changes"],
+    ["5.4%", "share of Pulse’s 180-day changes logged as discount changes, some possibly test arms"]
+   ],
+   "why": "Startups signing up with Intercom should get the discount confirmed in writing, since the page may show a different rate on the next visit."
+  },
+  {
+   "id": "braintrust-flat-overage",
+   "lead": false,
+   "src": "PricingSaaS Pulse",
+   "by": "Rob Litterst",
+   "date": "8 Dec",
+   "topic": "AI credits",
+   "rel": true,
+   "title": "Braintrust simplified credit overage pricing on Starter and Pro",
+   "url": "https://pricingsaas.com/news/article/braintrust-simplified-credit-overage-pricing-on-starter-and-pro",
+   "gist": "Braintrust swapped a token-weighted overage rate for one flat price per credit, which PricingSaaS reads as a disclosure change that makes bills easier to forecast while giving up some margin on heavier workloads.",
+   "points": [
+    "Braintrust published no blog post or changelog, so the reasoning is the author’s inference",
+    "The gap between Starter’s and Pro’s included credits is more likely than the rate to push heavy users up a tier",
+    "It follows an August removal of token overage rates and a November rename to Braintrust credits",
+    "Most credit changes Pulse sees resize allowances rather than collapse a variable rate into one number"
+   ],
+   "nums": [
+    ["$1", "flat overage price per credit"],
+    ["10", "included monthly credits on Starter, against 100 on Pro"],
+    ["604", "credit and usage-billing changes among the 4,832 Pulse tracked in 180 days"],
+    ["12.5%", "share of all tracked changes those represent"]
+   ],
+   "why": "Braintrust overage is now one rate times extra credits, so compare that sum with Pro’s larger included allowance before deciding whether to upgrade."
+  },
+  {
+   "id": "fireworks-spot-expanded",
+   "lead": false,
+   "src": "PricingSaaS Pulse",
+   "by": "Rob Litterst",
+   "date": "11 Dec",
+   "topic": "AI infrastructure",
+   "rel": true,
+   "title": "Fireworks expanded its Spot tier to more models",
+   "url": "https://pricingsaas.com/news/article/fireworks-expanded-its-spot-tier-to-more-models",
+   "gist": "Two weeks after narrowing Spot to one model, Fireworks widened its best-effort discount tier again, and PricingSaaS reads Spot as a rolling discount shelf that splits buyers by how much latency and failure they tolerate.",
+   "points": [
+    "Spot runs on spare capacity, so requests under heavy load may need retries; it suits evals and batch jobs",
+    "Kimi K3 returned to Spot on 4 Dec, alongside a new Flex tier for slower, non-realtime jobs",
+    "Spot and Flex don’t stack, and each model’s Spot price follows its own Standard rate",
+    "The author suggests watching whether other hosts of the same open-weight models add similar tiers"
+   ],
+   "nums": [
+    ["13", "models now eligible for Spot, up from 4"],
+    ["50%", "Spot discount off Standard prices, set on 25 Nov"],
+    ["25", "real pricing changes Pulse has tracked at Fireworks since Nov 2024"],
+    ["8", "Fireworks pricing changes in the last 90 days"]
+   ],
+   "why": "Retryable jobs on the newly listed models can run cheaper on Spot, but eligibility changes often, so recheck the list before planning a workload around it."
+  },
+  {
+   "id": "baseten-t4-removed",
+   "lead": false,
+   "src": "PricingSaaS Pulse",
+   "by": "Rob Litterst",
+   "date": "9 Dec",
+   "topic": "AI infrastructure",
+   "rel": true,
+   "title": "Baseten removed its T4 GPU tier from dedicated inference",
+   "url": "https://pricingsaas.com/news/article/baseten-removed-its-t4-gpu-tier-from-dedicated-inference",
+   "gist": "Baseten dropped the T4, its cheapest dedicated GPU, from its inference price list, and PricingSaaS calls it a narrow cleanup rather than a repricing, though light workloads must move to L4 or another tier when they next provision.",
+   "points": [
+    "L4 is now the first option listed in the dedicated GPU table",
+    "It came four days after Baseten raised GLM-5.4 cache input pricing",
+    "Most removals Pulse logs trim a discount or feature line, not a priced compute tier",
+    "The article can’t say whether anything replaces the T4’s price point"
+   ],
+   "nums": [
+    ["$0.6312", "approximate hourly price of the removed T4 with 16 GiB"],
+    ["19", "real pricing changes Pulse has logged at Baseten since July"],
+    ["240", "feature removals among the 4,847 changes Pulse tracked in 180 days"]
+   ],
+   "why": "Teams running light inference on T4 should price the same workload on L4 before their next deployment, since the cheaper rate is no longer listed."
+  },
+  {
+   "id": "agentdeals-w50",
+   "lead": false,
+   "src": "AgentDeals",
+   "by": null,
+   "date": "7–13 Dec",
+   "topic": "Dev tools",
+   "rel": false,
+   "title": "Developer Tool Pricing Changes: December 7–13, 2026",
+   "url": "https://agentdeals.dev/digest/2026-w50",
+   "gist": "AgentDeals’ digest for our week lists no new prices at all: every tracked change is a retirement or shutdown, led by OpenAI retiring custom GPTs and several API models, and Rackspace Spot closing after a security incident.",
+   "points": [
+    "OpenAI points its retired API models to gpt-6 family replacements, which carry their own rates",
+    "Firecrawl’s v1 API and its extract endpoint now return HTTP 410, with v2 scrape and agent endpoints as replacements",
+    "Hetzner ended its free Inference API experiment without saying what any successor would cost",
+    "Chroma Cloud has gone read-only and stops serving reads later in December, so data needs exporting first"
+   ],
+   "nums": [
+    ["9", "tracked changes in the week, all deprecations or shutdowns"],
+    ["11", "events listed, counting two stated deadlines"]
+   ],
+   "why": "If your code calls a retired OpenAI, Together or Firecrawl endpoint, it must move to a replacement with its own rate, so check model names and per-unit costs now."
+  }
+ ],
+ "patterns": [
+  {
+   "t": "Agent work moves onto a meter",
+   "p": "Several vendors stopped folding AI agent work into the seat and started counting it in actions, credits or usage rows, so the heaviest agent users now pay beyond the seat price.",
+   "points": [
+    {"id": "linear-2026w51", "text": "moved its cloud coding agent and automations from included to usage-based, and added a usage-based review agent"},
+    {"id": "salesforce-2026w51", "text": "added Agent Actions allowances of 200, 5k and 12.5k per user per month to its Sales plan table"},
+    {"id": "coderabbit-2026w51", "text": "replaced per-seat plans with pay-per-review Carrots at $1 each for new customers"},
+    {"id": "coderabbit-2026w51-2", "text": "ended free Verify test runs after the trial and now bills them in Carrots"},
+    {"id": "braintrust-braintrust-dev-2026w51", "text": "set Starter and Pro credit overage at a flat $1 per credit once included credits run out"},
+    {"id": "sentry-2026w51", "text": "folded the Seer AI debugger into paid plans with a $5 monthly credit and usage top-ups, replacing the $40 add-on"},
+    {"id": "postman-2026w51", "text": "added Postman Credit Units at $1 each for cloud work such as hosted mock servers"}
+   ]
+  },
+  {
+   "t": "Changes that don’t stick",
+   "p": "Several pages changed and changed back within days, or showed visitors different prices, so one capture is weak evidence; confirm a price with the vendor before relying on it.",
+   "points": [
+    {"id": "scribe-2026w51", "text": "dropped the 10-guide cap from its free Basic plan card"},
+    {"id": "scribe-2026w51-3", "text": "put the up-to-10-guides limit back on the free plan card days later"},
+    {"id": "wingspan-2026w51", "text": "added a $1,000 monthly minimum to every plan"},
+    {"id": "wingspan-2026w51-2", "text": "removed that $1,000 minimum two days after adding it"},
+    {"id": "hostman-2026w51", "text": "raised its Bare Metal starting price from $90 to $190 a month, a week after cutting it"},
+    {"id": "intercom-2026w51", "text": "cut its Early Stage startup discount from 96% to 93% off, lifting the example Essential price from $30 to $65 a month"}
+   ]
+  },
+  {
+   "t": "Compute and model rates move both ways",
+   "p": "Usage rate cards for GPUs, models, hosting and carriers moved up and down line by line in the same week, so a usage bill can change with no plan change at all.",
+   "points": [
+    {"id": "telnyx-2026w51", "text": "cut Azure STT from $0.027 to $0.017 per minute but raised the Verizon Wireless carrier fee from $0.0045 to $0.005 per message part"},
+    {"id": "runpod-2026w51", "text": "raised cluster GPU prices, with H100 SXM going from $4.79 to $5.27 per GPU-hour"},
+    {"id": "assemblyai-2026w51", "text": "cut Gemini 3.6 Flash to $0.75 / $3.75 per 1M tokens while Gemini 3.5 Flash input rose to $1.50"},
+    {"id": "google-gemini-api-2026w51", "text": "set cache writes on all Gemini 4 models at 1.25x the base input rate from January 12, 2027"},
+    {"id": "baseten-2026w51", "text": "delisted the T4 GPU, its $0.6312-an-hour dedicated option"},
+    {"id": "contabo-2026w51", "text": "raised its entry Cloud VPS price from €4.40 to €5.76 a month"},
+    {"id": "kinsta-2026w51", "text": "cut external backups from $10 to $2 per 500MB per month"},
+    {"id": "teraswitch-2026w51", "text": "raised an AMD Ryzen 9 9950X bare-metal server from $425 to $650 a month"}
+   ]
+  }
+ ],
+ "stats_analysis": [
+  {
+   "t": "Few changes clear the bar",
+   "fig": "14 of 156",
+   "figNote": "changes rated relevant (tiers 1 and 2)",
+   "p": "Only 14 of the week’s 156 changes reached our top two tiers; the other 142 are small edits, promotions or narrow add-on moves. All 14 come from our own captures, led by agent metering at Linear and Salesforce and Intercom’s startup discount.",
+   "ids": ["linear-2026w51", "salesforce-2026w51", "intercom-2026w51", "datadog-2026w51", "calendly-2026w51", "telnyx-2026w51", "legalzoom-2026w51", "runpod-2026w51", "padlet-2026w51"]
+  },
+  {
+   "t": "Promotions fill over a third of the week",
+   "fig": "60 of 156",
+   "figNote": "changes that were promotions",
+   "p": "60 of 156 changes were promotions, a count that includes PricingSaaS-reported records. PricingSaaS’s own weekly review also counted promos above its norm and noted that Cyber Week deals ending can read as price rises.",
+   "ids": ["otter-ai-promo-2026w51", "descript-promo-2026w51", "quickbooks-promo-2026w51", "squarespace-promo-2026w51", "honeybook-promo-2026w51"]
+  },
+  {
+   "t": "Rises edge out cuts",
+   "fig": "58 vs 43",
+   "figNote": "changes that cost buyers more vs. less; 55 more were repackaging",
+   "p": "58 changes made buying dearer and 43 cheaper, with 55 repackaging moves that cut both ways; counts include reported records. Among the 14 relevant changes the tilt is sharper: 7 up, 3 down and 4 repackaged.",
+   "ids": ["ifttt-2026w51", "contabo-2026w51", "runpod-2026w51", "avast-2026w51", "patchstack-2026w51", "kinsta-2026w51", "signnow-2026w51"]
+  },
+  {
+   "t": "AI is in a third of all changes",
+   "fig": "54 of 156",
+   "figNote": "changes involving AI features or AI pricing",
+   "p": "54 of 156 changes touched AI, including reported records. The specific AI moves split into 5 new AI meters, 4 pass-throughs of model costs and 3 shifts of AI features between tiers.",
+   "ids": ["linear-2026w51", "salesforce-2026w51", "telnyx-2026w51", "assemblyai-2026w51", "pulumi-2026w51", "lyssna-2026w51"]
+  },
+  {
+   "t": "Limits loosen as often as they tighten",
+   "fig": "19 vs 19",
+   "figNote": "changes loosening vs. tightening plan limits",
+   "p": "Limit changes split evenly, 19 each way, counting reported records. Aikido doubled request allowances and Render raised connection limits, while UXPin cut free AI credits and Vercel halved included Global Config reads.",
+   "ids": ["aikido-security-2026w51", "render-2026w51", "mailgun-2026w51", "uxpin-2026w51", "vercel-2026w51", "monday-com-2026w51"]
+  },
+  {
+   "t": "Billing units keep changing",
+   "fig": "16",
+   "figNote": "changes that switched or added a billing unit",
+   "p": "16 changes moved to a new unit of charge, such as reviews, prospects, platform credits or hires; the count includes reported records such as Infoblox. CodeRabbit and Klenty both dropped per-user pricing to do it.",
+   "ids": ["coderabbit-2026w51", "klenty-2026w51", "infoblox-2026w51", "truedialog-2026w51", "deel-2026w51-2", "bird-2026w51-2"]
+  }
+ ],
+ "news_trends": [
+  {
+   "t": "Credits and usage meters keep spreading",
+   "p": "Pulse’s rolling 180-day count of credit and usage-billing changes has climbed in story after story since mid-November, and this week’s Vercel, Braintrust and Clay pieces all deal with credit pools. Our records show agent features at Linear, Salesforce and CodeRabbit moving onto meters the same week.",
+   "nums": [
+    ["377", "credit and usage-billing changes in Pulse’s 180-day count, cited on 11 Nov"],
+    ["608", "the same count, cited on 9 Dec"]
+   ],
+   "news": ["gbb-vercel-agents", "braintrust-flat-overage", "clay-flex-plan", "attio-ultra-self-serve", "coderabbit-agent-credits", "mindsdb-jev-charge", "gbb-linear-ai-at-cost", "gu-pass-through-pricing"],
+   "changes": ["linear-2026w51", "salesforce-2026w51", "coderabbit-2026w51", "braintrust-braintrust-dev-2026w51"]
+  },
+  {
+   "t": "A listed price may be a test arm",
+   "p": "Pulse has flagged live price tests at Slack, Mintlify and now Intercom, where different visitors saw different prices on the same day. Our captures show the same churn as quick reversals at Scribe and Wingspan, and PricingSaaS reports Hostman’s Bare Metal price flipping for weeks.",
+   "nums": [
+    ["6 of 8", "fresh Slack page loads that showed the Enterprise+ price"],
+    ["3", "of 12 Mintlify page fetches that showed the paid Starter plan"],
+    ["5.4%", "share of Pulse’s 180-day changes logged as discount changes, some possibly test arms"]
+   ],
+   "news": ["intercom-startup-discount-test", "slack-enterprise-plus-test", "mintlify-starter-test", "intercom-seat-test", "airtable-cap-reversal"],
+   "changes": ["intercom-2026w51", "scribe-2026w51-3", "wingspan-2026w51-2", "hostman-2026w51"]
+  },
+  {
+   "t": "Inference is priced model by model and GPU by GPU",
+   "p": "Fireworks has reshaped its Spot list three times since 25 Nov, Baseten and Hugging Face delisted older GPUs, and Gemini 4’s introductory rates ended on 1 Dec. AI infrastructure bills now move between renewals without any plan change, as our Telnyx, Runpod and AssemblyAI records show.",
+   "nums": [
+    ["13", "models on Fireworks Spot after 11 Dec, up from 4"],
+    ["$4.00", "Gemini 4 Argon and Carbon standard input price per 1M tokens from 1 Dec, up from $2.00"],
+    ["$4.50 to $36.00", "hourly range of Hugging Face’s delisted H100 configurations"]
+   ],
+   "news": ["fireworks-spot-expanded", "fireworks-spot-glm", "baseten-t4-removed", "huggingface-h100-delisted", "agentdeals-w49", "agentdeals-w46", "baseten-reflection-beam-cut"],
+   "changes": ["baseten-2026w51", "runpod-2026w51", "telnyx-2026w51", "assemblyai-2026w51", "google-gemini-api-2026w51"]
+  }
+ ],
+ "missed": []
+}
