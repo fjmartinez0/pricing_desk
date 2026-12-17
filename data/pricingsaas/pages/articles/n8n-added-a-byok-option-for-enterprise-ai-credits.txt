@@ -1,0 +1,41 @@
+Skip to content
+Sign in
+⌘K
+Sign inGet started
+Back
+Pricing briefing
+N
+N8n
+PACKAGING CHANGE
+n8n added a BYOK option for Enterprise AI credits
+By Rob Litterst, Co-founder, PricingSaaS
+Published Dec 17, 2026
+N8n gave Enterprise customers a bring-your-own-key option for AI credits.
+See before and after
+Enlarge
+N8n’s pricing page · Change detected Dec 17, 2026
+What changed
+n8n changed the Enterprise row for Assistant credits from 'N/A' to 'BYOK' (bring your own key), letting Enterprise customers wire in their own API key instead of drawing from n8n's pooled allowance. Starter's credit allowance stays at 1,600 per month and Pro's stays at up to 9,600 per month, per the pricing page Pulse saved on Dec 17, 2026.
+Why it matters
+Enterprise BYOK changes who bears the inference cost for n8n's priciest tier: instead of metering AI credits against n8n's own API spend, Enterprise teams now plug in their own key and absorb usage costs directly, a different model from the pooled, credit-based ceilings that still cap how much AI work Starter and Pro can run each month. Pulse tracked a 73-day gap between this change and n8n's last move in this area on Oct 5, 2026, when it cut AI credits roughly 30% in a rebrand to Assistant credits. Pulse has logged 8 n8n pricing changes in the last 365 days, including 3 in the last 90 days, with an average gap near 26 days between changes, and credits and AI-usage limits are where it has changed most often. Watch whether BYOK extends to Pro too, which would be the stronger signal that n8n is stepping back from owning AI margin altogether.
+In context
+Pulse's pattern lens counts five changes to n8n's credit line since mid-2026 [[n8n/2026W29]], most recently a roughly 30% cut to Starter and Pro's top tier as the credits became Assistant credits, captured on Sep 30, 2026 [[n8n/2026D273]] and dated Oct 5, 2026 in Pulse's weekly roll-up [[n8n/2026W41]]. After two rounds of tightening the pooled allowance, Enterprise moving to BYOK takes that tier off n8n's credit pool entirely. Pulse tracked 677 credits-and-usage-billing changes out of 5,315 total — 12.7% — across 376 companies in the last 180 days, led by Pika (16) and Lambdatest (15); Lumaai alone raised its 4K image price on Dec 16, 2026 and cut high-tier costs the day before [[lumaai/2026D350]] [[lumaai/2026D349]], the kind of volatility credit-based pricing invites elsewhere. The sharper read: BYOK looks like a release valve for n8n's own margin pressure on Enterprise AI usage, not a generosity play, and it's worth watching whether Pro gets the same option once n8n decides it wants out of subsidizing inference there too.
+Common questions
+How would this change the bill for a 50-seat Enterprise team?
+It depends entirely on the API key's own usage-based rate once a team brings its own, since n8n no longer meters that spend on Enterprise's behalf — multiply whatever your model provider charges per request by your own usage pattern rather than looking up a seat price here.
+Have other companies in Pulse's data made a similar bring-your-own-key move?
+Not under this same pattern lens — the credits-and-usage-billing peers Pulse tracks (Pika, Lambdatest, Lumaai and others) have been raising or cutting credit prices, not swapping a plan over to a self-managed API key, so BYOK itself looks like an n8n-specific experiment right now rather than a market trend.
+Sources
+Pulse: N8n pricing changes, Dec 17, 2026pricingsaas.com/companies/n8n/diffs/2026D351
+N8n pricing pagen8n.io/pricing
+Keep exploring
+All changes from N8nAll pricing news
+K
+Krea
+Krea rewrote its plan-card feature lists
+M
+Mistral
+Mistral removed its Pro student discount
+W
+Wisprflow
+Wisprflow added Linux support for Dictation and Notetaker

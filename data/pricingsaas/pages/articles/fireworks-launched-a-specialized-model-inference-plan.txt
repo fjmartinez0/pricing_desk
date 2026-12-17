@@ -1,0 +1,42 @@
+Skip to content
+Sign in
+⌘K
+Sign inGet started
+Back
+Pricing briefing
+F
+Fireworks
+PACKAGING CHANGE
+Fireworks launched a Specialized Model Inference plan
+By Rob Litterst, Co-founder, PricingSaaS
+Published Dec 17, 2026
+Fireworks launched a pay-per-token plan for serving trained and LoRA models.
+See before and after
+Enlarge
+Fireworks’ pricing page · Change detected Dec 17, 2026
+SPECIALIZED MODEL INFERENCE·first seen Dec 17, 2026
+What changed
+Fireworks added a new 'Specialized Model Inference' plan to its pricing page, as of Dec 17, 2026. The plan charges the same per-token rate as the base model for serving trained or LoRA fine-tuned models, offers Standard and Priority serving tiers, and carries no idle charges and no commitment period.
+Why it matters
+Charging the base model's own per-token rate for a trained or LoRA-tuned version removes the biggest frictions teams hit when they fine-tune on Fireworks: paying a markup for a specialized model, and paying for GPU capacity sitting idle between requests. That combination — no markup, no idle charges, no commitment — makes running a custom model economically equivalent to running Fireworks' off-the-shelf ones, which should pull more fine-tuning workloads onto the platform rather than a dedicated GPU rental. Pulse tracked 22 Fireworks pricing changes in the last 365 days, including 8 in the last 90 days, and this plan follows closely on the heels of Fireworks' own recent Spot-tier pricing expansion, the kind of frequent packaging activity that has made Fireworks' Serverless Training catalog grow steadily since mid-2026. Watch whether the Priority serving tier for this plan carries a premium once Fireworks publishes concrete numbers — the pay-per-token promise only holds if Priority doesn't reintroduce a surcharge.
+In context
+Fireworks launched its Serverless Training API for pay-per-token LoRA training on Jul 28, 2026 [[fireworks/2026D209]], then kept adding models to it — GLM 5.3 on Sep 16, 2026 [[fireworks/2026D259]] and Muse Spark Open plus DeepSeek V4.1 Flash on Oct 17, 2026 [[fireworks/2026D290]] — so a pay-per-token plan for trained and LoRA models is a natural next step for a company that has spent the back half of 2026 building out exactly this kind of serving. Pulse tracked 677 credits-and-usage-billing changes out of 5,315 total — 12.7% — across 376 companies in the last 180 days, led by Pika (16) and Lambdatest (15); Lumaai alone raised one image-model price on Dec 16, 2026 while cutting another the day before [[lumaai/2026D350]] [[lumaai/2026D349]], evidence that usage-based pricing elsewhere is still being tuned rather than settled. The sharper read: removing idle charges and commitments is Fireworks competing directly with dedicated GPU rental for the fine-tuning workload, not just adding a line to its price list.
+Common questions
+What would this plan actually cost us for a fine-tuned model?
+Fireworks didn't attach a single number to this plan — it says you pay 'the base model's rates,' so look up whatever serverless rate Fireworks already lists for the base model you fine-tuned and apply it to your trained version's token volume; there's no separate specialized-model line item to budget for.
+Does this replace Fireworks' on-demand GPU pricing for custom models?
+Not based on what's shown here — the new plan sits alongside Fireworks' existing serving options rather than replacing them; whether on-demand GPU rental for custom models disappears is something Fireworks hasn't said anything about yet, which is itself worth watching for teams currently paying for dedicated capacity.
+Sources
+Pulse: Fireworks pricing changes, Dec 17, 2026pricingsaas.com/companies/fireworks/diffs/2026D351
+Fireworks pricing pagefireworks.ai/pricing
+Keep exploring
+All changes from FireworksAll pricing news
+R
+Replit
+Replit added Bring Your Own Cloud to its Enterprise plan
+L
+LangChain
+LangChain opened Engine access to its free Developer plan
+K
+Krea
+Krea uncapped concurrency and swapped in Seedance access

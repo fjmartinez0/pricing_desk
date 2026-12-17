@@ -1,0 +1,363 @@
+{
+ "type": "changes",
+ "run": "2026-12-17T07",
+ "items": [
+  {"diff_id": "anthropic-2026-12-17T07", "kind": "noise", "why": "Only a duplicated “Copy page” UI label was removed from the docs pricing page.", "detail": null, "record": null, "promo": null},
+  {"diff_id": "bolster-2026-12-17T07", "kind": "noise", "why": "Site navigation menu was reorganised; no plan, price or limit text changed.", "detail": null, "record": null, "promo": null},
+  {"diff_id": "browserbase-2026-12-17T07", "kind": "wording", "why": "The “Stealth Mode” row label was renamed “Verified / Bot detection”; the No/Basic/Advanced cells are unchanged.", "detail": null, "record": null, "promo": null},
+  {"diff_id": "calendly-2026-12-17T07", "kind": "duplicate", "why": "The Callie beta bullets leaving the Notetaker add-on lists is already recorded as calendly-2026w52 (Callie removed); the FAQ edit is copy only.", "detail": null, "record": null, "promo": null},
+  {"diff_id": "constructconnect-2026-12-17T07", "kind": "noise", "why": "A new “See before you buy” interactive-demo teaser was added; no pricing content changed.", "detail": null, "record": null, "promo": null},
+  {"diff_id": "crusoe-2026-12-17T07", "kind": "price_reveal", "why": "Nemotron 3.5 Decision row now shows $0.04 / $0.00 / $0.04 where only a single $0.00 was shown before, so its input and cached-input prices are shown for the first time.", "detail": null, "record": null, "promo": null},
+  {
+   "diff_id": "datadog-2026-12-17T07",
+   "kind": "limit_change",
+   "why": "The Flex Logs fit line dropped the “below 2B per month” volume figure and now reads “Recommended for up to 10B cumulative log events”.",
+   "detail": "card",
+   "record": {
+    "group": "pack",
+    "delta": "Guidance cap removed",
+    "short": "The Flex Logs volume guidance changes from below 2B logs per month (10B total stored) to a recommendation for up to 10B cumulative log events.",
+    "pattern": "Limits loosen",
+    "seg": "B2B",
+    "ai": false,
+    "planLevel": "add-on",
+    "reach": 2,
+    "plan": "Flex Logs",
+    "deltaSub": "recommended log volume",
+    "headline": "Datadog’s Flex Logs description no longer ties the tier to a monthly volume of below 2B log events and now frames it as a recommendation for up to 10B cumulative events.",
+    "rows": [
+     ["Flex Logs volume guidance", "For log volumes below 2B per month (10B total stored)", "Recommended for up to 10B cumulative log events"]
+    ],
+    "who": "Customers choosing between Standard and Flex log tiers.",
+    "stated": null,
+    "statedUrl": null,
+    "read": "The monthly volume ceiling is gone from the sales copy, which makes Flex Logs look suitable for heavier ingest. No price on the page moved.",
+    "caveat": "This is guidance text rather than a stated entitlement or billing rule, so the practical impact may be nil. Kept because a number changed.",
+    "model": "Usage",
+    "modelBefore": "Usage",
+    "modelAfter": "Usage",
+    "appliesTo": "all",
+    "magnitude": null
+   },
+   "promo": null
+  },
+  {
+   "diff_id": "figma-2026-12-17T07",
+   "kind": "limit_change",
+   "why": "Figma MCP server rate limits rose from 200 / 200 / 600 tool calls a day (with per-minute caps) to 5,000 / 7,500 / 10,000 tool calls a day on the three paid columns.",
+   "detail": "card",
+   "record": {
+    "group": "down",
+    "delta": "Up to ×25",
+    "short": "Figma MCP server daily limits rise from 200, 200 and 600 tool calls a day to 5,000, 7,500 and 10,000, and the per-minute caps are no longer listed.",
+    "pattern": "Limits loosen",
+    "seg": "B2B",
+    "ai": true,
+    "planLevel": "all",
+    "reach": 2,
+    "plan": "Figma MCP server",
+    "deltaSub": "MCP tool calls per day",
+    "headline": "Figma raised the daily MCP server tool-call limits on its paid columns from 200–600 a day to 5,000–10,000 a day and dropped the per-minute caps from the listing.",
+    "rows": [
+     ["MCP calls, first paid column", "200 tool calls / day and 10 calls / min", "5,000 tool calls / day"],
+     ["MCP calls, second paid column", "200 tool calls / day and 15 calls / min", "7,500 tool calls / day"],
+     ["MCP calls, third paid column", "600 tool calls / day and 20 calls / min", "10,000 tool calls / day"],
+     ["MCP calls, free column", "20 tool calls / month", "20 tool calls / month"]
+    ],
+    "who": "Customers on paid Figma seats who use the Figma MCP server with AI agents.",
+    "stated": null,
+    "statedUrl": null,
+    "read": "A 12× to 25× jump in daily allowance suggests Figma wants agent traffic to flow through its MCP server rather than throttle it. The free column is unchanged at 20 calls a month.",
+    "caveat": "The page text does not label which seat or plan each of the three columns belongs to; the order is as listed. No company statement was found.",
+    "model": "Seat",
+    "modelBefore": "Seat",
+    "modelAfter": "Seat",
+    "appliesTo": "all",
+    "magnitude": {"low": 1567, "high": 2400, "basis": "allowance"}
+   },
+   "promo": null
+  },
+  {"diff_id": "gitbook-2026-12-17T07", "kind": "noise", "why": "A footer line about AI agents asking questions was added; no pricing text changed.", "detail": null, "record": null, "promo": null},
+  {
+   "diff_id": "n8n-2026-12-17T07",
+   "kind": "feature_move",
+   "why": "The comparison table now shows BYOK for Enterprise Assistant credits where it showed N/A, and a SCIM row was added; price display glitches (€20€20) are rendering noise.",
+   "detail": "card",
+   "record": {
+    "group": "down",
+    "delta": "N/A → BYOK",
+    "short": "Enterprise Assistant credits change from N/A to BYOK in the plan comparison table.",
+    "pattern": "AI moves between tiers",
+    "seg": "B2B",
+    "ai": true,
+    "planLevel": "enterprise",
+    "reach": 1,
+    "plan": "Enterprise",
+    "deltaSub": "Assistant credits, Enterprise",
+    "headline": "n8n’s comparison table now lists bring-your-own-key (BYOK) for Assistant credits on Enterprise, where it previously showed N/A.",
+    "rows": [
+     ["Enterprise, Assistant credits", "N/A", "BYOK"]
+    ],
+    "who": "Enterprise customers who want the cloud AI Assistant.",
+    "stated": null,
+    "statedUrl": null,
+    "read": "Enterprise customers can apparently pay their own model provider instead of buying n8n credits, the same pass-through pattern seen elsewhere in AI pricing. Starter and Pro credit allowances are unchanged.",
+    "caveat": "The Enterprise card still says Assistant preview on request, and the table’s “On request” label was removed, so exact availability is unclear. A SCIM row (Enterprise only) was also added to the table.",
+    "model": "Usage",
+    "modelBefore": "Usage",
+    "modelAfter": "Usage",
+    "appliesTo": "all",
+    "magnitude": null
+   },
+   "promo": null
+  },
+  {"diff_id": "pipedream-2026-12-17T07", "kind": "wording", "why": "Sign up / Start building calls to action became Contact us / Get started / Talk to us about Connect; the Free, Startup ($99 / $150) and Business plans and prices are unchanged.", "detail": null, "record": null, "promo": null},
+  {"diff_id": "telnyx-2026-12-17T07", "kind": "wording", "why": "Voice and SMS pricing pages were re-laid out and reworded (headings, table labels, “No carrier fee” → “No fee”); every rate checked is unchanged.", "detail": null, "record": null, "promo": null},
+  {"diff_id": "warp-2026-12-17T07", "kind": "promo", "why": "The offer of free Factories credits plus a 30-minute specialist call for teams of 10+ engineers was removed; the rest is a decorative 1/0 pattern.", "detail": null, "record": null, "promo": {"kind": "ended", "text": "Free Factories credits and a 30 min specialist call for teams of 10+ engineers"}},
+  {"diff_id": "wispr-flow-2026-12-17T07", "kind": "new_feature", "why": "Linux added to Dictation and Notetaker platforms; the HIPAA “Growth or Enterprise” FAQ wording matches the Security section already on the page, and comparison-table prices were only re-laid out.", "detail": null, "record": null, "promo": null},
+  {"diff_id": "vercel-2026-12-17T07", "kind": "new_feature", "why": "A Security Review row was added to the agent feature list with no plan or price change.", "detail": null, "record": null, "promo": null},
+  {"diff_id": "gitlab-2026-12-17T07", "kind": "wording", "why": "“GitLab Duo Agent Platform” was relabelled “Agentic AI & Unified Context” in the feature list.", "detail": null, "record": null, "promo": null},
+  {
+   "diff_id": "fireworks-ai-2026-12-17T07",
+   "kind": "plan_change",
+   "why": "A Specialized Model Inference option was added (LoRA adapters billed at base-model per-token rates), and the GLM 5.3 row left the Serverless Training table.",
+   "detail": "line",
+   "record": {
+    "group": "pack",
+    "delta": "New tier",
+    "short": "Fireworks adds Specialized Model Inference, serving LoRA adapters at base-model per-token rates (GLM 5.3 Flash $0.15 input / $0.50 output per 1M tokens), and GLM 5.3 leaves the Serverless Training table.",
+    "pattern": "New tier",
+    "seg": "B2B",
+    "ai": true,
+    "planLevel": "add-on",
+    "reach": 2
+   },
+   "promo": null
+  },
+  {
+   "diff_id": "elevenlabs-2026-12-17T07",
+   "kind": "limit_change",
+   "why": "Seat allowances changed: every plan except Enterprise now lists 11 Full seats (before 1 on Free to Pro, 3 on Scale, 10 on Business), and Scale lists 660 Custom Voice Slots.",
+   "detail": "line",
+   "record": {
+    "group": "down",
+    "delta": "1 → 11 seats",
+    "short": "Every plan except Enterprise now includes 11 Full seats (before: 1 on Free to Pro, 3 on Scale, 10 on Business), and Scale lists 660 Custom Voice Slots.",
+    "pattern": "Limits loosen",
+    "seg": "Both",
+    "ai": true,
+    "planLevel": "all",
+    "reach": 3
+   },
+   "promo": null
+  },
+  {
+   "diff_id": "postman-2026-12-17T07",
+   "kind": "price_cut",
+   "why": "Orbit changed from Usage-based to Free and was removed from the list of services that cost PCU.",
+   "detail": "line",
+   "record": {
+    "group": "down",
+    "delta": "Orbit free",
+    "short": "Orbit goes from Usage-based to Free and is no longer listed among the cloud services that cost PCU.",
+    "pattern": "Price cut",
+    "seg": "B2B",
+    "ai": true,
+    "planLevel": "all",
+    "reach": 2,
+    "magnitude": null
+   },
+   "promo": null
+  },
+  {
+   "diff_id": "langfuse-2026-12-17T07",
+   "kind": "limit_change",
+   "why": "Metrics API v2 rate limits doubled on Core (100 → 200 requests / hour) and Pro (500 → 1,000 requests / hour); Group Rate Limits was added to the AI Gateway line.",
+   "detail": "line",
+   "record": {
+    "group": "down",
+    "delta": "×2",
+    "short": "Metrics API v2 rate limits double: 100 → 200 requests / hour on Core and 500 → 1,000 requests / hour on Pro.",
+    "pattern": "Limits loosen",
+    "seg": "B2B",
+    "ai": false,
+    "planLevel": "mid",
+    "reach": 2,
+    "magnitude": {"low": 100, "high": 100, "basis": "allowance"}
+   },
+   "promo": null
+  },
+  {"diff_id": "siteground-2026-12-17T07", "kind": "noise", "why": "Only typo and grammar fixes in FAQ text (SIteGround, removes); the $2.99/mo offer is unchanged.", "detail": null, "record": null, "promo": null},
+  {"diff_id": "puzzle-2026-12-17T07", "kind": "wording", "why": "New FAQ question headings and a “Prices checked: December 2026” stamp were added; no price or plan changed.", "detail": null, "record": null, "promo": null},
+  {"diff_id": "akiflow-2026-12-17T07", "kind": "noise", "why": "A Spanish-language banner and a CTA label change (“Try for free” → “Try Akiflow for free”) only.", "detail": null, "record": null, "promo": null},
+  {"diff_id": "fly-io-2026-12-17T07", "kind": "wording", "why": "“Pay As You Go” was renamed “Developer” with the same $0 monthly fee and same usage-based billing.", "detail": null, "record": null, "promo": null},
+  {"diff_id": "iadvize-2026-12-17T07", "kind": "noise", "why": "Promo banner swapped for a Black Friday study teaser and “AI Assistant in action” renamed “AI Agent in action”; no pricing text changed.", "detail": null, "record": null, "promo": null},
+  {
+   "diff_id": "openenvoy-2026-12-17T07",
+   "kind": "limit_change",
+   "why": "The Annual Minimum row now shows only None; the 50,000 and 500,000 token minimums are no longer listed.",
+   "detail": "line",
+   "record": {
+    "group": "down",
+    "delta": "Minimums removed",
+    "short": "Annual minimums of 50,000 and 500,000 tokens are no longer listed in the plan table, which now shows only None.",
+    "pattern": "Minimums",
+    "seg": "B2B",
+    "ai": true,
+    "planLevel": "top",
+    "reach": 1,
+    "magnitude": {"low": -100, "high": -100, "basis": "minimum"}
+   },
+   "promo": null
+  },
+  {"diff_id": "on1-2026-12-17T07", "kind": "promo", "why": "A Holiday Special Price sale ending December 30 now sits on Photo RAW 2027, Photo RAW MAX 2027 and the yearly subscriptions.", "detail": null, "record": null, "promo": {"kind": "changed", "text": "Holiday Special Price until December 30: Photo RAW 2027 $99.99 → $64.99, Photo RAW MAX 2027 $169.99 → $129.99"}},
+  {"diff_id": "omniconvert-2026-12-17T07", "kind": "wording", "why": "Page was rebuilt around Commander (same $0, $49, $199, $499 prices); Explore and Pulse price tables moved to their own linked pages, and limits tables were reformatted.", "detail": null, "record": null, "promo": null},
+  {"diff_id": "airwallex-2026-12-17T07", "kind": "noise", "why": "Variable Yield returns moved by 0.03 points with a new as-of date; this is a market rate, not a pricing decision.", "detail": null, "record": null, "promo": null},
+  {"diff_id": "accent-2026-12-17T07", "kind": "new_feature", "why": "Two FAQ answers were added (BAA for healthcare, SMS and voice API); no price changed.", "detail": null, "record": null, "promo": null},
+  {"diff_id": "virtru-2026-12-17T07", "kind": "support", "why": "“Access to Virtru Compliance Champions” was added to a plan’s service list.", "detail": null, "record": null, "promo": null},
+  {
+   "diff_id": "appfollow-2026-12-17T07",
+   "kind": "limit_change",
+   "why": "Competitors tracked on the three paid plans before Enterprise fell from 30 / 100 / 250 to 20 / 50 / 150.",
+   "detail": "line",
+   "record": {
+    "group": "up",
+    "delta": "−33% to −50%",
+    "short": "Competitors tracked on paid plans are cut from 30, 100 and 250 to 20, 50 and 150.",
+    "pattern": "Limits tighten",
+    "seg": "B2B",
+    "ai": false,
+    "planLevel": "all",
+    "reach": 2,
+    "magnitude": {"low": -50, "high": -33, "basis": "allowance"}
+   },
+   "promo": null
+  },
+  {"diff_id": "sprout-social-2026-12-17T07", "kind": "new_feature", "why": "A Trellis Plus shared-credits option sold via sales was added and the free tier’s feature bullets were reworded; the $28 and $35 per-seat Trellis Plus prices are unchanged.", "detail": null, "record": null, "promo": null},
+  {"diff_id": "acdsee-2026-12-17T07", "kind": "promo", "why": "Holiday sale deadline moved from December 16 to January 6, 2027, with new Photo Studio for Mac 27 and Ultimate Pack 2027 sale prices.", "detail": null, "record": null, "promo": {"kind": "changed", "text": "Sale extended to January 6th, 2027: Ultimate Pack 2027 $119 USD (full price $209), Photo Studio for Mac 27 $79.95 USD (full price $99.99)"}},
+  {"diff_id": "shorthand-2026-12-17T07", "kind": "noise", "why": "A feature comparison table appeared in the page text with no prices; looks like a rendering change (tabs now expanded) rather than a plan change.", "detail": null, "record": null, "promo": null},
+  {"diff_id": "missive-2026-12-17T07", "kind": "noise", "why": "Rotating customer testimonials only; no pricing text changed.", "detail": null, "record": null, "promo": null},
+  {"diff_id": "boompop-2026-12-17T07", "kind": "noise", "why": "Only an obfuscated email address in a font licence line changed.", "detail": null, "record": null, "promo": null},
+  {"diff_id": "klaviyo-2026-12-17T07", "kind": "noise", "why": "The Customer Agent price display moved from $700 to $50 per month, which matches the selector default changing (the 5,000-resolution list is unchanged); Helpdesk channel bullet was also reworded.", "detail": null, "record": null, "promo": null},
+  {
+   "diff_id": "topaz-labs-2026-12-17T07",
+   "kind": "price_cut",
+   "why": "Topaz Studio monthly price fell from $79/mo to $69/mo everywhere it appears; cookie declaration changes are noise.",
+   "detail": "line",
+   "record": {
+    "group": "down",
+    "delta": "−13%",
+    "short": "Topaz Studio monthly price falls $79 → $69.",
+    "pattern": "Price cut",
+    "seg": "Both",
+    "ai": true,
+    "planLevel": "top",
+    "reach": 2,
+    "magnitude": {"low": -13, "high": -13, "basis": "list price"}
+   },
+   "promo": null
+  },
+  {"diff_id": "ably-2026-12-17T07", "kind": "noise", "why": "Price animation digits and Included / Not included cell labels now render in the page text, and FAQ answers are now visible; plan prices ($0, $29, $349) and entitlements are unchanged.", "detail": null, "record": null, "promo": null},
+  {"diff_id": "jumpcloud-2026-12-17T07", "kind": "new_feature", "why": "A new Enterprise Portal paid add-on at $3.00 was listed; no existing price changed.", "detail": null, "record": null, "promo": null},
+  {"diff_id": "anedot-2026-12-17T07", "kind": "noise", "why": "An FAQ link was removed from the site navigation.", "detail": null, "record": null, "promo": null},
+  {
+   "diff_id": "firebase-2026-12-17T07",
+   "kind": "limit_change",
+   "why": "The SQL Connect trial operation count changed from 8,300K/day to 8,200/day in two places.",
+   "detail": "line",
+   "record": {
+    "group": "up",
+    "delta": "8,300K → 8,200/day",
+    "short": "The SQL Connect 3-month trial operation count is listed as 8,200/day instead of 8,300K/day (possibly a unit typo fix).",
+    "pattern": "Limits tighten",
+    "seg": "B2B",
+    "ai": false,
+    "planLevel": "free",
+    "reach": 1,
+    "magnitude": null
+   },
+   "promo": null
+  },
+  {
+   "diff_id": "lovable-2026-12-17T07",
+   "kind": "feature_move",
+   "why": "SSO now appears on the Free and Pro cards and was removed from the Business card.",
+   "detail": "line",
+   "record": {
+    "group": "down",
+    "delta": "SSO moves down",
+    "short": "SSO is now listed on the Free and Pro plan cards and no longer on the Business card.",
+    "pattern": "Bundling",
+    "seg": "Both",
+    "ai": false,
+    "planLevel": "all",
+    "reach": 2
+   },
+   "promo": null
+  },
+  {"diff_id": "boomi-2026-12-17T07", "kind": "noise", "why": "Solutions menu was reorganised; no pricing text changed.", "detail": null, "record": null, "promo": null},
+  {"diff_id": "11x-2026-12-17T07", "kind": "noise", "why": "An expired webinar banner was removed.", "detail": null, "record": null, "promo": null},
+  {"diff_id": "stability-ai-2026-12-17T07", "kind": "new_feature", "why": "New Signature Models beta (fine-tuning priced in credits) added; existing Stable Audio 3.0 price of 8 credits is unchanged for users without Signature Models.", "detail": null, "record": null, "promo": null},
+  {"diff_id": "qualio-2026-12-17T07", "kind": "noise", "why": "A quote request form block was moved lower on the page and retitled; plans from $25,000 per year are unchanged.", "detail": null, "record": null, "promo": null},
+  {"diff_id": "salesmsg-2026-12-17T07", "kind": "wording", "why": "Closing call-to-action line got a tagline; the 14-day free trial is unchanged.", "detail": null, "record": null, "promo": null},
+  {"diff_id": "dropified-2026-12-17T07", "kind": "noise", "why": "Three free calculator and tool links were added to the navigation.", "detail": null, "record": null, "promo": null},
+  {"diff_id": "assemblyai-2026-12-17T07", "kind": "new_feature", "why": "Fast and Ultrafast service-tier rows were added to the model price list; existing standard rates are unchanged.", "detail": null, "record": null, "promo": null},
+  {"diff_id": "triple-whale-2026-12-17T07", "kind": "noise", "why": "An expired webinar banner was removed.", "detail": null, "record": null, "promo": null},
+  {"diff_id": "manus-2026-12-17T07", "kind": "wording", "why": "Unstable capture, but both versions differ only in how “Most powerful” and “Max” are split across lines; no price or plan differs.", "detail": null, "record": null, "promo": null},
+  {"diff_id": "360dialog-2026-12-17T07", "kind": "noise", "why": "Typo fix “commiting” → “committing”.", "detail": null, "record": null, "promo": null},
+  {
+   "diff_id": "optimizecamp-2026-12-17T07",
+   "kind": "plan_change",
+   "why": "The $499/month Agency plan was removed, audit, article, WordPress and indexed-page allowances were dropped from the other plans, and Solo competitors rose from 1 to 2.",
+   "detail": "line",
+   "record": {
+    "group": "pack",
+    "delta": "Agency removed",
+    "short": "The $499/month Agency plan is gone, Solo, Starter and Pro lose audit, article and WordPress allowances, and Solo competitors go from 1 → 2.",
+    "pattern": "Tier consolidation",
+    "seg": "B2B",
+    "ai": true,
+    "planLevel": "top",
+    "reach": 1
+   },
+   "promo": null
+  },
+  {
+   "diff_id": "lookback-2026-12-17T07",
+   "kind": "plan_change",
+   "why": "Team ($1,782/year) and Insights Hub ($4,122/year) are no longer listed; only Usage-based at $35/month is self-serve and the 5-session free trial is gone.",
+   "detail": "line",
+   "record": {
+    "group": "up",
+    "delta": "Team plans removed",
+    "short": "Team ($1,782/year) and Insights Hub ($4,122/year) plans leave the page, only Usage-based at $35/month is self-serve, and the 5-session free trial is no longer offered.",
+    "pattern": "Tier consolidation",
+    "seg": "B2B",
+    "ai": false,
+    "planLevel": "mid",
+    "reach": 2
+   },
+   "promo": null
+  },
+  {"diff_id": "bowtie-2026-12-17T07", "kind": "wording", "why": "Pricing page was rewritten and re-laid out; Free $0, Essentials $11, Enterprise $19, $3 web add-on, Guest Access tiers and support prices are all unchanged, with Web Governance renamed On-device Secure Web Gateway.", "detail": null, "record": null, "promo": null},
+  {"diff_id": "databricks-2026-12-17T07", "kind": "new_feature", "why": "“Unity Ontology & Search” was added to the GenAI product list with no pricing change.", "detail": null, "record": null, "promo": null},
+  {
+   "diff_id": "agora-2026-12-17T07",
+   "kind": "price_increase",
+   "why": "Recording rose from $0.99 per 1,000 minutes (covered by the 10,000 free RTC minutes) to $1.49 per 1,000 audio minutes, billed from the first minute.",
+   "detail": "line",
+   "record": {
+    "group": "up",
+    "delta": "+51%",
+    "short": "Recording rises from $0.99 to $1.49 per 1,000 minutes and no longer draws on the 10,000 free RTC minutes each month.",
+    "pattern": "Price increase",
+    "seg": "B2B",
+    "ai": false,
+    "planLevel": "all",
+    "reach": 2,
+    "magnitude": {"low": 51, "high": 51, "basis": "unit price"}
+   },
+   "promo": null
+  }
+ ]
+}

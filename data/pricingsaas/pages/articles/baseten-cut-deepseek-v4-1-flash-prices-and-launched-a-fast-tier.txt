@@ -1,0 +1,41 @@
+Skip to content
+Sign in
+⌘K
+Sign inGet started
+Back
+Pricing briefing
+B
+Baseten
+PRICE DECREASE
+Baseten cut DeepSeek V4.1 Flash prices and launched a Fast tier
+By Rob Litterst, Co-founder, PricingSaaS
+Published Dec 17, 2026
+Baseten cut its DeepSeek V4.1 Flash 1214 token prices across the board.
+See before and after
+Enlarge
+Baseten’s pricing page · Change detected Dec 17, 2026
+What changed
+Per Baseten's pricing page as of Dec 17, 2026, the 'DeepSeek V4.1 Flash 1214' row's input, cached-input and output rates dropped from $0.30, $0.007 and $1.20 to $0.25, $0.005 and $1.00 per 1M tokens, while a new 'DeepSeek V4.1 Flash 1214 Fast' row appeared above it priced higher at $0.50, $0.01 and $2.00 per 1M tokens. The same pricing page, also as of Dec 17, 2026, lists a 'DeepSeek V4.1 Flash 1017' row at $0.30 per 1M input tokens, the rate Baseten set when it added that model on Oct 18, 2026.
+Why it matters
+Cutting DeepSeek V4.1 Flash 1214's price across input, cached input and output at once, while adding a pricier Fast tier right next to it, is Baseten packaging speed as a premium: the same intelligence at a lower default price, with a faster path available for teams willing to pay more per token. Pulse tracked 23 Baseten pricing changes in the last 365 days, including 21 in the last 90 days, a gap of about 7 days between changes on average, and this move follows Baseten's Dec 16, 2026 increase to its L4 and RTX-PRO-6000 GPU prices, so Baseten is repricing model serving and infrastructure in the same week. For a team evaluating inference vendors, the takeaway is that sticker prices here are a moving target: benchmark on total spend across a realistic token mix, not the headline per-token rate on launch day. Watch whether the new Fast tier becomes the default once more customers adopt it.
+In context
+Pulse's pattern lens logs ten changes to Baseten's token pricing under the credits-and-usage-billing lens, from GLM-5.4 landing on Model APIs on Dec 2, 2026 [[baseten/2026D336]] to Reflection Beam's cut on Oct 21, 2026 [[baseten/2026D294]] — this DeepSeek V4.1 Flash repricing is just the newest entry in a company that revises token rates almost as often as it adds new models. Pulse tracked 677 credits-and-usage-billing changes out of 5,315 total — 12.7% — across 376 companies in the last 180 days, led by Pika (16) and Lambdatest (15); Lumaai itself raised one image-model price on Dec 16, 2026 while cutting another the day before [[lumaai/2026D350]] [[lumaai/2026D349]], the same mixed-signal pattern Baseten is showing here. The sharper read: a model getting cheaper while a pricier Fast tier appears beside it lets Baseten sell speed as the premium, from a company that revises token rates almost as often as it adds models.
+Common questions
+How do we size the Fast tier's cost for our own usage?
+Multiply the Fast tier's per-1M rate for prefill, cached and output tokens by your monthly volume in each category and compare it with what you'd pay on the standard rate today — Baseten didn't publish a single blended price, so the formula is the only way to size it for your own token mix.
+Is the 1017 row's $0.30 price new, or has Baseten shown it before?
+Pulse's record shows Baseten first listed this 1017 checkpoint at a $0.30 input rate on Oct 18, 2026, so this update keeps that number rather than introducing a new one; it's the other checkpoint whose price actually moved today.
+Sources
+Pulse: Baseten pricing changes, Dec 17, 2026pricingsaas.com/companies/baseten/diffs/2026D351
+Baseten pricing pagebaseten.co/pricing
+Keep exploring
+All changes from BasetenAll pricing news
+I
+Intercom
+Intercom ran a live pricing test on its startup discount
+S
+Stripe
+Stripe added Instant Payouts for platforms
+B
+Baseten
+Baseten added RTX-PRO-6000 GPUs and boosted B200 memory

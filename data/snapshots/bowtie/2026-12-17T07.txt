@@ -1,0 +1,102 @@
+=== https://www.bowtie.security/pricing ===
+Sovereign ZTNA
+Download
+Get a demo
+×
+Product
+Pricing
+Security
+Blog
+Company
+Docs
+Download Agent
+Switch to light mode
+Book a technical demo
+Try private access free
+Pricing // List Rates (USD)
+Per-user pricing.
+No traffic metering.
+Controllers run on customer-provided infrastructure. Prices below are USD list rates per active user (employees and contractors with enrolled devices), with annual billing terms confirmed on quote.
+Tier 01 // Evaluate
+Free
+Evaluate private access with up to 3 users and 2 Controllers.
+$0
+Up to 3 users, no card required
+Try private access free
+Up to 3 users and 2 devices per user
+2 Controllers in your environment
+Zero Trust policy engine
+Always-on endpoint agent and Smart DNS
+SSO with Okta, Entra ID, and OIDC
+You run the Controllers and store access logs
+Tier 02 // Up to 250 users
+Essentials
+Private access for up to 250 users across four Controllers.
+$11
+USD per user / month
+Book a technical demo
+Everything in Free
+Up to 250 users and 3 devices per user
+Up to 4 Controllers across sites or clouds
+Full REST API access
+Terraform provider for infrastructure as code
+Tier 03 // Multi-site deployments
+Enterprise
+Deploy across sites with HA failover, BGP, and audit exports.
+$19
+USD per user / month
+Book a technical demo
+Everything in Essentials
+Unlimited users, devices, and Controllers
+Multi-Controller high-availability failover and BGP
+Site-to-site networking (Bowtie Fabric)
+Device posture and just-in-time access policies
+MDM rollout (Jamf, Intune, Kandji) and DNS observability
+SIEM streaming and compliance audit exports
+Worked example: 100 users, two sites
+List-price arithmetic for 100 Essentials users running private access plus on-device Secure Web Gateway across up to four Controllers. Add Enterprise instead ($1,900/mo base) if you need automatic HA failover, site-to-site networking, BGP, or SIEM exports. Support plans and customer cloud hosting are separate.
+100 × $11 Essentials = $1,100 / mo
+100 × $3 On-device SWG = $300 / mo
+Platform subtotal = $1,400 / mo
++ Standard Support (opt.) = $2,400 / mo
+Optional Add-Ons & Support
+On-device SWG, Guest Access, and Support.
+Paid add-ons pair with Essentials or Enterprise plans. Support plans are licensed separately from software seats and billed at flat monthly rates regardless of seat count.
+Add-On / Plan
+List Rate (USD)
+What Is Included & Scope
+On-device Secure Web Gateway
+$3 per user / month
+54 threat and content categories updated hourly, per-team AI service domain controls (OpenAI, Anthropic, Google AI), and local phishing/malware blocking on each device.
+Guest Access (Full: Web, SSH, Windows desktop)
+$30,000 / yr (25 systems)
+$50,000 / yr (100 systems)
+$75,000 / yr (250 systems)
+Unlimited external guests with browser access to one protected system per grant, approvals, time limits, and recording for terminal and desktop sessions. Windows desktop sessions are excluded in FIPS 140-3 mode. Contact sales for pilot options.
+Guest Access (Web-only)
+Half price of Full Guest Access tiers
+Same unlimited external guest model scoped to internal web applications only (no SSH terminal or Windows desktop sessions).
+Support (Flat Monthly)
+Standard: $1,000 / mo
+Enterprise: $2,500 / mo
+Enterprise Premium: $3,500 / mo
+Standard: email and community support. Enterprise: priority support plus hosted Slack channel. Enterprise Premium: priority support, hosted Slack, and a contractual SLA. Software Enterprise license is separate from Support tiers.
+FAQ
+Frequently asked questions.
+What does Bowtie receive?
+Private app traffic travels through a Controller you operate. Site traffic runs between your Controllers. Web filtering happens on the device. Bowtie’s network stays out of these traffic paths. Controllers send operational telemetry to Bowtie by default. Administrators can review the fields and turn off periodic reporting in Controller settings.
+How do Controller counts differ from HA and BGP?
+Free includes 2 Controllers and Essentials includes up to 4 Controllers so you can deploy near different sites or clouds. Automated multi-Controller high-availability failover, site-to-site networking (Bowtie Fabric), and BGP route advertisement require Enterprise.
+How does Bowtie support ITAR and CMMC reviews?
+You choose where Controllers run and where access logs are exported, keeping private application traffic and encryption keys inside your controlled environment. Map those host locations and operator controls to your ITAR, EAR, or CMMC L2 boundary requirements.
+What counts as a protected system in Guest Access?
+Each internal web app, SSH host, or Windows desktop published to external guests counts as one protected system. A guest grant limits a contractor to one approved system per session, while your purchased tier sets how many total systems your team can publish across all external partners.
+How fast is evaluation and rollout?
+Booting a preconfigured Controller VM via cloud-init takes minutes once network prerequisites are ready. Connecting a first sample app typically takes under an hour; full production rollout scales with Terraform and MDM.
+Do I need a credit card to evaluate?
+No. Free includes up to 3 users and 2 Controllers with no payment details required. Follow the free evaluation guide or email sales@bowtie.works for a quote.
+Trace traffic and size your deployment with an engineer.
+Walk through seat counts, Controller placement, and add-ons in a 45-minute session, or start evaluating on your own infrastructure today.
+Book a technical demo
+Try private access free
+Direct quote or procurement questions: sales@bowtie.works

@@ -1,0 +1,256 @@
+{
+ "type": "reports",
+ "run": "2026-12-17T07",
+ "items": [
+  {
+   "report_id": "wisprflow:2026-W52",
+   "company": "wispr-flow",
+   "new_company": null,
+   "kind": "new_feature",
+   "why": "Linux added as a supported platform for Dictation and Notetaker; no price or plan allowance changed.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "warp:2026-W52",
+   "company": "warp",
+   "new_company": null,
+   "kind": "promo",
+   "why": "The 'Building a factory for your team?' offer (free Factories credits and a 30-minute specialist call for teams of 10+ engineers) disappeared from the pricing page; plan prices are unchanged.",
+   "detail": "line",
+   "record": null,
+   "promo": {
+    "kind": "ended",
+    "text": "Offer of free Factories credits and a 30-minute specialist call for teams of 10+ engineers removed"
+   }
+  },
+  {
+   "report_id": "vercel:2026-W52",
+   "company": "vercel",
+   "new_company": null,
+   "kind": "new_feature",
+   "why": "A Security Review row was added to the Vercel Agent feature list; no price, plan or usage metric changed.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "n8n:2026-W52",
+   "company": "n8n",
+   "new_company": null,
+   "kind": "feature_move",
+   "why": "Enterprise Assistant credits cell changed from N/A to BYOK (bring your own key); Starter and Pro allowances unchanged.",
+   "detail": "card",
+   "record": {
+    "group": "pack",
+    "delta": "BYOK on Enterprise",
+    "short": "n8n’s Enterprise AI credits cell changes from N/A → BYOK (bring your own key); Starter and Pro credit limits stay the same.",
+    "pattern": "AI costs pass through",
+    "seg": "B2B",
+    "ai": true,
+    "planLevel": "enterprise",
+    "reach": 1,
+    "plan": "Enterprise",
+    "deltaSub": "Enterprise AI credits",
+    "headline": "n8n’s pricing page now shows BYOK instead of N/A for Enterprise AI credits, while Starter (1,600 a month) and Pro (up to 9,600 a month) are unchanged.",
+    "rows": [
+     [
+      "Enterprise, AI credits",
+      "N/A",
+      "BYOK"
+     ]
+    ],
+    "who": "Enterprise customers; Starter and Pro are not affected.",
+    "stated": null,
+    "statedUrl": null,
+    "read": "Letting Enterprise teams use their own model key probably moves inference cost off n8n and onto the customer. This is our inference from a single table cell; the page gives no detail on how BYOK works.",
+    "caveat": "Only one cell changed (N/A → BYOK); the terms of BYOK are not shown in the saved text.",
+    "model": "Usage",
+    "modelBefore": "Usage",
+    "modelAfter": "Usage",
+    "appliesTo": "unknown",
+    "magnitude": null
+   },
+   "promo": null
+  },
+  {
+   "report_id": "mindsdb:2026-W52",
+   "company": "mindsdb",
+   "new_company": null,
+   "kind": "free_plan",
+   "why": "Free plan no longer includes Jev/Decisions-API access; free use is limited to MindsHub Agents chat and all API calls are billed from the prepaid balance (a new GPT-6.3 Astra model row was also added).",
+   "detail": "line",
+   "record": {
+    "group": "up",
+    "delta": "Free narrowed",
+    "short": "MindsDB’s Free plan drops Jev/Decisions-API access, leaving MindsHub Agents chat only, and API calls are billed from the prepaid balance.",
+    "pattern": "Free plans as funnels",
+    "seg": "B2B",
+    "ai": true,
+    "planLevel": "free",
+    "reach": 2
+   },
+   "promo": null
+  },
+  {
+   "report_id": "klaviyo:2026-W52",
+   "company": "klaviyo",
+   "new_company": null,
+   "kind": "wording",
+   "why": "Customer Agent add-on selector now opens at 75 resolutions ($50) instead of 1,000 ($700); the price ladder is unchanged, so the default selection changed, not the price.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "intercom:2026-W52",
+   "company": "intercom",
+   "new_company": null,
+   "kind": "feature_move",
+   "why": "SSO & identity management moved from the Expert-only list to the Essential tier; Expert now lists Workload management in that slot.",
+   "detail": "card",
+   "record": {
+    "group": "down",
+    "delta": "SSO → Essential",
+    "short": "Intercom moves SSO & identity management from Expert-only to the Essential tier’s feature list.",
+    "pattern": "Bundling",
+    "seg": "B2B",
+    "ai": false,
+    "planLevel": "entry",
+    "reach": 2,
+    "plan": "Essential",
+    "deltaSub": "SSO availability by plan",
+    "headline": "Intercom’s pricing page now lists SSO & identity management on the Essential tier instead of Expert only, and Expert’s vacated slot lists Workload management.",
+    "rows": [
+     [
+      "SSO & identity management",
+      "Expert-only",
+      "Essential tier’s feature list"
+     ],
+     [
+      "Expert tier, vacated slot",
+      "SSO & identity management",
+      "Workload management"
+     ]
+    ],
+    "who": "Essential customers gain SSO on the page; Expert customers no longer see it as an Expert exclusive. Prices are unchanged.",
+    "stated": null,
+    "statedUrl": null,
+    "read": "Moving SSO down removes a common reason to upgrade from the entry plan, which may help Intercom win security-conscious smaller teams. This is our inference.",
+    "caveat": "Based on the page listing; the saved text does not say whether SSO has usage or seat limits on Essential.",
+    "model": "Seat",
+    "modelBefore": "Seat",
+    "modelAfter": "Seat",
+    "appliesTo": "unknown",
+    "magnitude": null
+   },
+   "promo": null
+  },
+  {
+   "report_id": "fireworks:2026-W52",
+   "company": "fireworks-ai",
+   "new_company": null,
+   "kind": "new_feature",
+   "why": "New Specialized Model Inference plan (pay per token at the base model’s rates, Standard and Priority serving, no idle charges, no commitment); no new number and no existing price changed.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "elevenlabs:2026-W52",
+   "company": "elevenlabs",
+   "new_company": null,
+   "kind": "feature_move",
+   "why": "Scale swaps 3 Workspace seats and Team Collaboration for 660 Custom Voice Slots and Service Account API Keys; Business drops its 10 Workspace seats line.",
+   "detail": "line",
+   "record": {
+    "group": "pack",
+    "delta": "Seats → voice slots",
+    "short": "ElevenLabs Scale swaps 3 Workspace seats and Team Collaboration for 660 Custom Voice Slots and Service Account API Keys, and Business drops its 10 Workspace seats line.",
+    "pattern": "Unbundling",
+    "seg": "Both",
+    "ai": true,
+    "planLevel": "top",
+    "reach": 1
+   },
+   "promo": null
+  },
+  {
+   "report_id": "captions:2026-W52",
+   "company": "captions",
+   "new_company": null,
+   "kind": "free_plan",
+   "why": "Free plan now includes up to 200 non-renewing credits where AI usage credits previously read None; Frontier 2x/4x prices were also shown for the first time (a reveal, not a change).",
+   "detail": "line",
+   "record": {
+    "group": "down",
+    "delta": "Free: 200 credits",
+    "short": "Captions’ Free plan now includes up to 200 non-renewing credits, where AI usage credits previously read None.",
+    "pattern": "Free plans as funnels",
+    "seg": "B2C",
+    "ai": true,
+    "planLevel": "free",
+    "reach": 3
+   },
+   "promo": null
+  },
+  {
+   "report_id": "baseten:2026-W52#3",
+   "company": "baseten",
+   "new_company": null,
+   "kind": "price_cut",
+   "why": "DeepSeek V4.1 Flash 1214 token rates cut from $0.30/$0.007/$1.20 to $0.25/$0.005/$1.00 per 1M; a pricier Fast row was added beside it. Not related to the existing GPU-price records.",
+   "detail": "line",
+   "record": {
+    "group": "down",
+    "delta": "−17% / −29% / −17%",
+    "short": "Baseten cuts DeepSeek V4.1 Flash 1214 input, cached-input and output rates from $0.30/$0.007/$1.20 to $0.25/$0.005/$1.00 per 1M tokens.",
+    "pattern": "Price cut",
+    "seg": "B2B",
+    "ai": true,
+    "planLevel": "all",
+    "reach": 1
+   },
+   "promo": null
+  },
+  {
+   "report_id": "mindsdb:2026-W51",
+   "company": "mindsdb",
+   "new_company": null,
+   "kind": "free_plan",
+   "why": "MindsHub Air is now free only inside MindsHub Agents, with API use billed at listed rates (previously free within limits via Agents or API); a paid-only voice models section was also added.",
+   "detail": "line",
+   "record": {
+    "group": "up",
+    "delta": "Free narrowed",
+    "short": "MindsDB’s Free tier now covers MindsHub Air only in MindsHub Agents, with API use billed at listed rates; voice models are paid only.",
+    "pattern": "Free plans as funnels",
+    "seg": "B2B",
+    "ai": true,
+    "planLevel": "free",
+    "reach": 2
+   },
+   "promo": null
+  },
+  {
+   "report_id": "klaviyo:2026-W51",
+   "company": "klaviyo",
+   "new_company": null,
+   "kind": "plan_change",
+   "why": "The whole a-la-carte 'Build your own plan' / 'All products' section was removed from the pricing page; headline plan prices were unchanged.",
+   "detail": "line",
+   "record": {
+    "group": "pack",
+    "delta": "Build-your-own removed",
+    "short": "Klaviyo removes the a-la-carte ‘Build your own plan’ section (AI agents, Helpdesk, Personalization, Advanced Data Platform) from its pricing page; headline plan prices are unchanged.",
+    "pattern": "Tier consolidation",
+    "seg": "B2B",
+    "ai": true,
+    "planLevel": "add-on",
+    "reach": 2
+   },
+   "promo": null
+  }
+ ]
+}
