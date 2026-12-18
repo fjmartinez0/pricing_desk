@@ -1,0 +1,44 @@
+Skip to content
+Sign in
+⌘K
+Sign inGet started
+Back
+Pricing briefing
+D
+Docker
+PACKAGING CHANGE
+Docker launched its sbx+ cloud sandbox and inference bundle
+By Rob Litterst, Co-founder, PricingSaaS
+Published Dec 18, 2026
+Docker launched a $20 sbx+ bundle with a cloud sandbox and inference credits.
+See before and after
+Enlarge
+Docker’s pricing page · Change detected Dec 18, 2026
+SBX+·first seen Dec 18, 2026
+What changed
+Docker added a new "sbx+" plan to its Sandboxes pricing page, priced at $20 per month as of Dec 18, 2026, sitting between the free-to-start "sbx flex" usage plan and the custom-priced AI Governance tier. On that same page, sbx+ bundles everything in sbx flex with one always-on cloud sandbox, $30 of monthly inference credit, and a $250 compute credit good through January 2027, after which usage reverts to sbx flex's metered rates. Docker's pricing page also added a new per-token Inference rate card the same day, covering GLM-5.3, GLM-5.3 Flash, Kimi K3.1 Pro and DeepSeek V4.1 Flash.
+Why it matters
+For a product leader selling compute or inference by usage, sbx+ is a bet that packaging, not the unit price, is what gets usage-based buyers to commit: at $20 a month per Docker's pricing page on Dec 18, 2026, it undercuts what a solo developer or small team would likely run up on pay-as-you-go sandboxes and inference alone. Docker is also using credits as the wedge rather than a flat feature list: $30 of inference and a $250 compute credit through January 2027, both from the same page, give a trial-like runway inside a paid plan, a pattern Pulse has tracked across three changes to Docker's own Sandboxes credits line since Sep 28, 2026. For a team sizing its own bundle, the number that matters is the price Docker is charging today, not the per-unit rate card alone. Watch whether the "limited-time offer" framing on sbx+ survives past January 2027, or whether Docker turns it into a standing plan once the introductory credits lapse.
+In context
+Per Pulse's tracking, Docker has made nine pricing changes in the last year and six changes in the last 90 days, roughly every 76 days — this change lands 28 days after it rebuilt Cloud Sandboxes on Nov 20, 2026 around a $0.07-per-vCPU-hour rate card. The $250 credit has already flickered on and off the page across three changes this fall: added Sep 28, 2026, pulled Oct 27, restored Oct 28 — now it's folded into a paid plan, not a promo banner. That fits a wider shift: Pulse tracked 678 credits-and-usage-billing changes across 376 companies in the last 180 days, led by Pika, Lambdatest and Lumaai, including Lumaai's back-to-back repricing this month (Dec 16, 2026) and Braintrustdata's flat per-credit overage rate (Dec 14, 2026). The sharper read: Docker is using a credit allowance to bridge the gap between seat and usage pricing the way AI-native vendors do, not its usual container-platform peers.
+Common questions
+How would I size sbx+ for my own team?
+Count how many Docker Sandboxes workspaces your team will keep running in parallel — that is the multiplier for sbx+, not your seat count, since Docker ties the bundle to the workspace rather than the user. Watch the clock on the included allowance too: once it runs out partway through a billing cycle, the overflow shifts to Docker's metered pricing, so budget a buffer rather than assuming the bundle covers everything.
+Is this part of a wider pattern or a one-off for Docker?
+It lines up with a sector-wide shift toward credit-based bundles over pure per-unit pricing. What the record can't yet show is whether Docker treats the compute credit as a one-time incentive or quietly renews it once the current deadline passes, the way some AI vendors do with recurring "limited-time" offers.
+What does the record not tell us here?
+Docker hasn't said why sbx+ launched now, and the page's "limited-time offer" badge names no end date beyond the compute credit's January cutoff, so whether the plan holds at today's price afterward isn't something Pulse's record can show yet.
+Sources
+Pulse: Docker pricing changes, Dec 18, 2026pricingsaas.com/companies/docker/diffs/2026D352
+Docker pricing pagedocker.com/pricing
+Keep exploring
+All changes from DockerAll pricing news
+M
+MindsDB
+MindsDB narrowed its Free plan to Agents chat only
+C
+Cerebras
+Cerebras added a new model to its Developer tier rate table
+P
+Postman
+Postman launched a For agents pricing track

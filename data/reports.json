@@ -126857,7 +126857,7 @@
    "first_seen_run": "2026-12-17T07",
    "status": "decided",
    "attempts": 0,
-   "waits": 2,
+   "waits": 3,
    "company": "intercom",
    "decision": {
     "kind": "feature_move",
@@ -127089,7 +127089,7 @@
    "first_seen_run": "2026-12-17T07",
    "status": "decided",
    "attempts": 0,
-   "waits": 2,
+   "waits": 3,
    "company": "klaviyo",
    "decision": {
     "kind": "plan_change",
@@ -127128,7 +127128,7 @@
    "first_seen_run": "2026-12-17T07",
    "status": "decided",
    "attempts": 0,
-   "waits": 2,
+   "waits": 3,
    "company": "n8n",
    "decision": {
     "kind": "feature_move",
@@ -127315,6 +127315,520 @@
    },
    "outcome": "added mindsdb-2026w51",
    "decided_run": "2026-12-17T07"
+  },
+  {
+   "report_id": "lumaai:2026-W52#3",
+   "ps_slug": "lumaai",
+   "week": "2026-W52",
+   "change_date": "2026-12-18",
+   "urls": [
+    "https://pricingsaas.com/companies/lumaai/diffs/2026D352"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/lumaai__2026D352.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/lumaai-raised-prices-for-its-gpt-image-flare-and-sunburst-models.txt"
+   ],
+   "title": "Luma AI adds Gemini Nano Banana 3 image model, from 13 to 121 credits — Dec 18, 2026 · PricingSaaS Pulse",
+   "first_seen_run": "2026-12-18T07",
+   "status": "done",
+   "attempts": 0,
+   "waits": 0,
+   "company": "lumaai",
+   "decision": {
+    "kind": "new_feature",
+    "why": "This diff only adds a new Gemini Nano Banana 3 image model row (13 to 121 credits) to the cost table without changing existing prices; the GPT Image 2.6 changes are already recorded in lumaai-2026w52 and lumaai-2026w52-2.",
+    "detail": "line",
+    "record": null,
+    "promo": null
+   },
+   "outcome": "dropped (new_feature)",
+   "decided_run": "2026-12-18T07"
+  },
+  {
+   "report_id": "elevenlabs:2026-W52#2",
+   "ps_slug": "elevenlabs",
+   "week": "2026-W52",
+   "change_date": "2026-12-18",
+   "urls": [
+    "https://pricingsaas.com/companies/elevenlabs/diffs/2026D352"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/elevenlabs__2026D352.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/elevenlabs-specified-its-free-plan-limits.txt"
+   ],
+   "title": "ElevenLabs: Free plan limits specified - 10 min audio, 90 languages, +more — Dec 18, 2026 · PricingSaaS Pulse",
+   "first_seen_run": "2026-12-18T07",
+   "status": "done",
+   "attempts": 0,
+   "waits": 0,
+   "company": "elevenlabs",
+   "decision": {
+    "kind": "wording",
+    "why": "Free plan comparison cells changed from the generic label 'Limited' to specific values (about 10 min/mo, 90 languages, 3 voice slots, 128kbps, 2 concurrent requests); the saved text shows no evidence that an allowance actually moved, only that existing limits are now disclosed.",
+    "detail": "line",
+    "record": null,
+    "promo": null
+   },
+   "outcome": "dropped (wording)",
+   "decided_run": "2026-12-18T07"
+  },
+  {
+   "report_id": "intercom:2026-W52#2",
+   "ps_slug": "intercom",
+   "week": "2026-W52",
+   "change_date": "2026-12-18",
+   "urls": [
+    "https://pricingsaas.com/companies/intercom/diffs/2026D352"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/intercom__2026D352.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/intercom-split-tested-its-early-stage-discount.txt"
+   ],
+   "title": "Intercom cuts Early Stage discount to 93%, lifting example cost to $65/mo — Dec 18, 2026 · PricingSaaS Pulse",
+   "first_seen_run": "2026-12-18T07",
+   "status": "done",
+   "attempts": 0,
+   "waits": 0,
+   "company": "intercom",
+   "decision": {
+    "kind": "duplicate",
+    "why": "The Early Stage discount 96% → 93% (example Essential cost $30 → $65/mo) is already recorded as intercom-2026w51; PricingSaaS history shows this discount flipping between 93% and 96% repeatedly, so it looks like a test.",
+    "detail": "line",
+    "record": null,
+    "promo": null
+   },
+   "outcome": "dropped (duplicate)",
+   "decided_run": "2026-12-18T07"
+  },
+  {
+   "report_id": "monday:2026-W52",
+   "ps_slug": "monday",
+   "week": "2026-W52",
+   "change_date": "2026-12-17",
+   "urls": [
+    "https://pricingsaas.com/companies/monday/diffs/2026D351"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/monday__2026D351.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/intercom-split-tested-its-early-stage-discount.txt"
+   ],
+   "title": "monday.com cuts Pro to $190, swaps first-year discount for ongoing offer — Dec 17, 2026 · PricingSaaS Pulse",
+   "first_seen_run": "2026-12-18T07",
+   "status": "decided",
+   "attempts": 0,
+   "waits": 1,
+   "company": "monday-com",
+   "decision": {
+    "kind": "promo",
+    "why": "Annual-billing 'First year discount' ($30/$40/$50) was replaced by an ongoing 'Special offer' (-$10/-$20/-$30 off/month), so the displayed 10-seat totals fell (Basic $100 → $90, Standard $140 → $120, Pro $220 → $190); this is a discount change, not a confirmed list-price cut. The attached article file belongs to Intercom and was ignored.",
+    "detail": "line",
+    "record": null,
+    "promo": {
+     "kind": "changed",
+     "text": "First-year discount replaced by an ongoing special offer on annual billing: Basic $100 → $90, Standard $140 → $120, Pro $220 → $190 for 10 seats per month"
+    }
+   },
+   "outcome": null,
+   "decided_run": "2026-12-18T07"
+  },
+  {
+   "report_id": "krea:2026-W52#2",
+   "ps_slug": "krea",
+   "week": "2026-W52",
+   "change_date": "2026-12-18",
+   "urls": [
+    "https://pricingsaas.com/companies/krea/diffs/2026D352"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/krea__2026D352.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/krea-deepened-its-yearly-discount-promo.txt"
+   ],
+   "title": "Krea launches limited-time 70% off promo; yearly discount jumps from 40% to 70% — Dec 18, 2026 · PricingSaaS Pulse",
+   "first_seen_run": "2026-12-18T07",
+   "status": "done",
+   "attempts": 0,
+   "waits": 0,
+   "company": "krea",
+   "decision": {
+    "kind": "limit_change",
+    "why": "Max monthly allotment cut from 60,000 to 40,000 units, alongside a limited-time 70% off promo (yearly discount 40% → 70%) that lowers displayed prices; the allotment cut is the kept change, the promo is not recorded separately.",
+    "detail": "line",
+    "record": {
+     "group": "up",
+     "delta": "−33%",
+     "short": "Krea cut the Max plan’s monthly allotment from 60,000 to 40,000 units while a limited-time 70% off promo lowered the displayed price.",
+     "pattern": "Limits tighten",
+     "seg": "Both",
+     "ai": true,
+     "planLevel": "mid",
+     "reach": 2
+    },
+    "promo": null
+   },
+   "outcome": "added krea-2026w52",
+   "decided_run": "2026-12-18T07"
+  },
+  {
+   "report_id": "together:2026-W52",
+   "ps_slug": "together",
+   "week": "2026-W52",
+   "change_date": "2026-12-18",
+   "urls": [
+    "https://pricingsaas.com/companies/together/diffs/2026D352"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/together__2026D352.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/together-cut-its-glm-5-3-us-pinned-price.txt"
+   ],
+   "title": "Together AI cuts GLM-5.3 US geo-pinned prices 10%, adds DeepSeek V4.1 Flash — Dec 18, 2026 · PricingSaaS Pulse",
+   "first_seen_run": "2026-12-18T07",
+   "status": "done",
+   "attempts": 0,
+   "waits": 0,
+   "company": "together-ai",
+   "decision": {
+    "kind": "duplicate",
+    "why": "GLM-5.3 US geo-pinned 10% cut (input $1.75 → $1.575, output $5.50 → $4.95) is already recorded as together-ai-2026w52; the DeepSeek V4.1 Flash Fast tier is only a new model row.",
+    "detail": "line",
+    "record": null,
+    "promo": null
+   },
+   "outcome": "dropped (duplicate)",
+   "decided_run": "2026-12-18T07"
+  },
+  {
+   "report_id": "fal:2026-W52",
+   "ps_slug": "fal",
+   "week": "2026-W52",
+   "change_date": "2026-12-18",
+   "urls": [
+    "https://pricingsaas.com/companies/fal/diffs/2026D352"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/fal__2026D352.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/fal-raised-its-video-model-prices.txt"
+   ],
+   "title": "fal video prices climb: H3 Max Turbo jumps from $0.015 to $0.04/sec — Dec 18, 2026 · PricingSaaS Pulse",
+   "first_seen_run": "2026-12-18T07",
+   "status": "done",
+   "attempts": 0,
+   "waits": 0,
+   "company": "fal",
+   "decision": {
+    "kind": "price_increase",
+    "why": "Per-second video prices rose on three existing models (H3 Max Turbo $0.015 → $0.04, H3 Max $0.05/$0.03 → $0.08, Kling v3 Pro $0.14 → $0.17); two new video models were added alongside.",
+    "detail": "card",
+    "record": {
+     "group": "up",
+     "delta": "+167%",
+     "short": "fal raised per-second video prices: H3 Max Turbo $0.015 → $0.04, H3 Max $0.05 and $0.03 → $0.08, Kling v3 Pro $0.14 → $0.17.",
+     "pattern": "Price increase",
+     "seg": "B2B",
+     "ai": true,
+     "planLevel": "all",
+     "reach": 2,
+     "plan": "Video Model APIs",
+     "deltaSub": "H3 Max Turbo, per second",
+     "headline": "fal raised per-second prices on three existing video models, with H3 Max Turbo going from $0.015 to $0.04.",
+     "rows": [
+      [
+       "H3 Max Turbo, per second",
+       "$0.015",
+       "$0.04"
+      ],
+      [
+       "H3 Max, per second",
+       "$0.05 / $0.03",
+       "$0.08"
+      ],
+      [
+       "Kling v3 Pro, per second",
+       "$0.14",
+       "$0.17"
+      ]
+     ],
+     "who": "Anyone calling these video models through fal’s API at pay-as-you-go rates.",
+     "stated": null,
+     "statedUrl": null,
+     "read": "Three video models were repriced upward in one move, which suggests fal is still searching for stable rates on this category. Teams with video features built on these models should rework their unit costs.",
+     "caveat": "The saved text also shows the current page listing MiniMax H3 Max at $0.05 per second, which does not match the $0.08 in the diff, so the H3 Max row may be partial or tier-specific.",
+     "model": "Usage",
+     "modelBefore": "Usage",
+     "modelAfter": "Usage",
+     "appliesTo": "all",
+     "magnitude": {
+      "low": 21,
+      "high": 167,
+      "basis": "unit price"
+     }
+    },
+    "promo": null
+   },
+   "outcome": "corroborates fal-2026w52",
+   "decided_run": "2026-12-18T07"
+  },
+  {
+   "report_id": "manus:2026-W52",
+   "ps_slug": "manus",
+   "week": "2026-W52",
+   "change_date": "2026-12-18",
+   "urls": [
+    "https://pricingsaas.com/companies/manus/diffs/2026D352"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/manus__2026D352.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/manus-added-a-free-video-pass-promo.txt"
+   ],
+   "title": "Manus offers free MAGI-2 video passes: 1 per $20 spent, up to 10 on Max — Dec 18, 2026 · PricingSaaS Pulse",
+   "first_seen_run": "2026-12-18T07",
+   "status": "decided",
+   "attempts": 0,
+   "waits": 1,
+   "company": "manus",
+   "decision": {
+    "kind": "promo",
+    "why": "New time-limited Free Video Pass: 1 pass per $20 spent (1 hr of MAGI-2 video generation), 1 pass listed for Pro and 10 for Max; no list price changed.",
+    "detail": "line",
+    "record": null,
+    "promo": {
+     "kind": "new",
+     "text": "Free Video Pass: 1 pass per $20 spent (1 hr MAGI-2 video generation), up to 10 on Max, limited time"
+    }
+   },
+   "outcome": null,
+   "decided_run": "2026-12-18T07"
+  },
+  {
+   "report_id": "pika:2026-W52",
+   "ps_slug": "pika",
+   "week": "2026-W52",
+   "change_date": "2026-12-18",
+   "urls": [
+    "https://pricingsaas.com/companies/pika/diffs/2026D352"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/pika__2026D352.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/pika-cut-kling-video-costs-and-raised-gpt-sunburst-image-costs.txt"
+   ],
+   "title": "Pika: Kling 4.0 generation cost cut, GPT Sunburst image costs rise — Dec 18, 2026 · PricingSaaS Pulse",
+   "first_seen_run": "2026-12-18T07",
+   "status": "done",
+   "attempts": 0,
+   "waits": 0,
+   "company": "pika",
+   "decision": {
+    "kind": "price_increase",
+    "why": "Kling 4.0 clip cost cut 118 → 94 credits while GPT 2.6 Sunburst images rose 3 → 5 and GPT 2.5 Sunburst 1 → 2 credits; a different change from the W51 Seedance record.",
+    "detail": "line",
+    "record": {
+     "group": "pack",
+     "delta": "−20% / +67%",
+     "short": "Pika cut the Kling 4.0 clip cost from 118 to 94 credits and raised GPT 2.6 Sunburst images from 3 to 5 credits and GPT 2.5 Sunburst from 1 to 2 credits.",
+     "pattern": "Price increase",
+     "seg": "B2C",
+     "ai": true,
+     "planLevel": "all",
+     "reach": 2
+    },
+    "promo": null
+   },
+   "outcome": "added pika-2026w52",
+   "decided_run": "2026-12-18T07"
+  },
+  {
+   "report_id": "anthropic:2026-W52",
+   "ps_slug": "anthropic",
+   "week": "2026-W52",
+   "change_date": "2026-12-18",
+   "urls": [
+    "https://pricingsaas.com/companies/anthropic/diffs/2026D352"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/anthropic__2026D352.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/anthropic-opened-claude-sheets-and-whiteboards-to-free-plan-users.txt"
+   ],
+   "title": "Anthropic opens Claude Sheets and Whiteboards to Free plan users — Dec 18, 2026 · PricingSaaS Pulse",
+   "first_seen_run": "2026-12-18T07",
+   "status": "done",
+   "attempts": 0,
+   "waits": 0,
+   "company": "anthropic",
+   "decision": {
+    "kind": "feature_move",
+    "why": "Claude Sheets and Whiteboards (beta) moved from Pro-and-up to also being listed on the Free plan; Pro's bullet was cut from 'Claude Data, plus Sheets and Whiteboards (beta)' to 'Claude Data'.",
+    "detail": "card",
+    "record": {
+     "group": "down",
+     "delta": "Now on Free",
+     "short": "Claude Sheets and Whiteboards, previously listed only with Pro and up, now appear on the Free plan.",
+     "pattern": "Free plans as funnels",
+     "seg": "Both",
+     "ai": true,
+     "planLevel": "free",
+     "reach": 3,
+     "plan": "Free",
+     "deltaSub": "Sheets and Whiteboards access",
+     "headline": "Anthropic opened Claude Sheets and Whiteboards to Free plan users and trimmed them from Pro’s feature bullet.",
+     "rows": [
+      [
+       "Free: Sheets and Whiteboards",
+       "Not offered",
+       "Included"
+      ],
+      [
+       "Pro bullet",
+       "Claude Data, plus Sheets and Whiteboards (beta)",
+       "Claude Data"
+      ]
+     ],
+     "who": "Free plan users gain access; Pro, Max and Ultra users lose nothing, as the bullet was only shortened.",
+     "stated": null,
+     "statedUrl": null,
+     "read": "Features that were a Pro draw have moved to Free again, as with Design, Slides and Docs in October. The paid gate looks to be shifting toward usage limits rather than features.",
+     "caveat": "The Free-plan listing comes from the PricingSaaS article; the saved diff itself shows only Pro’s bullet being shortened. The beta label was not confirmed as removed.",
+     "model": "Seat",
+     "modelBefore": "Seat",
+     "modelAfter": "Seat",
+     "appliesTo": "all",
+     "magnitude": null
+    },
+    "promo": null
+   },
+   "outcome": "corroborates anthropic-2026w52",
+   "decided_run": "2026-12-18T07"
+  },
+  {
+   "report_id": "docker:2026-W52",
+   "ps_slug": "docker",
+   "week": "2026-W52",
+   "change_date": "2026-12-18",
+   "urls": [
+    "https://pricingsaas.com/companies/docker/diffs/2026D352"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/docker__2026D352.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/docker-launched-its-sbx-cloud-sandbox-and-inference-bundle.txt"
+   ],
+   "title": "Docker launches $20 sbx+ bundle with cloud sandbox, $250 compute credit — Dec 18, 2026 · PricingSaaS Pulse",
+   "first_seen_run": "2026-12-18T07",
+   "status": "done",
+   "attempts": 0,
+   "waits": 0,
+   "company": "docker",
+   "decision": {
+    "kind": "plan_change",
+    "why": "New 'sbx+' bundle plan at $20/month (limited-time offer) with one always-on cloud sandbox, $30/mo inference credit and a $250 compute credit through Jan 2027, plus a new per-token Inference rate card.",
+    "detail": "card",
+    "record": {
+     "group": "pack",
+     "delta": "New tier",
+     "short": "Docker added an sbx+ bundle at $20 per month with one always-on cloud sandbox, $30 monthly inference credit and a $250 compute credit through Jan 2027.",
+     "pattern": "New tier",
+     "seg": "B2B",
+     "ai": true,
+     "planLevel": "entry",
+     "reach": 1,
+     "plan": "sbx+",
+     "deltaSub": "new sandbox and inference bundle, monthly",
+     "headline": "Docker launched a $20 per month sbx+ bundle that combines a cloud sandbox with inference and compute credits.",
+     "rows": [
+      [
+       "sbx+ bundle, per month",
+       "Not offered",
+       "$20"
+      ],
+      [
+       "Always-on cloud sandbox",
+       "Not offered",
+       "1"
+      ],
+      [
+       "Inference credit, per month",
+       "Not offered",
+       "$30"
+      ],
+      [
+       "Compute credit, through Jan 2027",
+       "Not offered",
+       "$250"
+      ]
+     ],
+     "who": "New sandbox and inference customers; existing plans are not changed.",
+     "stated": null,
+     "statedUrl": null,
+     "read": "Docker is pairing a flat monthly price with credits to bring usage-priced sandboxes and inference closer to a subscription. The credits look like an introductory incentive.",
+     "caveat": "Shown as a limited-time offer; the saved text names no end date beyond the January 2027 compute credit. The new per-token Inference rate card is mentioned but its prices are not in the saved text.",
+     "model": "Seat → Hybrid",
+     "modelBefore": "Seat",
+     "modelAfter": "Hybrid",
+     "appliesTo": "new",
+     "magnitude": null
+    },
+    "promo": null
+   },
+   "outcome": "corroborates docker-2026w52",
+   "decided_run": "2026-12-18T07"
+  },
+  {
+   "report_id": "braintrustdata:2026-W51",
+   "ps_slug": "braintrustdata",
+   "week": "2026-W51",
+   "change_date": null,
+   "urls": [
+    "https://pricingsaas.com/companies/braintrustdata/diffs/2026W51"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/braintrustdata__2026W51.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/docker-launched-its-sbx-cloud-sandbox-and-inference-bundle.txt"
+   ],
+   "title": "Braintrust switches credit overage to flat $1 per credit on paid plans — Dec 14, 2026 · PricingSaaS Pulse",
+   "first_seen_run": "2026-12-18T07",
+   "status": "done",
+   "attempts": 0,
+   "waits": 0,
+   "company": "braintrust-braintrust-dev",
+   "decision": {
+    "kind": "metering",
+    "why": "Braintrust (braintrust.dev, not the usebraintrust.com marketplace) changed credit overage on Starter and Pro from 'then token rates' to a flat +$1 per credit; the attached article file belongs to Docker and was ignored.",
+    "detail": "line",
+    "record": {
+     "group": "pack",
+     "delta": "$1 / credit",
+     "short": "Braintrust changed Starter and Pro credit overage from “then token rates” to a flat +$1 per credit beyond the included credits.",
+     "pattern": "New billing units",
+     "seg": "B2B",
+     "ai": true,
+     "planLevel": "mid",
+     "reach": 2
+    },
+    "promo": null
+   },
+   "outcome": "added braintrust-braintrust-dev-2026w51-2",
+   "decided_run": "2026-12-18T07"
   }
  ]
 }
