@@ -1,0 +1,103 @@
+{
+ "type": "changes",
+ "run": "2026-12-17T19",
+ "items": [
+  {"diff_id": "betterstack-2026-12-17T19", "kind": "wording", "why": "Notes added saying prices shown are for us-west-2, paid annually, plus pointers to a pricing API and CLI; no price or limit changed.", "detail": "line", "record": null, "promo": null},
+  {
+   "diff_id": "chargeflow-2026-12-17T19", "kind": "limit_change",
+   "why": "The “100% Alerts Guarantee” label and its promise of a credit claim for every duplicate or invalid alert were replaced by “Automatic Credit Handling”, which applies for a credit only when an alert can’t be matched to a transaction; review counts and a customer name also changed (noise).",
+   "detail": "line",
+   "record": {"group": "up", "delta": "Guarantee dropped", "short": "“100% Alerts Guarantee” (credit claim for every duplicate or invalid alert) → “Automatic Credit Handling” (credit applied for only when an alert can’t be matched to a transaction).", "pattern": "Limits tighten", "seg": "B2B", "ai": false, "planLevel": "all", "reach": 2},
+   "promo": null
+  },
+  {"diff_id": "framer-2026-12-17T19", "kind": "wording", "why": "Bandwidth add-on text re-rendered from “then $50 per 100 GB (2 TB max)” to “$50 per 100 GB (2 TB max)”; the $50 rate and 2 TB cap are unchanged.", "detail": "line", "record": null, "promo": null},
+  {"diff_id": "github-2026-12-17T19", "kind": "noise", "why": "Every feature row in the comparison table gained a “Show description” toggle label and an “Expand all features” control; no value in any plan cell changed.", "detail": "line", "record": null, "promo": null},
+  {"diff_id": "moodle-2026-12-17T19", "kind": "noise", "why": "Only converted-currency renderings (INR, CAD, USD, Euro) moved by small amounts; the AUD base prices ($250, $415, $765, $1,860, $3,300) are unchanged.", "detail": "line", "record": null, "promo": null},
+  {"diff_id": "padlet-2026-12-17T19", "kind": "price_hidden", "why": "The School & District plan went from “Starting at $1,000 /year for 10 teachers” to “Custom pricing” with a Get a quote button, and three teacher/school FAQ entries were removed.", "detail": "line", "record": null, "promo": null},
+  {"diff_id": "synthesia-2026-12-17T19", "kind": "duplicate", "why": "New Holiday Sale banners (Pro from €19, Team from €29, with countdown and an unfilled “X%” placeholder) repeat the Holiday Season offer already recorded as a promo in 2026-W51.", "detail": "card", "record": null, "promo": null},
+  {
+   "diff_id": "together-ai-2026-12-17T19", "kind": "price_cut",
+   "why": "GLM-5.3 US geo-pinned serverless price fell 10% on all three meters ($1.75 → $1.575 input, $0.325 → $0.2925 cached, $5.50 → $4.95 output); a new DeepSeek V4.1 Flash 1214 model and “Contact Sales” capitalisation changes are secondary.",
+   "detail": "card",
+   "record": {
+    "group": "down", "delta": "−10%", "deltaSub": "GLM-5.3 US geo-pinned, per 1M tokens",
+    "short": "GLM-5.3 US geo-pinned input $1.75 → $1.575 and output $5.50 → $4.95 per 1M tokens.",
+    "pattern": "Price cut", "seg": "B2B", "ai": true, "planLevel": "all", "reach": 1,
+    "plan": "Serverless inference, US geo-pinned",
+    "headline": "Together AI cut the price of the US geo-pinned GLM-5.3 endpoint by 10% on input, cached input and output tokens.",
+    "rows": [
+     ["GLM-5.3 US geo-pinned, input per 1M tokens", "$1.75", "$1.575"],
+     ["GLM-5.3 US geo-pinned, cached input per 1M tokens", "$0.325", "$0.2925"],
+     ["GLM-5.3 US geo-pinned, output per 1M tokens", "$5.50", "$4.95"]
+    ],
+    "who": "Customers calling the US geo-pinned GLM-5.3 model on serverless pricing.",
+    "stated": null, "statedUrl": null,
+    "read": "A uniform 10% cut across every meter looks like a deliberate repricing of the regional-pinning premium rather than a rounding change. It narrows the gap between pinned and standard endpoints, which probably matters most to customers with data-residency needs.",
+    "caveat": "No company explanation was found, and the page does not say whether existing customers are affected.",
+    "model": "Usage", "modelBefore": "Usage", "modelAfter": "Usage", "appliesTo": "unknown",
+    "magnitude": {"low": -10, "high": -10, "basis": "unit price"}
+   },
+   "promo": null
+  },
+  {
+   "diff_id": "baseten-2026-12-17T19", "kind": "price_cut",
+   "why": "DeepSeek V4.1 Flash 1214 per-1M-token price fell from $0.30 input / $1.20 output to $0.25 / $1.00; a new priced “Fast” variant was added alongside.",
+   "detail": "line",
+   "record": {"group": "down", "delta": "−17%", "short": "DeepSeek V4.1 Flash 1214 per 1M tokens: input $0.30 → $0.25, cache input $0.007 → $0.005, output $1.20 → $1.00.", "pattern": "Price cut", "seg": "B2B", "ai": true, "planLevel": "all", "reach": 1},
+   "promo": null
+  },
+  {"diff_id": "bearly-ai-2026-12-17T19", "kind": "wording", "why": "FAQ copy softened (“Essentially, yes” → “Close to it”) and a support line shortened; prices ($20, $60, $100, $30) and plan contents unchanged.", "detail": "line", "record": null, "promo": null},
+  {"diff_id": "se-ranking-2026-12-17T19", "kind": "noise", "why": "A promotional banner line about SE Visible was removed from the top of the page; no pricing content changed.", "detail": "line", "record": null, "promo": null},
+  {"diff_id": "aikido-security-2026-12-17T19", "kind": "wording", "why": "The footnote “INR pricing is only applicable to companies incorporated in India” was removed; no plan price or limit changed.", "detail": "line", "record": null, "promo": null},
+  {"diff_id": "quriobot-2026-12-17T19", "kind": "noise", "why": "Dollar figures moved by about 2% ($53 → $52, $154 → $153, $536 → $533) with no change to chat allowances, consistent with a currency-conversion rendering difference.", "detail": "line", "record": null, "promo": null},
+  {"diff_id": "movylo-2026-12-17T19", "kind": "trial", "why": "The “Start your 30-day free trial” buttons became “Get started” and “Log in” became “Get started”; the $99/month plan is unchanged.", "detail": "line", "record": null, "promo": null},
+  {"diff_id": "builtwith-2026-12-17T19", "kind": "noise", "why": "Technology count ticked from 129,160 to 129,161 and the FAQ’s example dates rolled forward a day; no pricing change.", "detail": "line", "record": null, "promo": null},
+  {"diff_id": "boostsite-2026-12-17T19", "kind": "noise", "why": "The page now shows an “account suspended / site temporarily unavailable” notice instead of the pricing content; the earlier diff was mostly cookie-banner text. No price change can be read.", "detail": "line", "record": null, "promo": null},
+  {"diff_id": "ukko-fi-2026-12-17T19", "kind": "wording", "why": "Finnish comparison table and FAQ text were replaced by English versions, and “Learn more” links and the user count (230 000 → 240,000) changed; add-on prices (€20, €10, 5% + €10) and plan prices are unchanged.", "detail": "line", "record": null, "promo": null},
+  {
+   "diff_id": "captions-2026-12-17T19", "kind": "free_plan",
+   "why": "Pricing page was rebuilt: paid prices ($29.99, $69.99, $139.99, $279.99) and credits are unchanged, but the Free plan is now described as up to 200 free credits that don’t renew, with a subscription needed to export; the old text listed no AI credits for Free.",
+   "detail": "line",
+   "record": {"group": "pack", "delta": "200 credits, no export", "short": "Free plan now gives up to 200 free credits to start but needs a subscription to export; before, Free listed no AI usage credits.", "pattern": "Free plans as funnels", "seg": "B2C", "ai": true, "planLevel": "free", "reach": 3},
+   "promo": null
+  },
+  {
+   "diff_id": "patchstack-2026-12-17T19", "kind": "promo",
+   "why": "The existing −45% Builder and $79 Professional discounts are now labelled a December campaign, with a note that subscribing in December keeps the price for a full year; the “-10% annual” badge became “Go annual?”.",
+   "detail": "line", "record": null,
+   "promo": {"kind": "changed", "text": "December campaign: Builder −45% ($5, was $9) and Professional $79 (was $99) on monthly billing; subscribe in December and keep this price for a full year"}
+  },
+  {"diff_id": "versium-2026-12-17T19", "kind": "new_feature", "why": "A “Coming soon” teaser for reaching the people behind LLC-listed owners was added; no existing price or plan changed.", "detail": "line", "record": null, "promo": null},
+  {"diff_id": "tinybird-2026-12-17T19", "kind": "noise", "why": "The Free plan block moved from before the Developer plan to after the plan list; its contents (0.25 vCPUs, 1k requests per day, 10 GB) are identical.", "detail": "line", "record": null, "promo": null},
+  {"diff_id": "tdengine-2026-12-17T19", "kind": "wording", "why": "Currency note reworded to say prices are in USD and may vary by region, and the $600 free cloud credits line was reworded and moved; tag-tier prices and the $600 amount are unchanged.", "detail": "line", "record": null, "promo": null},
+  {
+   "diff_id": "keap-2026-12-17T19", "kind": "price_cut",
+   "why": "The “Starting at” price fell from $320/mo to $299/mo and the annual billing figure from $3,195 to $2,988 a year.",
+   "detail": "line",
+   "record": {"group": "down", "delta": "−7%", "short": "Starting price $320/mo → $299/mo; annual billing $3,195 → $2,988 a year.", "pattern": "Price cut", "seg": "B2B", "ai": false, "planLevel": "entry", "reach": 2},
+   "promo": null
+  },
+  {
+   "diff_id": "printify-2026-12-17T19", "kind": "metering",
+   "why": "Premium’s “25 AI mockup attempts per day” became “1,000 AI Studio credits per month” (1 credit per mockup, shared across AI tools), and Free now lists 25 credits per month; the $39 and $24.99 prices are unchanged.",
+   "detail": "line",
+   "record": {"group": "pack", "delta": "25/day → 1,000/month", "short": "Premium AI mockups of 25 attempts per day became 1,000 AI Studio credits per month, with Free now at 25 credits per month.", "pattern": "AI gets a meter", "seg": "Both", "ai": true, "planLevel": "mid", "reach": 2},
+   "promo": null
+  },
+  {"diff_id": "bittitan-2026-12-17T19", "kind": "wording", "why": "Menu entries “Mergers” and “Acquisitions” were merged into one “Mergers & Acquisitions” label; no pricing content changed.", "detail": "line", "record": null, "promo": null},
+  {"diff_id": "activtrak-2026-12-17T19", "kind": "noise", "why": "Only a line break in the intro sentence changed.", "detail": "line", "record": null, "promo": null},
+  {
+   "diff_id": "mailercloud-2026-12-17T19", "kind": "price_increase",
+   "why": "A full Premium price list was added and the comparison table’s Mailercloud column moved: 10,000 contacts $50 → $69, 25,000 contacts $125 → $149, 50,000 contacts $230 → $229, 100,000 contacts $380 → $385. Caveat: the earlier figures came only from a competitor comparison table, so part of this may be a correction rather than a repricing; Free and the $10 entry tier are unchanged.",
+   "detail": "line",
+   "record": {"group": "up", "delta": "+38%", "short": "Premium monthly price at 10,000 contacts $50 → $69 and at 25,000 contacts $125 → $149; 50,000 contacts $230 → $229.", "pattern": "Price increase", "seg": "B2B", "ai": false, "planLevel": "all", "reach": 2},
+   "promo": null
+  },
+  {"diff_id": "google-gemini-api-2026-12-17T19", "kind": "new_feature", "why": "New models and prices were added (Gemini Live 1, Gemini Live Duplex 1, Lyria 4, Gemini Decision 2) and the deprecated Gemini 4 Argon section was removed; Argon already redirects to Gemini 4 Carbon, whose rates were recorded in 2026-W50, and no existing model price changed.", "detail": "line", "record": null, "promo": null},
+  {"diff_id": "stackguardian-2026-12-17T19", "kind": "noise", "why": "A site banner about HCP Terraform was added above the header; no pricing content changed.", "detail": "line", "record": null, "promo": null},
+  {"diff_id": "smoobu-2026-12-17T19", "kind": "noise", "why": "Only the USD and GBP renderings moved by a few cents; the €29, €35, €28, €55 and €44 base prices are unchanged.", "detail": "line", "record": null, "promo": null},
+  {"diff_id": "sapling-2026-12-17T19", "kind": "wording", "why": "The comparison’s “we count it at 9 million words” became 10 million, but the underlying Pro limits (250 checks a day, 100,000 characters each) and the $25 and $12 prices are unchanged; an API-credit FAQ and button labels also changed.", "detail": "line", "record": null, "promo": null},
+  {"diff_id": "asodesk-2026-12-17T19", "kind": "trial", "why": "The 7-day free trial was removed from the AI-only (MCP&API) plans (“Start free 7-day trial” became “Get started”, with a note that these plans have no trial); plan prices are unchanged.", "detail": "line", "record": null, "promo": null},
+  {"diff_id": "alpaca-2026-12-17T19", "kind": "noise", "why": "Only the “Updated 22 days ago” counter on a docs link changed.", "detail": "line", "record": null, "promo": null}
+ ]
+}
