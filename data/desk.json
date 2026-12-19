@@ -62417,6 +62417,35 @@
    "reported": true,
    "detail": "line",
    "score": 25.0
+  },
+  {
+   "id": "framer-2026w52",
+   "week": "2026-W52",
+   "rank": 67,
+   "co": "Framer",
+   "company": "framer",
+   "tier": 3,
+   "group": "down",
+   "delta": "−20%",
+   "short": "Bandwidth add-on goes from $50 per 100 GB to $4 per 10 GB (2 TB max) on Basic and Pro.",
+   "pattern": "Price cut",
+   "seg": "B2B",
+   "ai": false,
+   "planLevel": "add-on",
+   "reach": 1,
+   "magnitude": null,
+   "seen": "2026-12-14",
+   "seenLabel": "14–20 Dec",
+   "when": "18 Dec",
+   "src": "Pricing Desk capture",
+   "url": "https://www.framer.com/pricing",
+   "evidence": {
+    "before": "data/snapshots/framer/2026-12-17T19.txt",
+    "after": "data/snapshots/framer/2026-12-18T19.txt",
+    "diff": "framer-2026-12-18T19"
+   },
+   "detail": "line",
+   "score": 12.5
   }
  ],
  "categories": [
@@ -82021,6 +82050,15 @@
    "co": "Patchstack",
    "kind": "changed",
    "text": "December campaign: Builder −45% ($5, was $9) and Professional $79 (was $99) on monthly billing; subscribe in December and keep this price for a full year",
+   "src": "Pricing Desk capture"
+  },
+  {
+   "id": "synthesia-promo-2026w52",
+   "week": "2026-W52",
+   "company": "synthesia",
+   "co": "Synthesia",
+   "kind": "ended",
+   "text": "Holiday Season: Get Pro from $19, or Team from $29",
    "src": "Pricing Desk capture"
   }
  ],
