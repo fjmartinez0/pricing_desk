@@ -1,0 +1,44 @@
+Skip to content
+Sign in
+⌘K
+Sign inGet started
+Back
+Pricing briefing
+M
+Modal
+PACKAGING CHANGE
+Modal added DeepSeek V4.1 Flash EU and MiniMax M4 models
+By Rob Litterst, Co-founder, PricingSaaS
+Published Dec 19, 2026
+Modal added DeepSeek V4.1 Flash EU and MiniMax M4 as new per-token models.
+See before and after
+Enlarge
+Modal’s pricing page · Change detected Dec 19, 2026
+What changed
+Modal added new entries to its Model APIs pricing table: a DeepSeek V4.1 Flash 1214 EU variant at $0.375 prompt, $0.0075 cached and $1.50 completion per 1M tokens, and a MiniMax M4 model at $0.80 prompt, $0.05 cached and $3.10 completion per 1M tokens, both per Modal's pricing page as of Dec 19, 2026. The EU variant sits alongside the existing DeepSeek V4.1 Flash 1214 and 1214 Fast rows already on Modal's pricing page as of Dec 19, 2026, pricing the same underlying model as a separate region-pinned option rather than replacing either existing row.
+Why it matters
+For product leaders buying inference capacity, the interesting part isn't the new MiniMax M4 model itself — it's that Modal is now offering a region-pinned EU variant of an existing model, DeepSeek V4.1 Flash 1214 per its pricing page as of Dec 19, 2026, at a different rate than the original. That's a response to data-residency requirements more than to raw cost: teams that need EU-only inference for compliance reasons now have an explicit, priced option instead of having to accept a different model entirely to get it.
+The broader signal is that per-token model marketplaces like Modal's are starting to fragment by region as well as by model and quantization tier, which means the line items on an AI infra bill will keep multiplying. Watch whether Modal adds EU variants for its other popular models next, and budget procurement time for tracking which regional variant your workloads actually need.
+In context
+Pulse has tracked 31 pricing or catalogue changes on Modal's page since Jan 1, 2024, including 12 in the last 90 days. This change lands 4 days after Dec 15's addition of the original DeepSeek V4.1 Flash 1214, well ahead of Modal's average gap of about 33 days between changes, per Pulse's data. Pulse tracked 10 of Modal's changes since Jan 1, 2024 as credits-and-usage-billing moves, part of a wider pattern: Pulse tracked 684 credits-and-usage-billing changes across 377 companies in the last 180 days, led by Pika (17) and Lambdatest (15). The sharper read is that Modal's recent cadence has sped up noticeably versus its long-run average, and most of the recent changes, per Pulse's event mix, are new models or price cuts rather than price increases. For a buyer, that means Modal's per-token rate card keeps growing more granular — more models, more region variants — which is good for cost but makes it harder to keep a running tally of what you're actually paying across the catalogue.
+Common questions
+Should we migrate workloads from the original DeepSeek V4.1 Flash 1214 to the new EU row?
+Only if you need EU-pinned inference for compliance — the EU row carries a price premium over the original (see What changed), so switching purely for performance or availability isn't worth the extra cost.
+Should we expect Modal to keep adding region-pinned variants for other models?
+Pulse's record shows only pricing-page changes, not roadmaps, so there's no way to confirm future region expansion from this alone — but Modal's recent pace (see In context) suggests more catalogue changes are likely soon.
+How should we size the cost impact of MiniMax M4 for our own workloads?
+Multiply the per-token rate by your expected prompt, cache-hit and completion token volumes separately, since each is billed at a different rate — a single blended per-token estimate will understate cost for completion-heavy workloads.
+Sources
+Pulse: Modal pricing changes, Dec 19, 2026pricingsaas.com/companies/modal/diffs/2026D353
+Modal pricing pagemodal.com/pricing
+Keep exploring
+All changes from ModalAll pricing news
+C
+Captions
+Captions revealed its Frontier usage-tier prices
+L
+Lumaai
+Luma AI restructured its GPT Image credit pricing
+S
+Suno
+Suno added v6.1 models to its paid plans

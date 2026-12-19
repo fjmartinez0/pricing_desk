@@ -1,0 +1,58 @@
+Skip to content
+Sign in
+⌘K
+Sign inGet started
+Back
+Pricing briefing
+L
+Lumaai
+PACKAGING CHANGE
+Luma AI added new Kling and Seedance video models
+By Rob Litterst, Co-founder, PricingSaaS
+Published Dec 19, 2026
+Lumaai added Kling 4.5 Preview and Seedance 2.6 as new per-second video models.
+See before and after
+Enlarge
+Lumaai’s pricing page · Change detected Dec 19, 2026
+What changed
+Luma AI added Kling 4.5 Preview and Seedance 2.6 to its API pricing table as new video generation models, both billed per second in credits — the same structure Luma AI already uses for its other Kling models. They sit alongside the existing Kling 4.0, Kling 4.0 Flash and Gemini Omni lineups; no other model's pricing changed in this diff.
+Why it matters
+For product leaders watching usage-based AI pricing, this is another data point in the shift toward crediting video generation by compute time rather than by output: pricing each new model individually, by the second, pushes cost variability directly onto the customer's actual usage patterns instead of a flat per-generation or per-seat rate. Teams building on Luma AI's API should budget by expected clip length and resolution tier per model, since newer models can carry very different per-second rates from older ones on the same page.
+Luma AI is also moving fast: its pricing page has been changing within days rather than weeks lately (see In context), which suggests it is competing on model breadth and recency more than on price positioning. Watch whether that pace holds as the model table keeps growing, or whether Luma AI eventually consolidates rates across models instead of shipping a new one for every release.
+In context
+Pulse has tracked 16 pricing or model-table changes on Luma AI's page since it began following the company on Jul 20, 2026, with 10 of them landing in the last 90 days. Per Pulse's data, Luma AI's previous change came on Dec 18, 2026, adding Gemini Nano Banana 3, just a 1-day gap before this change, in line with Luma AI's roughly 10-day average spacing between changes. That pace is unusually fast even among AI vendors: Pulse tracked 684 credits-and-usage-billing changes across 377 companies in the last 180 days, with Pika (17) and Lambdatest (15) the only companies touching this pattern more often than Luma AI (13) in that period. The sharper read is less about any single model launch and more about Luma AI treating its pricing page as a running release log. New models arrive priced individually rather than folded into a flat plan, which keeps the page accurate but makes it harder for a buyer to track total cost across a growing catalogue without re-checking rates often.
+Common questions
+Should we expect Lumaai to keep adding new models at this pace?
+Pulse's record only tracks pricing-page changes, not product roadmaps, so there's no way to confirm future cadence from this alone — but the frequency so far (see In context) makes more additions likely before any of the current models are retired.
+Does this change pricing for teams already using Lumaai's other models?
+This diff itself doesn't touch other models' rates, but it's worth checking your own invoices against Lumaai's page directly — its per-model pricing has moved independently before, so a stable rate today doesn't guarantee one next month.
+How should we compare per-second billing against vendors that price by generation?
+Multiply the per-second rate by the clip length and resolution you actually need before comparing it with a flat per-generation price — these billing bases aren't directly comparable otherwise.
+What people are saying
+@SeharShinwariX
+“AI Seedance 2.6 genius.”
+View original
+@k_naokun0329X
+“② Luma AI｜動画の中で動くのは、自転車？ カメラ？
+Lumaのボードで動画生成モデル「Seedance 2.6」が使えるようになりました。Lumaは、動きの鮮明さやタイミング、カメラの動きが指示に沿う点を挙げています。
+違いを見るなら、同じ場面でカメラの指示だけを変えると比べやすくなります。
+例えば「赤い自転車が並木道を左から右へ走る」に、次のどちらかを足します。
+・「カメラは道の向かい側に固定。自転車が画面の外に出るまで撮る」
+・「カメラは自転車と並走。自転車を画面の中央に保つ」
+前者で見たいのは、自転車が画面を横切る様子。後者では、自転車の位置を保ったまま背景の木々が流れるかを見ます。
+Lumaでは動画を生成するたびにクレジットを消費します。消費量は生成内容によって変わるため、比較用に何本も作る前に必要量を確認しておきたいところです。”
+View original
+Sources
+Pulse: Lumaai pricing changes, Dec 19, 2026pricingsaas.com/companies/lumaai/diffs/2026D353
+Lumaai pricing pagelumalabs.ai/pricing
+Keep exploring
+All changes from LumaaiAll pricing news
+F
+Framer
+Framer cut its bandwidth overage rate
+T
+Together
+Together discounted H100 reservations 5% through Dec 19
+W
+Wisprflow
+Wisprflow added Linux support for Dictation and Notetaker

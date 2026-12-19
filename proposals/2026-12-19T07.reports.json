@@ -1,0 +1,120 @@
+{
+ "type": "reports",
+ "run": "2026-12-19T07",
+ "items": [
+  {
+   "report_id": "runwayml:2026-W52",
+   "company": "runway",
+   "new_company": null,
+   "kind": "new_feature",
+   "why": "Runway's compare-models table swapped in newer video, image and audio models; no price or plan changed.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "perplexity:2026-W52",
+   "company": "perplexity",
+   "new_company": null,
+   "kind": "new_feature",
+   "why": "Gemini 4 Hydrogen was replaced by a new Google model, Gemini Helium, in the Computer model lineup; no price or limit changed.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "openai:2026-W52",
+   "company": "openai",
+   "new_company": null,
+   "kind": "feature_move",
+   "why": "'Voice with video' became 'Voice with live video' and now sits in Plus's highlights; per the article the Go plan's checkmark for that row was removed.",
+   "detail": "card",
+   "record": {
+    "group": "up",
+    "delta": "Removed on Go",
+    "short": "OpenAI renamed 'Voice with video' to 'Voice with live video', listed it as a Plus highlight and dropped it from Go.",
+    "pattern": "AI moves between tiers",
+    "seg": "Both",
+    "ai": true,
+    "planLevel": "entry",
+    "reach": 2,
+    "plan": "Go, Plus",
+    "deltaSub": "voice with live video, Go plan",
+    "headline": "OpenAI renamed its voice-with-video feature to 'Voice with live video', highlighted it on Plus and removed Go's access to it.",
+    "rows": [
+     [
+      "Go, Voice with live video",
+      "Included",
+      "Removed"
+     ],
+     [
+      "Plus, Voice with live video",
+      "Voice with video",
+      "Voice with live video"
+     ]
+    ],
+    "who": "Go plan subscribers lose the feature; Plus subscribers see it renamed and promoted.",
+    "stated": null,
+    "statedUrl": null,
+    "read": "Go is being narrowed while Plus gets a richer-looking card, which nudges buyers who want voice and video towards the higher plan. The Go removal rests on a PricingSaaS article; the diff page itself only shows the Plus rename.",
+    "caveat": "The Go checkmark removal is reported in the PricingSaaS article, not in the diff table, which lists only the Plus rename.",
+    "model": "Flat",
+    "modelBefore": "Flat",
+    "modelAfter": "Flat",
+    "appliesTo": "unknown",
+    "magnitude": null
+   },
+   "promo": null
+  },
+  {
+   "report_id": "modal:2026-W52#2",
+   "company": "modal",
+   "new_company": null,
+   "kind": "new_feature",
+   "why": "Two model rows (DeepSeek V4.1 Flash 1214 EU and MiniMax M4) were added to the Model APIs price list; no existing price changed.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "lumaai:2026-W52#4",
+   "company": "lumaai",
+   "new_company": null,
+   "kind": "new_feature",
+   "why": "Kling 4.5 Preview and Seedance 2.6 were added as per-second video models; existing records cover only the earlier GPT Image 2.6 credit changes, so this is not a duplicate.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "krea:2026-W52#3",
+   "company": "krea",
+   "new_company": null,
+   "kind": "new_feature",
+   "why": "Seedance 2.6 was added to the Free Generations block (5 on Pro, 10 on Max); it adds a new model allowance and changes no price or existing limit.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "framer:2026-W52",
+   "company": "framer",
+   "new_company": null,
+   "kind": "duplicate",
+   "why": "The bandwidth add-on change from $50 per 100 GB to $4 per 10 GB is already recorded as framer-2026w52 (Pricing Desk capture).",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "baseten:2026-W52#4",
+   "company": "baseten",
+   "new_company": null,
+   "kind": "new_feature",
+   "why": "Inkling 2 Mini was added to the Training (Serverless Loops) token price table; no existing price changed.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  }
+ ]
+}
