@@ -1,0 +1,42 @@
+{"type": "changes", "run": "2026-12-19T19", "items": [
+{"diff_id": "moodle-2026-12-19T19", "kind": "noise", "why": "MoodleCloud is billed in AUD; only the converted EUR, INR and CAD renderings moved by small amounts, with no AUD or plan change.", "detail": "card", "record": null, "promo": null},
+{"diff_id": "render-2026-12-19T19", "kind": "limit_change", "why": "Render Sandboxes default concurrent limit rises from 1,000 to 5,000 on Pro and 10,000 on Scale, and larger sandbox sizes up to 32 CPUs and 128 GB are added.", "detail": "card", "record": {
+  "group": "down", "delta": "1,000 → 5,000", "short": "Render Sandboxes (beta) default concurrency on Pro rises from 1,000 to 5,000 and on Scale from 1,000 to 10,000, with sandbox sizes up to 32 CPUs and 128 GB of RAM.",
+  "pattern": "Limits loosen", "seg": "B2B", "ai": false, "planLevel": "mid", "reach": 1,
+  "plan": "Sandboxes (beta), Pro and Scale",
+  "deltaSub": "default concurrent sandboxes, Pro",
+  "headline": "Render raised the default number of concurrent Sandboxes to 5,000 on Pro and 10,000 on Scale, and added larger sandbox sizes.",
+  "rows": [
+    ["Concurrent sandboxes, Pro", "1,000", "5,000"],
+    ["Concurrent sandboxes, Scale", "1,000", "10,000"],
+    ["Largest sandbox size", "8 CPU and 16 GB of RAM", "32 CPUs and 128 GB of RAM"]
+  ],
+  "who": "Pro and Scale workspaces using the Sandboxes beta; the limit now applies per group.",
+  "stated": null, "statedUrl": null,
+  "read": "Render is scaling up its agent sandbox offer, likely to compete for agent and RL workloads. Billing stays usage-based, so higher limits mean more potential spend rather than a price change.",
+  "caveat": "The page says some new workspaces start at 1,000, and the limit is now described per group. Hobby stays at 100.",
+  "model": "Usage", "modelBefore": "Usage", "modelAfter": "Usage", "appliesTo": "unknown",
+  "magnitude": {"low": 400, "high": 900, "basis": "allowance"}
+ }, "promo": null},
+{"diff_id": "synthesia-2026-12-19T19", "kind": "new_feature", "why": "Premium video model example bumped from Seedance 2.5 to Seedance 2.6 and tagged NEW; no price or plan placement changed.", "detail": "card", "record": null, "promo": null},
+{"diff_id": "fireworks-ai-2026-12-19T19", "kind": "new_feature", "why": "New DeepSeek V4.1 Flash 1214 model, Ultra-fast and Flex Spot rate tables added and tables reformatted; no existing listed price changed.", "detail": "line", "record": null, "promo": null},
+{"diff_id": "modal-2026-12-19T19", "kind": "new_feature", "why": "New MiniMax M4 and DeepSeek V4.1 Flash 1214 EU models added to Model APIs plus banner change; no existing price changed.", "detail": "line", "record": null, "promo": null},
+{"diff_id": "quriobot-2026-12-19T19", "kind": "noise", "why": "Agency from-price moved $534 to $533 with nothing else changing, consistent with currency conversion rendering.", "detail": "line", "record": null, "promo": null},
+{"diff_id": "plaud-ai-2026-12-19T19", "kind": "non_software", "why": "Holiday sale on Plaud hardware devices ended and device prices returned to regular.", "detail": "line", "record": null, "promo": null},
+{"diff_id": "pdq-2026-12-19T19", "kind": "limit_change", "why": "Volume discount mention moves from a section saying it starts at 250 devices back to a 500+ devices chip in a More ways to save strip.", "detail": "line", "record": {
+  "group": "up", "delta": "250 → 500+ devices", "short": "PDQ volume discounts, shown as starting at 250 devices, are again shown under a 500+ devices chip in a new More ways to save strip.",
+  "pattern": "Limits tighten", "seg": "B2B", "ai": false, "planLevel": "all", "reach": 1, "magnitude": null
+ }, "promo": null},
+{"diff_id": "ab-tasty-2026-12-19T19", "kind": "noise", "why": "Only sign-up form and demo booking modal text changed; no pricing content changed.", "detail": "line", "record": null, "promo": null},
+{"diff_id": "google-gemini-api-2026-12-19T19", "kind": "new_feature", "why": "New Gemini Helium model listed at $1.50 input and $7.50 output and Gemini 4 models renamed; no existing price changed.", "detail": "line", "record": null, "promo": null},
+{"diff_id": "smoobu-2026-12-19T19", "kind": "noise", "why": "Only GBP renderings shifted slightly while USD and EUR prices are unchanged.", "detail": "line", "record": null, "promo": null},
+{"diff_id": "alpaca-2026-12-19T19", "kind": "noise", "why": "Only the docs page Updated 24 days ago counter changed.", "detail": "line", "record": null, "promo": null},
+{"diff_id": "muvi-2026-12-19T19", "kind": "feature_move", "why": "APIs removed from the Standard plan feature list (now Webhooks only) and listed from Professional upward alongside a new MCP item.", "detail": "line", "record": {
+  "group": "up", "delta": "APIs moved up", "short": "Muvi’s Standard plan goes from APIs and Webhooks to Webhooks only, with APIs now listed from Professional alongside a new MCP item.",
+  "pattern": "Unbundling", "seg": "B2B", "ai": false, "planLevel": "entry", "reach": 2, "magnitude": null
+ }, "promo": null},
+{"diff_id": "blaze-2026-12-19T19", "kind": "plan_change", "why": "Social $79 and Search $79 are replaced by Blaze Creator $49, Growth is renamed Blaze Growth at $149, and a 7-day trial is added.", "detail": "line", "record": {
+  "group": "pack", "delta": "$79 → $49", "short": "Blaze replaces Social $79 and Search $79 with Blaze Creator at $49, keeps Blaze Growth at $149 and adds a 7-day paid-plan trial.",
+  "pattern": "Tier consolidation", "seg": "B2B", "ai": false, "planLevel": "entry", "reach": 3, "magnitude": null
+ }, "promo": null}
+]}
