@@ -1,0 +1,45 @@
+Skip to content
+Sign in
+⌘K
+Sign inGet started
+Back
+Pricing briefing
+I
+Intercom
+A/B TEST
+Intercom A/B tested its Early Stage startup discount
+By Rob Litterst, Co-founder, PricingSaaS
+Published Dec 20, 2026
+Intercom ran its Early Stage startup discount through a live split test.
+See before and after
+Enlarge
+Intercom’s pricing page · Change detected Dec 20, 2026
+What changed
+Pulse detected the change on Dec 20, 2026, when Intercom's pricing page showed the Early Stage startup-discount banner reading "96% off" and the Essential-plan cost example at $30/mo. The banner had read "93% off" with a $65/mo example, per Intercom's pricing page, before the previous change on Dec 18, 2026. Pulse has tracked six prior flips of this same banner between 93% and 96% off since Jun 8, 2026, and this is one of 13 Intercom pricing changes Pulse has tracked in the last 90 days.
+A fresh check of intercom.com/pricing on Dec 20, 2026 found experiment-tracking markers on every page load tested, including one tied specifically to the startup-discount banner ("team-web-early-stage-claim-offer-cta"), with the Essential-plan example price splitting between $30 and $65 across repeat fetches that same day — the signature of a live split test, not a settled price change.
+Why it matters
+For a product leader, the real signal isn't the specific percentage Intercom's page happened to show on Dec 20, 2026 (96% off, per Intercom's pricing page) — it's that the startup-discount banner is running through a live split test, and any single visit lands in whichever arm is active that day. If you're benchmarking Intercom's startup economics for a board deck or competitive teardown, treat Pulse's tracked range for this banner — 93% to 96% off, which Pulse has recorded since Jun 8, 2026 — as the number to quote, not whichever figure a single page load shows.
+This also says something about pricing-page QA generally: when a vendor's price-facing banner is itself inside an experiment, automated pricing trackers and sales reps repeating a "current" number can both be wrong on any given day. Watch whether Intercom settles on one rate on a future Pulse check, or keeps flipping — a settle would be the real news.
+In context
+The market-wide pattern here is common: Pulse tracked 301 of 5,346 pricing changes (5.6%) as discount changes across 169 companies in the last 180 days, with Openart (12) and Upstage (10) changing their discounts most often in that stretch, and recent examples at monday.com and Splunk. Intercom's own case is unusual within that pattern: Pulse has recorded six prior flips of this same Early Stage banner between 93% and 96% off since Jun 8, 2026, most recently on Dec 18, 2026, two days before this one — a cadence tighter than a normal promo refresh. The sharper read: experiment-tracking markers found on the live page on Dec 20, 2026, paired with that back-and-forth history, point to an active split test rather than a settled repricing, so the number to quote for Intercom's startup discount is the range Pulse has tracked since Jun 8, 2026 (93%-96% off, $30-$65/mo), not whichever figure a single page shows.
+Common questions
+Is the Early Stage program itself changing, or just the headline number?
+Just the headline number, as far as this check shows — the program's framing (a funding- and headcount-gated startup discount) hasn't moved; what's shifting between visits is which rate and dollar example a given visitor sees, consistent with the number being tested rather than the program being redesigned.
+Does Intercom run experiments on other parts of its pricing page?
+Yes, and that's worth flagging internally if your team relies on Pulse alerts to catch real Intercom price moves: the same check found unrelated experiment markers for a pricing-model test and a WhatsApp-pricing toggle, so a future flip in one of those could also surface as a 'change' that's really just a test arm.
+Will Pulse flag it again if the banner flips back?
+Yes — Pulse logs each new reading as its own dated event, so a later reversal would show up as its own entry in Intercom's timeline, rather than merging with this one or the six before it.
+Sources
+Pulse: Intercom pricing changes, Dec 20, 2026pricingsaas.com/companies/intercom/diffs/2026D354
+Intercom pricing pageintercom.com/pricing
+Keep exploring
+All changes from IntercomAll pricing news
+K
+Klaviyo
+Klaviyo's Customer Agent add-on now defaults to $50 a month for 75 resolutions
+R
+Replit
+Replit added Bring Your Own Cloud to its Enterprise plan
+C
+Captions
+Captions revealed its Frontier usage-tier prices

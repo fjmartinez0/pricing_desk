@@ -127422,7 +127422,7 @@
    ],
    "title": "monday.com cuts Pro to $190, swaps first-year discount for ongoing offer — Dec 17, 2026 · PricingSaaS Pulse",
    "first_seen_run": "2026-12-18T07",
-   "status": "decided",
+   "status": "done",
    "attempts": 0,
    "waits": 4,
    "company": "monday-com",
@@ -127436,7 +127436,7 @@
      "text": "First-year discount replaced by an ongoing special offer on annual billing: Basic $100 → $90, Standard $140 → $120, Pro $220 → $190 for 10 seats per month"
     }
    },
-   "outcome": null,
+   "outcome": "promo monday-com-promo-2026w52",
    "decided_run": "2026-12-18T07"
   },
   {
@@ -127597,7 +127597,7 @@
    ],
    "title": "Manus offers free MAGI-2 video passes: 1 per $20 spent, up to 10 on Max — Dec 18, 2026 · PricingSaaS Pulse",
    "first_seen_run": "2026-12-18T07",
-   "status": "decided",
+   "status": "done",
    "attempts": 0,
    "waits": 4,
    "company": "manus",
@@ -127611,7 +127611,7 @@
      "text": "Free Video Pass: 1 pass per $20 spent (1 hr MAGI-2 video generation), up to 10 on Max, limited time"
     }
    },
-   "outcome": null,
+   "outcome": "promo manus-promo-2026w52",
    "decided_run": "2026-12-18T07"
   },
   {
@@ -128103,6 +128103,99 @@
    },
    "outcome": "dropped (new_feature)",
    "decided_run": "2026-12-19T07"
+  },
+  {
+   "report_id": "intercom:2026-W52#3",
+   "ps_slug": "intercom",
+   "week": "2026-W52",
+   "change_date": "2026-12-20",
+   "urls": [
+    "https://pricingsaas.com/companies/intercom/diffs/2026D354"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/intercom__2026D354.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/intercom-a-b-tested-its-early-stage-startup-discount.txt"
+   ],
+   "title": "Intercom deepens startup discount to 96% off, Essential plan drops to $30/mo — Dec 20, 2026 · PricingSaaS Pulse",
+   "first_seen_run": "2026-12-20T07",
+   "status": "decided",
+   "attempts": 0,
+   "waits": 1,
+   "company": "intercom",
+   "decision": {
+    "kind": "promo",
+    "why": "Intercom's Early Stage startup discount banner flipped back from 93% to 96% off (example Essential cost $65/mo → $30/mo), with experiment markers suggesting a live A/B test; list prices are unchanged.",
+    "detail": "line",
+    "record": null,
+    "promo": {
+     "kind": "changed",
+     "text": "Early Stage startup discount shows 96% off (Essential example $30/mo), up from 93% ($65/mo); looks like an A/B test"
+    }
+   },
+   "outcome": null,
+   "decided_run": "2026-12-20T07"
+  },
+  {
+   "report_id": "canva:2026-W52",
+   "ps_slug": "canva",
+   "week": "2026-W52",
+   "change_date": "2026-12-20",
+   "urls": [
+    "https://pricingsaas.com/companies/canva/diffs/2026D354"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/canva__2026D354.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/canva-swapped-enterprise-s-dedicated-success-manager-for-professional-services.txt"
+   ],
+   "title": "Canva Enterprise swaps priority support for premium support and services — Dec 20, 2026 · PricingSaaS Pulse",
+   "first_seen_run": "2026-12-20T07",
+   "status": "done",
+   "attempts": 0,
+   "waits": 0,
+   "company": "canva",
+   "decision": {
+    "kind": "support",
+    "why": "Canva's Enterprise feature line changed from priority support and dedicated success manager to premium support and professional services; no price or limit changed.",
+    "detail": "line",
+    "record": null,
+    "promo": null
+   },
+   "outcome": "dropped (support)",
+   "decided_run": "2026-12-20T07"
+  },
+  {
+   "report_id": "fireworks:2026-W52#2",
+   "ps_slug": "fireworks",
+   "week": "2026-W52",
+   "change_date": "2026-12-20",
+   "urls": [
+    "https://pricingsaas.com/companies/fireworks/diffs/2026D354"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/fireworks__2026D354.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/fireworks-added-a-flex-spot-tier-at-half-its-flex-price.txt"
+   ],
+   "title": "Fireworks launches half-price Flex Spot tier and Ultra-fast rates table — Dec 20, 2026 · PricingSaaS Pulse",
+   "first_seen_run": "2026-12-20T07",
+   "status": "done",
+   "attempts": 0,
+   "waits": 0,
+   "company": "fireworks-ai",
+   "decision": {
+    "kind": "new_feature",
+    "why": "Fireworks added a DeepSeek V4.1 Flash 1214 model, an Ultra-fast rates table and a Flex Spot tier to its price lists without changing any existing price.",
+    "detail": "line",
+    "record": null,
+    "promo": null
+   },
+   "outcome": "dropped (new_feature)",
+   "decided_run": "2026-12-20T07"
   }
  ]
 }

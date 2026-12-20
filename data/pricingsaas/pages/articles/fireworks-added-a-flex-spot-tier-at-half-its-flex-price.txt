@@ -1,0 +1,45 @@
+Skip to content
+Sign in
+⌘K
+Sign inGet started
+Back
+Pricing briefing
+F
+Fireworks
+PACKAGING CHANGE
+Fireworks added a Flex Spot tier at half its Flex price
+By Rob Litterst, Co-founder, PricingSaaS
+Published Dec 20, 2026
+Fireworks launched a Flex Spot tier priced at half its Flex rate.
+See before and after
+Enlarge
+Fireworks’ pricing page · Change detected Dec 20, 2026
+FLEX SPOT·first seen Dec 20, 2026
+What changed
+Fireworks added a new Flex Spot tier, priced at half of its existing Flex rate, for Tier 3+ and Enterprise accounts, aimed at background agents, evals and data generation that can run on spare capacity. As shown on Fireworks's pricing page on Dec 20, 2026, the same update folded the DeepSeek V4.1 Flash 1214 model into the Standard/Priority, Spot and Flex serverless rate tables and introduced a separate Ultra-fast rates table covering Kimi K3.1 Pro Preview and the DeepSeek V4.1 Flash 1017 and 1214 models.
+Why it matters
+The new tier is another rung on Fireworks's price-for-reliability ladder: Standard and Priority for latency-sensitive traffic, Spot and now Flex Spot for jobs that can wait or retry. For a product leader running background agents, evals or batch data generation on top of inference APIs, that's a template worth copying — segment usage by how much latency and reliability a workload actually needs, and price the tolerant half of it separately rather than charging everyone the same rate.
+It also raises the bar for anyone competing on inference pricing: a team benchmarking against Fireworks on cost per token now has to compare against its cheapest lane, not its list price. Watch whether Fireworks keeps stacking new discount tiers (Spot, Flex, now Flex Spot) rather than consolidating them, since each added layer makes it harder for a customer to forecast what a given workload will actually cost.
+In context
+Pulse has tracked 27 real pricing changes on Fireworks's page since Nov 17, 2024, averaging one roughly every 28 days. The last month ran far hotter than that pace: per Pulse's record, Fireworks raised its Spot discount to 50% and narrowed eligibility to GLM-5.3 on Nov 25, 2026, opened a 50%-off Flex tier and extended Spot to Kimi K3 on Dec 4, 2026, expanded Spot pricing to 13 models and added Kimi K3.1 Pro on Dec 11, 2026, and added another plan on Dec 17, 2026 — just three days before this change. Stacking a half-price Flex Spot tier on top of an already-discounted Flex tier reads less like a promotion and more like Fireworks building a full latency/reliability ladder for background and agentic workloads: this is the latest in a run of changes to the same Spot and Flex lanes over the past month, each tightening the trade-off between price and guarantees across its serverless lineup.
+Common questions
+Who can actually use the new Flex Spot tier?
+It's restricted to Tier 3+ and Enterprise accounts, not Starter or Developer plans, so a smaller team would need to scale up (or ask Fireworks for an exception) before it could route background jobs through Spot pricing.
+Is this part of a pattern or a one-off?
+It's a pattern, not a one-off: Fireworks has repeatedly cut and restructured Spot and Flex pricing since late November rather than reversing any of those moves.
+Should we offer a similar spare-capacity discount for our own API or usage-based product?
+Fireworks's framing — half price for background agents, evals and data generation that can tolerate retries — is a useful template: identify the latency-tolerant workloads in your own product and price a discrete lower tier for them instead of discounting everything equally.
+Sources
+Pulse: Fireworks pricing changes, Dec 20, 2026pricingsaas.com/companies/fireworks/diffs/2026D354
+Fireworks pricing pagefireworks.ai/pricing
+Keep exploring
+All changes from FireworksAll pricing news
+L
+Lumaai
+Luma AI raised its Max quality image generation price
+E
+ElevenLabs
+ElevenLabs swapped Scale's team seats for Custom Voice Slots
+F
+Fireworks
+Fireworks launched a Specialized Model Inference plan
