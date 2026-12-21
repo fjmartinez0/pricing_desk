@@ -1,0 +1,53 @@
+{"type": "changes", "run": "2026-12-21T07", "items": [
+{"diff_id": "applitools-2026-12-21T07", "kind": "noise", "why": "Footer link lists were reflowed from one link per line to space-separated lines; no pricing content changed.", "detail": "line", "record": null, "promo": null},
+{"diff_id": "chargeflow-2026-12-21T07", "kind": "wording", "why": "Copy for credit handling on alerts was reworded (credit claims filed with Verifi or Ethoca, credits passed back); no number, plan or price changed.", "detail": "line", "record": null, "promo": null},
+{"diff_id": "hedra-2026-12-21T07", "kind": "price_increase", "why": "NVIDIA B300 spot price rose from $4.125 to $7.08 per GPU-hour; on-demand price unchanged.", "detail": "line",
+ "record": {
+  "group": "up",
+  "delta": "+72%",
+  "short": "NVIDIA B300 spot compute rises from $4.125 per GPU-hour → $7.08 per GPU-hour (on demand stays $8.25).",
+  "pattern": "Price increase",
+  "seg": "Both",
+  "ai": true,
+  "planLevel": "add-on",
+  "reach": 1,
+  "magnitude": {"low": 72, "high": 72, "basis": "unit price"}
+ }, "promo": null},
+{"diff_id": "slack-2026-12-21T07", "kind": "feature_move", "why": "Slack CRM reappears as included with Business+ at no extra cost (plan card, add-on block, FAQ, comparison rows); the page is unstable and the second capture still shows the previous version without it.", "detail": "card",
+ "record": {
+  "group": "down",
+  "delta": "CRM in Business+",
+  "short": "Slack CRM is shown again as included with Business+ at no extra cost, after being dropped from the page the week before.",
+  "pattern": "Bundling",
+  "seg": "B2B",
+  "ai": true,
+  "planLevel": "mid",
+  "reach": 2,
+  "magnitude": null,
+  "plan": "Business+",
+  "deltaSub": "Slack CRM on Business+",
+  "headline": "Slack’s pricing page again lists Slack CRM, with Slackbot as an AI agent, as included with Business+ at no extra cost, with a plan-card line, an add-on block, an FAQ entry and a rebuilt Slack CRM section in the comparison table.",
+  "rows": [
+    ["Slack CRM on Business+", "Not listed", "Included at no extra cost"],
+    ["Slack CRM add-on price", "Not listed", "Free"]
+  ],
+  "who": "Business+ customers; Enterprise+ comparison column also lists Slack CRM.",
+  "stated": null,
+  "statedUrl": null,
+  "read": "Slack looks to be using a free CRM to pull small teams up to Business+. This flips the previous week’s removal, so the page may be in flux or being tested.",
+  "caveat": "Unstable capture: one capture in this run shows Slack CRM, the other still shows the earlier version without it. Treat as a possible test or rollout in progress, not a settled change.",
+  "model": "Seat",
+  "modelBefore": "Seat",
+  "modelAfter": "Seat",
+  "appliesTo": "unknown",
+  "announced": null,
+  "effective": null
+ }, "promo": null},
+{"diff_id": "kinsta-2026-12-21T07", "kind": "noise", "why": "Rotating customer testimonials changed; no pricing content changed.", "detail": "line", "record": null, "promo": null},
+{"diff_id": "browser-use-2026-12-21T07", "kind": "new_feature", "why": "Three new models (GPT-6.2 Sol, GPT-6.2 Astra, Kimi K3, US region only) were added to the model price table; no existing model price changed.", "detail": "line", "record": null, "promo": null},
+{"diff_id": "centage-2026-12-21T07", "kind": "noise", "why": "A promotional banner for the Spotlights launch was removed; no pricing content changed.", "detail": "line", "record": null, "promo": null},
+{"diff_id": "ollama-2026-12-21T07", "kind": "noise", "why": "GitHub star counter ticked from 190.8K to 190.9K; no pricing content changed.", "detail": "line", "record": null, "promo": null},
+{"diff_id": "tinybird-2026-12-21T07", "kind": "noise", "why": "The Free plan block moved position on the page with identical contents (0.25 vCPUs, 1k requests per day, 10 GB); no change to plans or limits.", "detail": "line", "record": null, "promo": null},
+{"diff_id": "sapling-2026-12-21T07", "kind": "wording", "why": "A new FAQ entry says sales tax is added where required (California from January 1, 2027); list prices and plans did not change.", "detail": "line", "record": null, "promo": null},
+{"diff_id": "blaze-2026-12-21T07", "kind": "noise", "why": "A duplicated Get a demo button was dropped from the header; no pricing content changed.", "detail": "line", "record": null, "promo": null}
+]}
