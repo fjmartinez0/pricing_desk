@@ -1,0 +1,180 @@
+=== https://www.getunleash.io/pricing ===
+14.4k
+PRICING
+Find the right Unleash Enterprise plan
+Pay-As-You-Go
+EASIEST WAY TO GET STARTED
+We host Unleash Enterprise for you. 14-day trial, no credit card required
+Host your own 14-day Enterprise trial
+START FREE TRIAL
+75$
+/seat/month
+CUSTOM ENTERPRISE
+GUIDED ONBOARDING & ANNUAL CONTRACT
+Cloud, Self-hosted or Hybrid.
+CONTACT SALES
+Let’s talk
+SCALE, SUPPORT & SLAs
+Client side MAU
+Unlimited
+Service connections
+Unlimited
+API Traffic
+53M API requests per month
+($5 per million thereafter) for Cloud
+Request Quote
+Feature flag metrics
+90 days
+Support
+Standard support
+Standard or Premium support
+Customer Success
+—Not included
+Access to customer success, for premium a dedicated CS manager
+Response time SLA
+1 business day
+Tiered response time based on severity.
+Uptime commitment
+99.9%
+99.99%
+Payment
+$75/seat/month. Billed via credit card. 5 seat minimum for self-hosted.
+Pay via Invoice
+FEATURE MANAGEMENT & TARGETING
+Unlimited feature flags
+Included
+Unlimited projects and environments
+Included
+Unlimited experiments
+Included
+A/B/n testing with flag variants
+Included
+Custom activation strategies and targeting
+Included
+User segmentation & stickiness
+Included
+Organize with tags & naming conventions
+Included
+Feature flags across multiple environments & projects
+Included
+Export/import feature flags for easy migration
+Included
+25+ SDKs for your favorite language or framework
+Included
+Feature flags metrics retained for 90 days
+Included
+Impact metrics, automated progression, and safeguards
+Included
+COLLABORATION & APPROVALS
+Invite team members to collaborate
+Included
+Four-eyes approvals for flag changes
+Included
+Change request workflows with comments
+Included
+Notifications for flag updates
+Included
+TECHNICAL DEBT MANAGEMENT
+Feature flag lifecycle management
+Included
+Categorize flags for better lifecycle tracking
+Included
+Track stale feature flags with a dedicated dashboard
+Included
+Mark feature flags as stale and remove unused flags
+Included
+Receive stale-on/stale-off event notifications
+Included
+SECURITY & COMPLIANCE
+Single Sign-On (SSO) with SAML 2.0 or OpenID Connect (Azure AD, Okta)
+Included
+Role-based access control and custom project roles
+Included
+SOC2 Type II & GDPR compliance for enterprise-grade security
+Included
+Data residency options in the US or EU
+Included
+Login history tracking
+Included
+Audit logs with up to 2 years retention
+Included
+INTEGRATIONS & APIs
+Admin, Frontend, and Client APIs
+Included
+Slack, Teams, Datadog, and Jira integrations
+Included
+Generic webhooks for automation
+Included
+ADVANCED CAPABILITIES
+Hosted Private instance
+—Not included
+Available as an addon
+Multi-region Enterprise Edge
+—Not included
+Available as an addon
+Streaming (via Enterprise Edge)
+—Not included
+Early Access
+Access Logs
+—Not included
+Available as an addon
+IP-based restrictions
+—Not included
+Available as an addon
+Looking for Unleash Opensource? Find us on Github
+FAQs about Unleash pricing
+How much does Unleash cost?
+Unleash Enterprise Pay-As-You-Go costs $75 per seat per month, billed monthly by credit card, with no contract. A seat is a user of Unleash, not a user of your application. You can start a 14-day trial with no credit card required.
+Unleash Open Source is free and has no seat limit. Enterprise annual contracts are quoted per customer and invoiced.
+Is there a free version of Unleash?
+Yes. Unleash Open Source is free, self-hosted, and has no limit on seats. It covers the core feature set, with a limit of 1 project, 2 environments, and 5,000 feature flags per instance. Thousands of teams run it in production.
+It does not include single sign-on, SCIM provisioning, granular role-based access control, change request approvals, or a support SLA. If you need those, or you would rather not operate the service yourself, Pay-As-You-Go starts at $75 per seat per month with a 14-day free trial.
+Why does Unleash charge per seat?
+Because per-seat pricing is predictable, and usage-based pricing works against how feature flags should be used.
+You can forecast a seat-based bill from your headcount. A usage-based bill moves with your production traffic, which is the thing you have least control over. Usage pricing also creates a cost incentive to use fewer flags, and we think the opposite behaviour is correct: every code change should be able to sit behind a flag. Metering evaluations would penalize that.
+Your bill does not change when your application’s traffic grows.
+Does Unleash charge for flag evaluations or monthly active users?
+No. Client-side monthly active users are unlimited on every paid plan, and flag evaluations are never billed.
+Unleash backend SDKs fetch the flag configuration once, cache it in memory, and evaluate flags locally. A service can evaluate a flag a million times per second without generating a single additional request to Unleash. This is also why no end-user data leaves your infrastructure when you use server-side SDKs.
+What is included in the 53 million API requests, and what happens if I go over?
+The Pay-As-You-Go plan on Unleash Cloud includes 53 million API requests per month. Additional requests are billed at $5 per million.
+Requests come from your SDKs synchronizing with Unleash, not from your end users. As an example, 200 backend service instances polling at the 15-second default generate roughly 34.6 million requests per month, inside the included allowance.
+If you need more, Unleash Edge absorbs SDK traffic and reduces upstream requests, and Enterprise contracts can include a higher allowance.
+What is the difference between Pay-As-You-Go and Enterprise?
+Both give you the full Enterprise feature set. The differences are commercial and operational.
+Pay-As-You-Go is self-service: $75 per seat per month, monthly credit card billing, no contract, standard support with a one business day response target, and a 99.9% uptime commitment. Best for teams that want to start immediately without procurement.
+Enterprise is an annual contract, invoiced, with a 99.99% uptime commitment, response times tiered by severity, access to customer success, and optional add-ons including private instances, multi-region Edge, access logs, and IP restrictions. Best for organizations with procurement, compliance, or scale requirements.
+Is Unleash cheaper than building feature flags ourselves?
+Usually, and the gap widens over time. The build cost is rarely the problem. Maintenance can account for more than 90% of a homegrown solution’s total cost of ownership.
+For example, Wayfair migrated more than 15,000 feature flags and 1,000 developers onto Unleash, replacing an in-house system that had contributed to holiday-season downtime at $3.4 million per hour. They
+estimate Unleash Enterprise costs about a third of what their homegrown solution did.
+Take it for a spin
+There's nothing like trying something out for yourself. Start playing with feature flags to get a preview of the value we could add to your business.
+Book a demo
+Even the smallest change — a recommendation tweak or checkout update — can ripple through millions of customers and risk millions in revenue. But with Unleash, even during Black Friday spikes, our system doesn’t blink. Failures never become outages — it’s resilient and failure-proof.
+Kirti Dhanai
+Site Reliability Engineer, Wayfair
+Change control management is huge for us. Flipping a flag in production is considered a change that requires auditing, and as an enterprise, we have standardized on ServiceNow. But as a developer, I don’t like filling out tickets. With Unleash, developers never have to see ServiceNow. They simply interact with Unleash, and all changes and approvals are automatically synced in the background. Our auditors are happy, and our developers are more efficient. This is a win-win.
+Peter Ho
+VP, DevOps Tech Lead, Prudential
+We flipped the most important flag we could when we went from our in-house system to Unleash. Right away we found that it was scalable, highly performant, resilient out of the box.
+And Unleash ended up being 1/3 the cost of our homegrown feature flag solution, while also improving the reliability and scalability of our platform.
+Mark Quigley
+Head of Internal Developer Platforms and Engineering Enablement, Wayfair
+Unleash gave us the flexibility to manage feature rollouts across multiple services and environments, allowing us to scale without fear of major rollbacks.
+Norbert Borecki
+Senior Software Engineer, Tink, A Visa Solution
+We needed a solution that met enterprise needs — with enterprise-grade security, fine-grained role-based access, and seamless SAML integration. Unleash delivered exactly that, along with robust experimentation features and broad integration support. Very quickly, our entire team adopted it. Now you regularly hear, ‘just put the feature behind an Unleash flag.’ And it’s not just engineering — QA, product management, and even pre-sales are all onboard.
+Sitarama Maruvada
+Director, SaaS Cloud, Lenovo
+Even the smallest change — a recommendation tweak or checkout update — can ripple through millions of customers and risk millions in revenue. But with Unleash, even during Black Friday spikes, our system doesn’t blink. Failures never become outages — it’s resilient and failure-proof.
+Kirti Dhanai
+Site Reliability Engineer, Wayfair
+Change control management is huge for us. Flipping a flag in production is considered a change that requires auditing, and as an enterprise, we have standardized on ServiceNow. But as a developer, I don’t like filling out tickets. With Unleash, developers never have to see ServiceNow. They simply interact with Unleash, and all changes and approvals are automatically synced in the background. Our auditors are happy, and our developers are more efficient. This is a win-win.
+Peter Ho
+VP, DevOps Tech Lead, Prudential
+1
+2
+3
+4
+5

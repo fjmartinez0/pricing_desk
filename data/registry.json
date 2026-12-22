@@ -1149,7 +1149,10 @@
    "source": "seed",
    "source_url": null,
    "url_attempts": 0,
-   "notes": ""
+   "notes": "",
+   "ps_slugs": [
+    "calendly"
+   ]
   },
   "canva": {
    "name": "Canva",
@@ -7677,7 +7680,8 @@
    "url_attempts": 0,
    "notes": "reported by PricingSaaS",
    "ps_slugs": [
-    "gitlab"
+    "gitlab",
+    "gitlab.page2"
    ]
   },
   "fireworks-ai": {
@@ -48510,7 +48514,7 @@
     "voicetestlab.com"
    ],
    "capture": "static",
-   "status": "candidate",
+   "status": "active",
    "aiNative": null,
    "ownership": null,
    "hq": null,
@@ -48539,7 +48543,7 @@
     "getunleash.io"
    ],
    "capture": "static",
-   "status": "candidate",
+   "status": "active",
    "aiNative": null,
    "ownership": null,
    "hq": null,
@@ -48568,7 +48572,7 @@
     "pixieset.com"
    ],
    "capture": "static",
-   "status": "candidate",
+   "status": "active",
    "aiNative": null,
    "ownership": null,
    "hq": null,
@@ -48597,7 +48601,7 @@
     "outplay.ai"
    ],
    "capture": "static",
-   "status": "candidate",
+   "status": "active",
    "aiNative": null,
    "ownership": null,
    "hq": null,
@@ -48626,7 +48630,7 @@
     "nimonik.com"
    ],
    "capture": "static",
-   "status": "candidate",
+   "status": "active",
    "aiNative": null,
    "ownership": null,
    "hq": null,
@@ -48655,7 +48659,7 @@
     "netumo.com"
    ],
    "capture": "static",
-   "status": "candidate",
+   "status": "active",
    "aiNative": null,
    "ownership": null,
    "hq": null,
@@ -48684,7 +48688,7 @@
     "myfirm360.com"
    ],
    "capture": "static",
-   "status": "candidate",
+   "status": "active",
    "aiNative": null,
    "ownership": null,
    "hq": null,
@@ -48713,7 +48717,7 @@
     "mycase.com"
    ],
    "capture": "static",
-   "status": "candidate",
+   "status": "active",
    "aiNative": null,
    "ownership": null,
    "hq": null,
@@ -48743,7 +48747,7 @@
     "murlist.com"
    ],
    "capture": "static",
-   "status": "candidate",
+   "status": "active",
    "aiNative": null,
    "ownership": null,
    "hq": null,
@@ -49122,7 +49126,7 @@
     "kualitee.com"
    ],
    "capture": "static",
-   "status": "candidate",
+   "status": "active",
    "aiNative": null,
    "ownership": null,
    "hq": null,
@@ -49201,7 +49205,7 @@
     "jamf.com"
    ],
    "capture": "static",
-   "status": "candidate",
+   "status": "active",
    "aiNative": null,
    "ownership": null,
    "hq": null,
@@ -49223,14 +49227,12 @@
    "category": "Cybersecurity & Identity Management",
    "segment": "B2B",
    "watch": false,
-   "pricing_urls": [
-    "https://ironscales.com/pricing"
-   ],
+   "pricing_urls": [],
    "domains": [
     "ironscales.com"
    ],
    "capture": "static",
-   "status": "candidate",
+   "status": "needs_url",
    "aiNative": null,
    "ownership": null,
    "hq": null,
@@ -49240,8 +49242,8 @@
    "added": "2026-12-21",
    "source": "agent 2026-12-21T07",
    "source_url": "https://pricingsaas.com/companies/ironscales/diffs/2026W52",
-   "url_attempts": 0,
-   "notes": "reported by PricingSaaS",
+   "url_attempts": 1,
+   "notes": "rejected https://ironscales.com/pricing: page shows no prices",
    "ps_slugs": [
     "ironscales"
    ]
@@ -49259,7 +49261,7 @@
     "interactivebrokers.com"
    ],
    "capture": "static",
-   "status": "candidate",
+   "status": "active",
    "aiNative": null,
    "ownership": null,
    "hq": null,
@@ -49281,14 +49283,12 @@
    "category": "Cybersecurity & Identity Management",
    "segment": "B2B",
    "watch": false,
-   "pricing_urls": [
-    "https://id-pal.com/pricing"
-   ],
+   "pricing_urls": [],
    "domains": [
     "id-pal.com"
    ],
    "capture": "static",
-   "status": "candidate",
+   "status": "needs_url",
    "aiNative": null,
    "ownership": null,
    "hq": null,
@@ -49298,8 +49298,8 @@
    "added": "2026-12-21",
    "source": "agent 2026-12-21T07",
    "source_url": "https://pricingsaas.com/companies/idpal/diffs/2026W52",
-   "url_attempts": 0,
-   "notes": "reported by PricingSaaS",
+   "url_attempts": 1,
+   "notes": "rejected https://id-pal.com/pricing: page shows no prices",
    "ps_slugs": [
     "idpal"
    ]
@@ -49317,7 +49317,7 @@
     "hireflix.com"
    ],
    "capture": "static",
-   "status": "candidate",
+   "status": "active",
    "aiNative": null,
    "ownership": null,
    "hq": null,
@@ -49331,6 +49331,858 @@
    "notes": "reported by PricingSaaS",
    "ps_slugs": [
     "hireflix"
+   ]
+  },
+  "wordwall": {
+   "name": "Wordwall",
+   "tier": 3,
+   "category": "Marketing & Content",
+   "segment": "B2C",
+   "watch": false,
+   "pricing_urls": [],
+   "domains": [],
+   "capture": "static",
+   "status": "needs_url",
+   "aiNative": null,
+   "ownership": null,
+   "hq": null,
+   "funding": null,
+   "employees": null,
+   "ignore_patterns": [],
+   "added": "2026-12-21",
+   "source": "agent 2026-12-21T19",
+   "source_url": "https://pricingsaas.com/companies/wordwall/diffs/2026W52",
+   "url_attempts": 0,
+   "notes": "reported by PricingSaaS",
+   "ps_slugs": [
+    "wordwall"
+   ]
+  },
+  "trainual": {
+   "name": "Trainual",
+   "tier": 3,
+   "category": "Workforce Management",
+   "segment": "B2B",
+   "watch": false,
+   "pricing_urls": [],
+   "domains": [],
+   "capture": "static",
+   "status": "needs_url",
+   "aiNative": null,
+   "ownership": null,
+   "hq": null,
+   "funding": null,
+   "employees": null,
+   "ignore_patterns": [],
+   "added": "2026-12-21",
+   "source": "agent 2026-12-21T19",
+   "source_url": "https://pricingsaas.com/companies/trainual/diffs/2026W52",
+   "url_attempts": 0,
+   "notes": "reported by PricingSaaS",
+   "ps_slugs": [
+    "trainual"
+   ]
+  },
+  "rocscience": {
+   "name": "Rocscience",
+   "tier": 3,
+   "category": "Data & Analytics",
+   "segment": "B2B",
+   "watch": false,
+   "pricing_urls": [],
+   "domains": [],
+   "capture": "static",
+   "status": "needs_url",
+   "aiNative": null,
+   "ownership": null,
+   "hq": null,
+   "funding": null,
+   "employees": null,
+   "ignore_patterns": [],
+   "added": "2026-12-21",
+   "source": "agent 2026-12-21T19",
+   "source_url": "https://pricingsaas.com/companies/rocscience/diffs/2026W52",
+   "url_attempts": 0,
+   "notes": "reported by PricingSaaS",
+   "ps_slugs": [
+    "rocscience"
+   ]
+  },
+  "pagecrawl": {
+   "name": "PageCrawl",
+   "tier": 3,
+   "category": "Data & Analytics",
+   "segment": "Both",
+   "watch": false,
+   "pricing_urls": [],
+   "domains": [],
+   "capture": "static",
+   "status": "needs_url",
+   "aiNative": null,
+   "ownership": null,
+   "hq": null,
+   "funding": null,
+   "employees": null,
+   "ignore_patterns": [],
+   "added": "2026-12-21",
+   "source": "agent 2026-12-21T19",
+   "source_url": "https://pricingsaas.com/companies/pagecrawl/diffs/2026W52",
+   "url_attempts": 0,
+   "notes": "reported by PricingSaaS",
+   "ps_slugs": [
+    "pagecrawl"
+   ]
+  },
+  "ohmd": {
+   "name": "OhMD",
+   "tier": 3,
+   "category": "Business Operations",
+   "segment": "B2B",
+   "watch": false,
+   "pricing_urls": [],
+   "domains": [],
+   "capture": "static",
+   "status": "needs_url",
+   "aiNative": null,
+   "ownership": null,
+   "hq": null,
+   "funding": null,
+   "employees": null,
+   "ignore_patterns": [],
+   "added": "2026-12-21",
+   "source": "agent 2026-12-21T19",
+   "source_url": "https://pricingsaas.com/companies/ohmd/diffs/2026W52",
+   "url_attempts": 0,
+   "notes": "reported by PricingSaaS",
+   "ps_slugs": [
+    "ohmd"
+   ]
+  },
+  "motocms": {
+   "name": "MotoCMS",
+   "tier": 3,
+   "category": "Software Development & Testing",
+   "segment": "Both",
+   "watch": false,
+   "pricing_urls": [],
+   "domains": [],
+   "capture": "static",
+   "status": "needs_url",
+   "aiNative": null,
+   "ownership": null,
+   "hq": null,
+   "funding": null,
+   "employees": null,
+   "ignore_patterns": [],
+   "added": "2026-12-21",
+   "source": "agent 2026-12-21T19",
+   "source_url": "https://pricingsaas.com/companies/motocms/diffs/2026W52",
+   "url_attempts": 0,
+   "notes": "reported by PricingSaaS",
+   "ps_slugs": [
+    "motocms"
+   ]
+  },
+  "miosalon": {
+   "name": "MioSalon",
+   "tier": 3,
+   "category": "Business Operations",
+   "segment": "B2B",
+   "watch": false,
+   "pricing_urls": [],
+   "domains": [],
+   "capture": "static",
+   "status": "needs_url",
+   "aiNative": null,
+   "ownership": null,
+   "hq": null,
+   "funding": null,
+   "employees": null,
+   "ignore_patterns": [],
+   "added": "2026-12-21",
+   "source": "agent 2026-12-21T19",
+   "source_url": "https://pricingsaas.com/companies/miosalon/diffs/2026W52",
+   "url_attempts": 0,
+   "notes": "reported by PricingSaaS",
+   "ps_slugs": [
+    "miosalon"
+   ]
+  },
+  "mailshake": {
+   "name": "Mailshake",
+   "tier": 3,
+   "category": "Sales & Customer Relationship Management (CRM)",
+   "segment": "B2B",
+   "watch": false,
+   "pricing_urls": [],
+   "domains": [],
+   "capture": "static",
+   "status": "needs_url",
+   "aiNative": null,
+   "ownership": null,
+   "hq": null,
+   "funding": null,
+   "employees": null,
+   "ignore_patterns": [],
+   "added": "2026-12-21",
+   "source": "agent 2026-12-21T19",
+   "source_url": "https://pricingsaas.com/companies/mailshake/diffs/2026W52",
+   "url_attempts": 0,
+   "notes": "reported by PricingSaaS",
+   "ps_slugs": [
+    "mailshake"
+   ]
+  },
+  "hihaho": {
+   "name": "hihaho",
+   "tier": 3,
+   "category": "Marketing & Content",
+   "segment": "B2B",
+   "watch": false,
+   "pricing_urls": [],
+   "domains": [],
+   "capture": "static",
+   "status": "needs_url",
+   "aiNative": null,
+   "ownership": null,
+   "hq": null,
+   "funding": null,
+   "employees": null,
+   "ignore_patterns": [],
+   "added": "2026-12-21",
+   "source": "agent 2026-12-21T19",
+   "source_url": "https://pricingsaas.com/companies/hihaho/diffs/2026W52",
+   "url_attempts": 0,
+   "notes": "reported by PricingSaaS",
+   "ps_slugs": [
+    "hihaho"
+   ]
+  },
+  "eddie-ai": {
+   "name": "Eddie AI",
+   "tier": 3,
+   "category": "AI & Machine Learning",
+   "segment": "Both",
+   "watch": false,
+   "pricing_urls": [],
+   "domains": [],
+   "capture": "static",
+   "status": "needs_url",
+   "aiNative": null,
+   "ownership": null,
+   "hq": null,
+   "funding": null,
+   "employees": null,
+   "ignore_patterns": [],
+   "added": "2026-12-21",
+   "source": "agent 2026-12-21T19",
+   "source_url": "https://pricingsaas.com/companies/heyeddie/diffs/2026W52",
+   "url_attempts": 0,
+   "notes": "reported by PricingSaaS",
+   "ps_slugs": [
+    "heyeddie"
+   ]
+  },
+  "hex": {
+   "name": "Hex",
+   "tier": 3,
+   "category": "Data & Analytics",
+   "segment": "B2B",
+   "watch": false,
+   "pricing_urls": [],
+   "domains": [],
+   "capture": "static",
+   "status": "needs_url",
+   "aiNative": null,
+   "ownership": null,
+   "hq": null,
+   "funding": null,
+   "employees": null,
+   "ignore_patterns": [],
+   "added": "2026-12-21",
+   "source": "agent 2026-12-21T19",
+   "source_url": "https://pricingsaas.com/companies/hex/diffs/2026W52",
+   "url_attempts": 0,
+   "notes": "reported by PricingSaaS",
+   "ps_slugs": [
+    "hex"
+   ]
+  },
+  "guidebook": {
+   "name": "Guidebook",
+   "tier": 3,
+   "category": "Business Operations",
+   "segment": "B2B",
+   "watch": false,
+   "pricing_urls": [],
+   "domains": [],
+   "capture": "static",
+   "status": "needs_url",
+   "aiNative": null,
+   "ownership": null,
+   "hq": null,
+   "funding": null,
+   "employees": null,
+   "ignore_patterns": [],
+   "added": "2026-12-21",
+   "source": "agent 2026-12-21T19",
+   "source_url": "https://pricingsaas.com/companies/guidebook/diffs/2026W52",
+   "url_attempts": 0,
+   "notes": "reported by PricingSaaS",
+   "ps_slugs": [
+    "guidebook"
+   ]
+  },
+  "nitro": {
+   "name": "Nitro",
+   "tier": 3,
+   "category": "Business Operations",
+   "segment": "B2B",
+   "watch": false,
+   "pricing_urls": [
+    "https://www.gonitro.com/pricing"
+   ],
+   "domains": [
+    "gonitro.com"
+   ],
+   "capture": "static",
+   "status": "candidate",
+   "aiNative": null,
+   "ownership": null,
+   "hq": null,
+   "funding": null,
+   "employees": null,
+   "ignore_patterns": [],
+   "added": "2026-12-21",
+   "source": "agent 2026-12-21T19",
+   "source_url": "https://pricingsaas.com/companies/gonitro/diffs/2026W52",
+   "url_attempts": 0,
+   "notes": "reported by PricingSaaS",
+   "ps_slugs": [
+    "gonitro"
+   ]
+  },
+  "gixo": {
+   "name": "Gixo",
+   "tier": 3,
+   "category": "AI & Machine Learning",
+   "segment": "Both",
+   "watch": false,
+   "pricing_urls": [],
+   "domains": [],
+   "capture": "static",
+   "status": "needs_url",
+   "aiNative": null,
+   "ownership": null,
+   "hq": null,
+   "funding": null,
+   "employees": null,
+   "ignore_patterns": [],
+   "added": "2026-12-21",
+   "source": "agent 2026-12-21T19",
+   "source_url": "https://pricingsaas.com/companies/gixo/diffs/2026W52",
+   "url_attempts": 0,
+   "notes": "reported by PricingSaaS",
+   "ps_slugs": [
+    "gixo"
+   ]
+  },
+  "followr": {
+   "name": "Followr",
+   "tier": 3,
+   "category": "Marketing & Content",
+   "segment": "Both",
+   "watch": false,
+   "pricing_urls": [],
+   "domains": [],
+   "capture": "static",
+   "status": "needs_url",
+   "aiNative": null,
+   "ownership": null,
+   "hq": null,
+   "funding": null,
+   "employees": null,
+   "ignore_patterns": [],
+   "added": "2026-12-21",
+   "source": "agent 2026-12-21T19",
+   "source_url": "https://pricingsaas.com/companies/followr/diffs/2026W52",
+   "url_attempts": 0,
+   "notes": "reported by PricingSaaS",
+   "ps_slugs": [
+    "followr"
+   ]
+  },
+  "flespi": {
+   "name": "flespi",
+   "tier": 3,
+   "category": "Cloud & DevOps",
+   "segment": "B2B",
+   "watch": false,
+   "pricing_urls": [
+    "https://flespi.com/pricing"
+   ],
+   "domains": [
+    "flespi.com"
+   ],
+   "capture": "static",
+   "status": "candidate",
+   "aiNative": null,
+   "ownership": null,
+   "hq": null,
+   "funding": null,
+   "employees": null,
+   "ignore_patterns": [],
+   "added": "2026-12-21",
+   "source": "agent 2026-12-21T19",
+   "source_url": "https://pricingsaas.com/companies/flespi/diffs/2026W52",
+   "url_attempts": 0,
+   "notes": "reported by PricingSaaS",
+   "ps_slugs": [
+    "flespi"
+   ]
+  },
+  "fishbowl": {
+   "name": "Fishbowl",
+   "tier": 3,
+   "category": "Business Operations",
+   "segment": "B2B",
+   "watch": false,
+   "pricing_urls": [
+    "https://www.fishbowlinventory.com/pricing/"
+   ],
+   "domains": [
+    "fishbowlinventory.com"
+   ],
+   "capture": "static",
+   "status": "candidate",
+   "aiNative": null,
+   "ownership": null,
+   "hq": null,
+   "funding": null,
+   "employees": null,
+   "ignore_patterns": [],
+   "added": "2026-12-21",
+   "source": "agent 2026-12-21T19",
+   "source_url": "https://pricingsaas.com/companies/fishbowlinventory/diffs/2026W52",
+   "url_attempts": 0,
+   "notes": "reported by PricingSaaS",
+   "ps_slugs": [
+    "fishbowlinventory"
+   ]
+  },
+  "filemail": {
+   "name": "Filemail",
+   "tier": 3,
+   "category": "Collaboration & Productivity",
+   "segment": "Both",
+   "watch": false,
+   "pricing_urls": [],
+   "domains": [],
+   "capture": "static",
+   "status": "needs_url",
+   "aiNative": null,
+   "ownership": null,
+   "hq": null,
+   "funding": null,
+   "employees": null,
+   "ignore_patterns": [],
+   "added": "2026-12-21",
+   "source": "agent 2026-12-21T19",
+   "source_url": "https://pricingsaas.com/companies/filemail/diffs/2026W52",
+   "url_attempts": 0,
+   "notes": "reported by PricingSaaS",
+   "ps_slugs": [
+    "filemail"
+   ]
+  },
+  "ez-floor-planner": {
+   "name": "EZ Floor Planner",
+   "tier": 3,
+   "category": "AI & Machine Learning",
+   "segment": "Both",
+   "watch": false,
+   "pricing_urls": [],
+   "domains": [],
+   "capture": "static",
+   "status": "needs_url",
+   "aiNative": null,
+   "ownership": null,
+   "hq": null,
+   "funding": null,
+   "employees": null,
+   "ignore_patterns": [],
+   "added": "2026-12-21",
+   "source": "agent 2026-12-21T19",
+   "source_url": "https://pricingsaas.com/companies/ezfloorplanner/diffs/2026W52",
+   "url_attempts": 0,
+   "notes": "reported by PricingSaaS",
+   "ps_slugs": [
+    "ezfloorplanner"
+   ]
+  },
+  "deploygate": {
+   "name": "DeployGate",
+   "tier": 3,
+   "category": "Software Development & Testing",
+   "segment": "B2B",
+   "watch": false,
+   "pricing_urls": [
+    "https://deploygate.com/pricing"
+   ],
+   "domains": [
+    "deploygate.com"
+   ],
+   "capture": "static",
+   "status": "candidate",
+   "aiNative": null,
+   "ownership": null,
+   "hq": null,
+   "funding": null,
+   "employees": null,
+   "ignore_patterns": [],
+   "added": "2026-12-21",
+   "source": "agent 2026-12-21T19",
+   "source_url": "https://pricingsaas.com/companies/deploygate/diffs/2026W52",
+   "url_attempts": 0,
+   "notes": "reported by PricingSaaS",
+   "ps_slugs": [
+    "deploygate"
+   ]
+  },
+  "decktopus": {
+   "name": "Decktopus",
+   "tier": 3,
+   "category": "Collaboration & Productivity",
+   "segment": "Both",
+   "watch": false,
+   "pricing_urls": [
+    "https://decktopus.com/pricing"
+   ],
+   "domains": [
+    "decktopus.com"
+   ],
+   "capture": "static",
+   "status": "candidate",
+   "aiNative": null,
+   "ownership": null,
+   "hq": null,
+   "funding": null,
+   "employees": null,
+   "ignore_patterns": [],
+   "added": "2026-12-21",
+   "source": "agent 2026-12-21T19",
+   "source_url": "https://pricingsaas.com/companies/decktopus/diffs/2026W52",
+   "url_attempts": 0,
+   "notes": "reported by PricingSaaS",
+   "ps_slugs": [
+    "decktopus"
+   ]
+  },
+  "dbmarlin": {
+   "name": "DBmarlin",
+   "tier": 3,
+   "category": "Data & Analytics",
+   "segment": "B2B",
+   "watch": false,
+   "pricing_urls": [
+    "https://www.dbmarlin.com/pricing"
+   ],
+   "domains": [
+    "dbmarlin.com"
+   ],
+   "capture": "static",
+   "status": "candidate",
+   "aiNative": null,
+   "ownership": null,
+   "hq": null,
+   "funding": null,
+   "employees": null,
+   "ignore_patterns": [],
+   "added": "2026-12-21",
+   "source": "agent 2026-12-21T19",
+   "source_url": "https://pricingsaas.com/companies/dbmarlin/diffs/2026W52",
+   "url_attempts": 0,
+   "notes": "reported by PricingSaaS",
+   "ps_slugs": [
+    "dbmarlin"
+   ]
+  },
+  "datadome": {
+   "name": "DataDome",
+   "tier": 3,
+   "category": "Cybersecurity & Identity Management",
+   "segment": "B2B",
+   "watch": false,
+   "pricing_urls": [],
+   "domains": [],
+   "capture": "static",
+   "status": "needs_url",
+   "aiNative": null,
+   "ownership": null,
+   "hq": null,
+   "funding": null,
+   "employees": null,
+   "ignore_patterns": [],
+   "added": "2026-12-21",
+   "source": "agent 2026-12-21T19",
+   "source_url": "https://pricingsaas.com/companies/datadome/diffs/2026W52",
+   "url_attempts": 0,
+   "notes": "reported by PricingSaaS",
+   "ps_slugs": [
+    "datadome"
+   ]
+  },
+  "creatio": {
+   "name": "Creatio",
+   "tier": 3,
+   "category": "Sales & Customer Relationship Management (CRM)",
+   "segment": "B2B",
+   "watch": false,
+   "pricing_urls": [],
+   "domains": [],
+   "capture": "static",
+   "status": "needs_url",
+   "aiNative": null,
+   "ownership": null,
+   "hq": null,
+   "funding": null,
+   "employees": null,
+   "ignore_patterns": [],
+   "added": "2026-12-21",
+   "source": "agent 2026-12-21T19",
+   "source_url": "https://pricingsaas.com/companies/creatio/diffs/2026W52",
+   "url_attempts": 0,
+   "notes": "reported by PricingSaaS",
+   "ps_slugs": [
+    "creatio"
+   ]
+  },
+  "contractsafe": {
+   "name": "ContractSafe",
+   "tier": 3,
+   "category": "Business Operations",
+   "segment": "B2B",
+   "watch": false,
+   "pricing_urls": [],
+   "domains": [],
+   "capture": "static",
+   "status": "needs_url",
+   "aiNative": null,
+   "ownership": null,
+   "hq": null,
+   "funding": null,
+   "employees": null,
+   "ignore_patterns": [],
+   "added": "2026-12-21",
+   "source": "agent 2026-12-21T19",
+   "source_url": "https://pricingsaas.com/companies/contractsafe/diffs/2026W52",
+   "url_attempts": 0,
+   "notes": "reported by PricingSaaS",
+   "ps_slugs": [
+    "contractsafe"
+   ]
+  },
+  "constrafor": {
+   "name": "Constrafor",
+   "tier": 3,
+   "category": "Business Operations",
+   "segment": "B2B",
+   "watch": false,
+   "pricing_urls": [
+    "https://www.constrafor.com/pricing"
+   ],
+   "domains": [
+    "constrafor.com"
+   ],
+   "capture": "static",
+   "status": "candidate",
+   "aiNative": null,
+   "ownership": null,
+   "hq": null,
+   "funding": null,
+   "employees": null,
+   "ignore_patterns": [],
+   "added": "2026-12-21",
+   "source": "agent 2026-12-21T19",
+   "source_url": "https://pricingsaas.com/companies/constrafor/diffs/2026W52",
+   "url_attempts": 0,
+   "notes": "reported by PricingSaaS",
+   "ps_slugs": [
+    "constrafor"
+   ]
+  },
+  "coingate": {
+   "name": "CoinGate",
+   "tier": 3,
+   "category": "Finance & Accounting",
+   "segment": "B2B",
+   "watch": false,
+   "pricing_urls": [
+    "https://coingate.com/pricing"
+   ],
+   "domains": [
+    "coingate.com"
+   ],
+   "capture": "static",
+   "status": "candidate",
+   "aiNative": null,
+   "ownership": null,
+   "hq": null,
+   "funding": null,
+   "employees": null,
+   "ignore_patterns": [],
+   "added": "2026-12-21",
+   "source": "agent 2026-12-21T19",
+   "source_url": "https://pricingsaas.com/companies/coingate/diffs/2026W52",
+   "url_attempts": 0,
+   "notes": "reported by PricingSaaS",
+   "ps_slugs": [
+    "coingate"
+   ]
+  },
+  "cognism": {
+   "name": "Cognism",
+   "tier": 3,
+   "category": "Sales & Customer Relationship Management (CRM)",
+   "segment": "B2B",
+   "watch": false,
+   "pricing_urls": [
+    "https://www.cognism.com/pricing"
+   ],
+   "domains": [
+    "cognism.com"
+   ],
+   "capture": "static",
+   "status": "candidate",
+   "aiNative": null,
+   "ownership": null,
+   "hq": null,
+   "funding": null,
+   "employees": null,
+   "ignore_patterns": [],
+   "added": "2026-12-21",
+   "source": "agent 2026-12-21T19",
+   "source_url": "https://pricingsaas.com/companies/cognism/diffs/2026W52",
+   "url_attempts": 0,
+   "notes": "reported by PricingSaaS",
+   "ps_slugs": [
+    "cognism"
+   ]
+  },
+  "capacities": {
+   "name": "Capacities",
+   "tier": 3,
+   "category": "Collaboration & Productivity",
+   "segment": "Both",
+   "watch": false,
+   "pricing_urls": [
+    "https://capacities.io/pricing"
+   ],
+   "domains": [
+    "capacities.io"
+   ],
+   "capture": "static",
+   "status": "candidate",
+   "aiNative": null,
+   "ownership": null,
+   "hq": null,
+   "funding": null,
+   "employees": null,
+   "ignore_patterns": [],
+   "added": "2026-12-21",
+   "source": "agent 2026-12-21T19",
+   "source_url": "https://pricingsaas.com/companies/capacities/diffs/2026W52",
+   "url_attempts": 0,
+   "notes": "reported by PricingSaaS",
+   "ps_slugs": [
+    "capacities"
+   ]
+  },
+  "blue-j": {
+   "name": "Blue J",
+   "tier": 3,
+   "category": "Finance & Accounting",
+   "segment": "B2B",
+   "watch": false,
+   "pricing_urls": [
+    "https://www.bluej.com/pricing"
+   ],
+   "domains": [
+    "bluej.com"
+   ],
+   "capture": "static",
+   "status": "candidate",
+   "aiNative": null,
+   "ownership": null,
+   "hq": null,
+   "funding": null,
+   "employees": null,
+   "ignore_patterns": [],
+   "added": "2026-12-21",
+   "source": "agent 2026-12-21T19",
+   "source_url": "https://pricingsaas.com/companies/bluej/diffs/2026W52",
+   "url_attempts": 0,
+   "notes": "reported by PricingSaaS",
+   "ps_slugs": [
+    "bluej"
+   ]
+  },
+  "blackthorn": {
+   "name": "Blackthorn",
+   "tier": 3,
+   "category": "Business Operations",
+   "segment": "B2B",
+   "watch": false,
+   "pricing_urls": [
+    "https://blackthorn.io/pricing/"
+   ],
+   "domains": [
+    "blackthorn.io"
+   ],
+   "capture": "static",
+   "status": "candidate",
+   "aiNative": null,
+   "ownership": null,
+   "hq": null,
+   "funding": null,
+   "employees": null,
+   "ignore_patterns": [],
+   "added": "2026-12-21",
+   "source": "agent 2026-12-21T19",
+   "source_url": "https://pricingsaas.com/companies/blackthorn/diffs/2026W52",
+   "url_attempts": 0,
+   "notes": "reported by PricingSaaS",
+   "ps_slugs": [
+    "blackthorn"
+   ]
+  },
+  "blacksmith": {
+   "name": "Blacksmith",
+   "tier": 3,
+   "category": "Cloud & DevOps",
+   "segment": "B2B",
+   "watch": false,
+   "pricing_urls": [
+    "https://www.blacksmith.sh/pricing"
+   ],
+   "domains": [
+    "blacksmith.sh"
+   ],
+   "capture": "static",
+   "status": "candidate",
+   "aiNative": null,
+   "ownership": null,
+   "hq": null,
+   "funding": null,
+   "employees": null,
+   "ignore_patterns": [],
+   "added": "2026-12-21",
+   "source": "agent 2026-12-21T19",
+   "source_url": "https://pricingsaas.com/companies/blacksmith/diffs/2026W52",
+   "url_attempts": 0,
+   "notes": "reported by PricingSaaS",
+   "ps_slugs": [
+    "blacksmith"
    ]
   }
  }
