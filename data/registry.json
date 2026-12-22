@@ -39326,7 +39326,7 @@
    "domains": [
     "picktime.com"
    ],
-   "capture": "static",
+   "capture": "browser",
    "status": "active",
    "aiNative": null,
    "ownership": null,
@@ -49646,7 +49646,7 @@
     "gonitro.com"
    ],
    "capture": "static",
-   "status": "candidate",
+   "status": "active",
    "aiNative": null,
    "ownership": null,
    "hq": null,
@@ -49725,7 +49725,7 @@
     "flespi.com"
    ],
    "capture": "static",
-   "status": "candidate",
+   "status": "active",
    "aiNative": null,
    "ownership": null,
    "hq": null,
@@ -49754,7 +49754,7 @@
     "fishbowlinventory.com"
    ],
    "capture": "static",
-   "status": "candidate",
+   "status": "active",
    "aiNative": null,
    "ownership": null,
    "hq": null,
@@ -49833,7 +49833,7 @@
     "deploygate.com"
    ],
    "capture": "static",
-   "status": "candidate",
+   "status": "active",
    "aiNative": null,
    "ownership": null,
    "hq": null,
@@ -49862,7 +49862,7 @@
     "decktopus.com"
    ],
    "capture": "static",
-   "status": "candidate",
+   "status": "active",
    "aiNative": null,
    "ownership": null,
    "hq": null,
@@ -49891,7 +49891,7 @@
     "dbmarlin.com"
    ],
    "capture": "static",
-   "status": "candidate",
+   "status": "active",
    "aiNative": null,
    "ownership": null,
    "hq": null,
@@ -49995,7 +49995,7 @@
     "constrafor.com"
    ],
    "capture": "static",
-   "status": "candidate",
+   "status": "active",
    "aiNative": null,
    "ownership": null,
    "hq": null,
@@ -50024,7 +50024,7 @@
     "coingate.com"
    ],
    "capture": "static",
-   "status": "candidate",
+   "status": "active",
    "aiNative": null,
    "ownership": null,
    "hq": null,
@@ -50046,14 +50046,12 @@
    "category": "Sales & Customer Relationship Management (CRM)",
    "segment": "B2B",
    "watch": false,
-   "pricing_urls": [
-    "https://www.cognism.com/pricing"
-   ],
+   "pricing_urls": [],
    "domains": [
     "cognism.com"
    ],
    "capture": "static",
-   "status": "candidate",
+   "status": "needs_url",
    "aiNative": null,
    "ownership": null,
    "hq": null,
@@ -50063,8 +50061,8 @@
    "added": "2026-12-21",
    "source": "agent 2026-12-21T19",
    "source_url": "https://pricingsaas.com/companies/cognism/diffs/2026W52",
-   "url_attempts": 0,
-   "notes": "reported by PricingSaaS",
+   "url_attempts": 1,
+   "notes": "rejected https://www.cognism.com/pricing: page shows no prices",
    "ps_slugs": [
     "cognism"
    ]
@@ -50082,7 +50080,7 @@
     "capacities.io"
    ],
    "capture": "static",
-   "status": "candidate",
+   "status": "active",
    "aiNative": null,
    "ownership": null,
    "hq": null,
@@ -50111,7 +50109,7 @@
     "bluej.com"
    ],
    "capture": "static",
-   "status": "candidate",
+   "status": "active",
    "aiNative": null,
    "ownership": null,
    "hq": null,
@@ -50140,7 +50138,7 @@
     "blackthorn.io"
    ],
    "capture": "static",
-   "status": "candidate",
+   "status": "active",
    "aiNative": null,
    "ownership": null,
    "hq": null,
@@ -50169,7 +50167,7 @@
     "blacksmith.sh"
    ],
    "capture": "static",
-   "status": "candidate",
+   "status": "active",
    "aiNative": null,
    "ownership": null,
    "hq": null,
@@ -50183,6 +50181,206 @@
    "notes": "reported by PricingSaaS",
    "ps_slugs": [
     "blacksmith"
+   ]
+  },
+  "bigtime": {
+   "name": "BigTime",
+   "tier": 3,
+   "category": "Project Management",
+   "segment": "B2B",
+   "watch": false,
+   "pricing_urls": [],
+   "domains": [],
+   "capture": "static",
+   "status": "needs_url",
+   "aiNative": null,
+   "ownership": null,
+   "hq": null,
+   "funding": null,
+   "employees": null,
+   "ignore_patterns": [],
+   "added": "2026-12-22",
+   "source": "agent 2026-12-22T07",
+   "source_url": "https://pricingsaas.com/companies/bigtime/diffs/2026W52",
+   "url_attempts": 0,
+   "notes": "reported by PricingSaaS",
+   "ps_slugs": [
+    "bigtime"
+   ]
+  },
+  "bigcontacts": {
+   "name": "BIGContacts",
+   "tier": 3,
+   "category": "Sales & Customer Relationship Management (CRM)",
+   "segment": "B2B",
+   "watch": false,
+   "pricing_urls": [],
+   "domains": [],
+   "capture": "static",
+   "status": "needs_url",
+   "aiNative": null,
+   "ownership": null,
+   "hq": null,
+   "funding": null,
+   "employees": null,
+   "ignore_patterns": [],
+   "added": "2026-12-22",
+   "source": "agent 2026-12-22T07",
+   "source_url": "https://pricingsaas.com/companies/bigcontacts/diffs/2026W52",
+   "url_attempts": 0,
+   "notes": "reported by PricingSaaS",
+   "ps_slugs": [
+    "bigcontacts"
+   ]
+  },
+  "betterment": {
+   "name": "Betterment",
+   "tier": 3,
+   "category": "Finance & Accounting",
+   "segment": "B2C",
+   "watch": false,
+   "pricing_urls": [],
+   "domains": [],
+   "capture": "static",
+   "status": "needs_url",
+   "aiNative": null,
+   "ownership": null,
+   "hq": null,
+   "funding": null,
+   "employees": null,
+   "ignore_patterns": [],
+   "added": "2026-12-22",
+   "source": "agent 2026-12-22T07",
+   "source_url": "https://pricingsaas.com/companies/betterment/diffs/2026W52",
+   "url_attempts": 0,
+   "notes": "reported by PricingSaaS",
+   "ps_slugs": [
+    "betterment"
+   ]
+  },
+  "babelway": {
+   "name": "Babelway",
+   "tier": 3,
+   "category": "Business Operations",
+   "segment": "B2B",
+   "watch": false,
+   "pricing_urls": [],
+   "domains": [],
+   "capture": "static",
+   "status": "needs_url",
+   "aiNative": null,
+   "ownership": null,
+   "hq": null,
+   "funding": null,
+   "employees": null,
+   "ignore_patterns": [],
+   "added": "2026-12-22",
+   "source": "agent 2026-12-22T07",
+   "source_url": "https://pricingsaas.com/companies/babelway/diffs/2026W52",
+   "url_attempts": 0,
+   "notes": "reported by PricingSaaS",
+   "ps_slugs": [
+    "babelway"
+   ]
+  },
+  "axios-hq": {
+   "name": "Axios HQ",
+   "tier": 3,
+   "category": "Collaboration & Productivity",
+   "segment": "B2B",
+   "watch": false,
+   "pricing_urls": [],
+   "domains": [],
+   "capture": "static",
+   "status": "needs_url",
+   "aiNative": null,
+   "ownership": null,
+   "hq": null,
+   "funding": null,
+   "employees": null,
+   "ignore_patterns": [],
+   "added": "2026-12-22",
+   "source": "agent 2026-12-22T07",
+   "source_url": "https://pricingsaas.com/companies/axioshq/diffs/2026W52",
+   "url_attempts": 0,
+   "notes": "reported by PricingSaaS",
+   "ps_slugs": [
+    "axioshq"
+   ]
+  },
+  "awork": {
+   "name": "awork",
+   "tier": 3,
+   "category": "Project Management",
+   "segment": "B2B",
+   "watch": false,
+   "pricing_urls": [],
+   "domains": [],
+   "capture": "static",
+   "status": "needs_url",
+   "aiNative": null,
+   "ownership": null,
+   "hq": null,
+   "funding": null,
+   "employees": null,
+   "ignore_patterns": [],
+   "added": "2026-12-22",
+   "source": "agent 2026-12-22T07",
+   "source_url": "https://pricingsaas.com/companies/awork/diffs/2026W52",
+   "url_attempts": 0,
+   "notes": "reported by PricingSaaS",
+   "ps_slugs": [
+    "awork"
+   ]
+  },
+  "avochato": {
+   "name": "Avochato",
+   "tier": 3,
+   "category": "Collaboration & Productivity",
+   "segment": "B2B",
+   "watch": false,
+   "pricing_urls": [],
+   "domains": [],
+   "capture": "static",
+   "status": "needs_url",
+   "aiNative": null,
+   "ownership": null,
+   "hq": null,
+   "funding": null,
+   "employees": null,
+   "ignore_patterns": [],
+   "added": "2026-12-22",
+   "source": "agent 2026-12-22T07",
+   "source_url": "https://pricingsaas.com/companies/avochato/diffs/2026W52",
+   "url_attempts": 0,
+   "notes": "reported by PricingSaaS",
+   "ps_slugs": [
+    "avochato"
+   ]
+  },
+  "apyhub": {
+   "name": "ApyHub",
+   "tier": 3,
+   "category": "Cloud & DevOps",
+   "segment": "B2B",
+   "watch": false,
+   "pricing_urls": [],
+   "domains": [],
+   "capture": "static",
+   "status": "needs_url",
+   "aiNative": null,
+   "ownership": null,
+   "hq": null,
+   "funding": null,
+   "employees": null,
+   "ignore_patterns": [],
+   "added": "2026-12-22",
+   "source": "agent 2026-12-22T07",
+   "source_url": "https://pricingsaas.com/companies/apyhub/diffs/2026W52",
+   "url_attempts": 0,
+   "notes": "reported by PricingSaaS",
+   "ps_slugs": [
+    "apyhub"
    ]
   }
  }

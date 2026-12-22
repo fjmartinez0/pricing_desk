@@ -1,0 +1,45 @@
+Skip to content
+Sign in
+⌘K
+Sign inGet started
+Back
+Pricing briefing
+I
+Ideogram
+PACKAGING CHANGE
+Ideogram removed the slow-queue fallback for MCP requests
+By Rob Litterst, Co-founder, PricingSaaS
+Published Dec 22, 2026
+Ideogram now stops MCP requests outright when priority credits run out, with no fallback.
+See before and after
+Enlarge
+Ideogram’s pricing page · Change detected Dec 22, 2026
+What changed
+Ideogram's pricing page changed the wording on how MCP requests behave once priority credits are exhausted. The prior copy said MCP usage simply "draws from the same subscription" once priority credits ran out. The page now says MCP requests use the same credits but stop outright when they run out, instead of moving to the slow queue the way regular app usage does.
+App-based generation is unchanged: it still falls back to the slow queue when priority credits run out, except for the specific features that require priority credits to work at all.
+Why it matters
+For a product leader, this draws a harder line between how Ideogram treats human app usage versus programmatic MCP access, even though both draw from the same credit pool. A workflow built on Ideogram's MCP server now fails outright on credit exhaustion instead of degrading gracefully into a slower queue, which matters if you have retries, scheduled jobs, or agents calling it unattended.
+It's also a reminder that how automated or agentic access degrades under load is a packaging decision in its own right, not an afterthought. Watch whether Ideogram brings a slow-queue option back for MCP, or whether other MCP-serving AI tools converge on the same harder-stop pattern for programmatic traffic.
+In context
+Ideogram keeps reworking how its credits behave: it swapped pay-as-you-go pricing for credit packs on Dec 7, 2026 and, according to Pulse's record, added a $125 Max plan with 16K priority credits the very next day, on Dec 8, 2026 — so this MCP wording change lands inside a credits overhaul Ideogram touched twice in the two weeks before this one, not as an isolated tweak. Pulse tracked 748 pricing changes touching credits and usage billing across 404 companies in the last 180 days, 12.9% of the 5,803 changes it tracked in that same window, with Pika and Lambdatest touching the pattern most often — Ideogram sits inside a crowded pattern rather than inventing one. The sharper read for a product leader: treating MCP access as a stricter metering channel than the human-facing app is itself a packaging choice, and Ideogram just made that choice explicit in its own copy instead of leaving it vague.
+Common questions
+Does this change what MCP requests cost?
+No — the per-request credit cost is unchanged. This only changes what happens once priority credits run out, not what a request costs beforehand.
+What should a team running Ideogram through MCP do differently?
+Add monitoring or backoff specifically around MCP credit exhaustion, since those calls now fail outright instead of slowing down, and budget priority credits with unattended or scheduled workflows in mind, not just interactive use.
+Is this likely to change again soon?
+Ideogram touched its credits system twice in the two weeks before this change, so further tightening or clarification of MCP limits wouldn't be surprising — worth checking back before building long-running MCP workflows against it.
+Sources
+Pulse: Ideogram pricing changes, Dec 22, 2026pricingsaas.com/companies/ideogram/diffs/2026D356
+Ideogram pricing pageideogram.ai/pricing
+Keep exploring
+All changes from IdeogramAll pricing news
+B
+Baseten
+Baseten added a new model to its Loops training pricing table
+V
+Vercel
+Vercel added Security Review to its Agent feature list
+E
+ElevenLabs
+ElevenLabs swapped Scale's team seats for Custom Voice Slots

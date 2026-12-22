@@ -128120,7 +128120,7 @@
    ],
    "title": "Intercom deepens startup discount to 96% off, Essential plan drops to $30/mo — Dec 20, 2026 · PricingSaaS Pulse",
    "first_seen_run": "2026-12-20T07",
-   "status": "decided",
+   "status": "done",
    "attempts": 0,
    "waits": 4,
    "company": "intercom",
@@ -128134,7 +128134,7 @@
      "text": "Early Stage startup discount shows 96% off (Essential example $30/mo), up from 93% ($65/mo); looks like an A/B test"
     }
    },
-   "outcome": null,
+   "outcome": "promo intercom-promo-2026w52",
    "decided_run": "2026-12-20T07"
   },
   {
@@ -128334,7 +128334,7 @@
    "first_seen_run": "2026-12-21T07",
    "status": "decided",
    "attempts": 0,
-   "waits": 2,
+   "waits": 3,
    "company": "payfacile",
    "decision": {
     "kind": "limit_change",
@@ -129363,7 +129363,7 @@
    "first_seen_run": "2026-12-21T07",
    "status": "decided",
    "attempts": 0,
-   "waits": 2,
+   "waits": 3,
    "company": "name-com",
    "decision": {
     "kind": "promo",
@@ -129552,7 +129552,7 @@
    "first_seen_run": "2026-12-21T07",
    "status": "decided",
    "attempts": 0,
-   "waits": 2,
+   "waits": 3,
    "company": "movylo",
    "decision": {
     "kind": "price_cut",
@@ -129781,7 +129781,7 @@
    "first_seen_run": "2026-12-21T07",
    "status": "decided",
    "attempts": 0,
-   "waits": 2,
+   "waits": 3,
    "company": "microsoft-365",
    "decision": {
     "kind": "promo",
@@ -129924,7 +129924,7 @@
    "first_seen_run": "2026-12-21T07",
    "status": "decided",
    "attempts": 0,
-   "waits": 2,
+   "waits": 3,
    "company": "manus",
    "decision": {
     "kind": "promo",
@@ -130246,7 +130246,7 @@
    "first_seen_run": "2026-12-21T07",
    "status": "decided",
    "attempts": 0,
-   "waits": 2,
+   "waits": 3,
    "company": "linear",
    "decision": {
     "kind": "feature_move",
@@ -130393,7 +130393,7 @@
    "first_seen_run": "2026-12-21T07",
    "status": "decided",
    "attempts": 0,
-   "waits": 2,
+   "waits": 3,
    "company": "lightfield",
    "decision": {
     "kind": "plan_change",
@@ -131127,7 +131127,7 @@
    "first_seen_run": "2026-12-21T07",
    "status": "decided",
    "attempts": 0,
-   "waits": 2,
+   "waits": 3,
    "company": "kickofflabs",
    "decision": {
     "kind": "feature_move",
@@ -131623,7 +131623,7 @@
    "first_seen_run": "2026-12-21T07",
    "status": "decided",
    "attempts": 0,
-   "waits": 2,
+   "waits": 3,
    "company": "intercom",
    "decision": {
     "kind": "promo",
@@ -132152,7 +132152,7 @@
    "first_seen_run": "2026-12-21T07",
    "status": "decided",
    "attempts": 0,
-   "waits": 1,
+   "waits": 2,
    "company": "higgsfield-ai",
    "decision": {
     "kind": "promo",
@@ -132667,7 +132667,7 @@
    "first_seen_run": "2026-12-21T07",
    "status": "decided",
    "attempts": 0,
-   "waits": 1,
+   "waits": 2,
    "company": "splunk",
    "decision": {
     "kind": "feature_move",
@@ -132834,7 +132834,7 @@
    "first_seen_run": "2026-12-21T07",
    "status": "decided",
    "attempts": 0,
-   "waits": 1,
+   "waits": 2,
    "company": "expressvpn",
    "decision": {
     "kind": "promo",
@@ -132894,12 +132894,19 @@
    "article_files": [],
    "title": "BioRender clarifies Lab plan seat limits, keeps $99/mo for 5 seats — Dec 21, 2026 · PricingSaaS Pulse",
    "first_seen_run": "2026-12-21T07",
-   "status": "todo",
+   "status": "done",
    "attempts": 0,
    "waits": 0,
-   "company": null,
-   "decision": null,
-   "outcome": null
+   "company": "biorender",
+   "decision": {
+    "kind": "duplicate",
+    "why": "Already recorded as biorender-2026w52: the Lab plan subtitle change with the $99 for 5 seats price unchanged.",
+    "detail": "line",
+    "record": null,
+    "promo": null
+   },
+   "outcome": "dropped (duplicate)",
+   "decided_run": "2026-12-22T07"
   },
   {
    "report_id": "bird:2026-W52",
@@ -132915,12 +132922,19 @@
    "article_files": [],
    "title": "Bird shifts automations from flat per-run fees to free-tier-then-pay pricing — Dec 21, 2026 · PricingSaaS Pulse",
    "first_seen_run": "2026-12-21T07",
-   "status": "todo",
+   "status": "done",
    "attempts": 0,
    "waits": 0,
-   "company": null,
-   "decision": null,
-   "outcome": null
+   "company": "bird",
+   "decision": {
+    "kind": "duplicate",
+    "why": "Already recorded as bird-2026w52: automations billed per run beyond a free allowance.",
+    "detail": "line",
+    "record": null,
+    "promo": null
+   },
+   "outcome": "dropped (duplicate)",
+   "decided_run": "2026-12-22T07"
   },
   {
    "report_id": "wordwall:2026-W52",
@@ -133062,7 +133076,7 @@
    "first_seen_run": "2026-12-21T19",
    "status": "decided",
    "attempts": 0,
-   "waits": 1,
+   "waits": 2,
    "company": "voices",
    "decision": {
     "kind": "promo",
@@ -134188,7 +134202,7 @@
    "first_seen_run": "2026-12-21T19",
    "status": "decided",
    "attempts": 0,
-   "waits": 1,
+   "waits": 2,
    "company": "casefleet",
    "decision": {
     "kind": "feature_move",
@@ -134542,12 +134556,19 @@
    "article_files": [],
    "title": "Babelway: full 8-tier pricing table hidden behind Contact us — Dec 21, 2026 · PricingSaaS Pulse",
    "first_seen_run": "2026-12-21T19",
-   "status": "todo",
+   "status": "done",
    "attempts": 0,
    "waits": 0,
-   "company": null,
-   "decision": null,
-   "outcome": null
+   "company": "babelway",
+   "decision": {
+    "kind": "price_hidden",
+    "why": "The 8-tier price table was replaced by a single starting price with the rest behind Contact us.",
+    "detail": "line",
+    "record": null,
+    "promo": null
+   },
+   "outcome": "dropped (price_hidden)",
+   "decided_run": "2026-12-22T07"
   },
   {
    "report_id": "datadome:2026-W52",
@@ -135445,12 +135466,19 @@
    "article_files": [],
    "title": "Better Stack drops $5/server vulnerability monitoring add-on from cloud lineup — Dec 21, 2026 · PricingSaaS Pulse",
    "first_seen_run": "2026-12-21T19",
-   "status": "todo",
+   "status": "done",
    "attempts": 0,
    "waits": 0,
-   "company": null,
-   "decision": null,
-   "outcome": null
+   "company": "betterstack",
+   "decision": {
+    "kind": "duplicate",
+    "why": "Already recorded as betterstack-2026w52: the $5.00 per server Vulnerability monitoring add-on is gone.",
+    "detail": "line",
+    "record": null,
+    "promo": null
+   },
+   "outcome": "dropped (duplicate)",
+   "decided_run": "2026-12-22T07"
   },
   {
    "report_id": "callpage:2026-W52",
@@ -135496,7 +135524,7 @@
    "first_seen_run": "2026-12-21T19",
    "status": "decided",
    "attempts": 0,
-   "waits": 1,
+   "waits": 2,
    "company": "bluebeam",
    "decision": {
     "kind": "plan_change",
@@ -135596,12 +135624,28 @@
    "article_files": [],
    "title": "Avatier restructures pricing to weighted credit model + 1 more change — Dec 21, 2026 · PricingSaaS Pulse",
    "first_seen_run": "2026-12-21T19",
-   "status": "todo",
+   "status": "done",
    "attempts": 0,
    "waits": 0,
-   "company": null,
-   "decision": null,
-   "outcome": null
+   "company": "avatier",
+   "decision": {
+    "kind": "limit_change",
+    "why": "Included credits rose at the same prices (Pro 400 → 1,000, Business 1,000 → 12,500) under a new weighted action-credit model.",
+    "detail": "line",
+    "record": {
+     "group": "down",
+     "delta": "+150% / +1150%",
+     "short": "Avatier raised included credits from 400 to 1,000 on Pro ($99/mo) and from 1,000 to 12,500 on Business ($999/mo) at the same prices, under a new weighted per-action credit model.",
+     "pattern": "Limits loosen",
+     "seg": "B2B",
+     "ai": true,
+     "planLevel": "mid",
+     "reach": 2
+    },
+    "promo": null
+   },
+   "outcome": "added avatier-2026w52",
+   "decided_run": "2026-12-22T07"
   },
   {
    "report_id": "betterment:2026-W52",
@@ -135617,12 +135661,19 @@
    "article_files": [],
    "title": "Betterment raises Cash Reserve APY to 4.45%, trims new-customer boost to 0.70% — Dec 21, 2026 · PricingSaaS Pulse",
    "first_seen_run": "2026-12-21T19",
-   "status": "todo",
+   "status": "done",
    "attempts": 0,
    "waits": 0,
-   "company": null,
-   "decision": null,
-   "outcome": null
+   "company": "betterment",
+   "decision": {
+    "kind": "non_software",
+    "why": "The change is a Cash Reserve interest rate (APY 4.25% → 4.45%), not a software price.",
+    "detail": "line",
+    "record": null,
+    "promo": null
+   },
+   "outcome": "dropped (non_software)",
+   "decided_run": "2026-12-22T07"
   },
   {
    "report_id": "bitdefender.consumer:2026-W52",
@@ -135638,12 +135689,22 @@
    "article_files": [],
    "title": "Bitdefender Consumer ends CyberSales, raising first-year plans up to $20 — Dec 21, 2026 · PricingSaaS Pulse",
    "first_seen_run": "2026-12-21T19",
-   "status": "todo",
+   "status": "done",
    "attempts": 0,
    "waits": 0,
-   "company": null,
-   "decision": null,
-   "outcome": null
+   "company": "bitdefender",
+   "decision": {
+    "kind": "promo",
+    "why": "The CyberSales promo ended, returning first-year prices to higher levels and removing the banner.",
+    "detail": "line",
+    "record": null,
+    "promo": {
+     "kind": "ended",
+     "text": "CyberSales ended: first-year prices rose for Total ($49.99 → $59.99), Premium ($59.99 → $79.99), Ultimate ($69.99 → $89.99) and Ultimate Plus ($119.99 → $139.99)."
+    }
+   },
+   "outcome": "corroborates bitdefender-promo-2026w52",
+   "decided_run": "2026-12-22T07"
   },
   {
    "report_id": "bitdefender:2026-W52",
@@ -135690,12 +135751,28 @@
    "article_files": [],
    "title": "Avochato drops pay-as-you-go for $109-$384/mo flat tiers, adds HIPAA add-on — Dec 21, 2026 · PricingSaaS Pulse",
    "first_seen_run": "2026-12-21T19",
-   "status": "todo",
+   "status": "done",
    "attempts": 0,
    "waits": 0,
-   "company": null,
-   "decision": null,
-   "outcome": null
+   "company": "avochato",
+   "decision": {
+    "kind": "plan_change",
+    "why": "Usage-based Pay as you Go/Standard plans were replaced by flat Sprout/Guac/Avo Toast/Orchard tiers, plus a new $50/mo HIPAA add-on.",
+    "detail": "line",
+    "record": {
+     "group": "pack",
+     "delta": "$109-$384/mo flat",
+     "short": "Avochato replaced usage-based plans ($0-$210 fee plus $0.08-$0.03 per segment) with flat tiers at $109-$384/mo including credits, and added a $50/mo HIPAA add-on.",
+     "pattern": "Tier consolidation",
+     "seg": "B2B",
+     "ai": false,
+     "planLevel": "all",
+     "reach": 3
+    },
+    "promo": null
+   },
+   "outcome": "added avochato-2026w52",
+   "decided_run": "2026-12-22T07"
   },
   {
    "report_id": "bigtime:2026-W52",
@@ -135711,12 +135788,28 @@
    "article_files": [],
    "title": "BigTime pulls Time Agent and Expense Agent AI from Advanced, Premier plans — Dec 21, 2026 · PricingSaaS Pulse",
    "first_seen_run": "2026-12-21T19",
-   "status": "todo",
+   "status": "done",
    "attempts": 0,
    "waits": 0,
-   "company": null,
-   "decision": null,
-   "outcome": null
+   "company": "bigtime",
+   "decision": {
+    "kind": "feature_move",
+    "why": "The Time Agent and Expense Agent AI features (marked Coming Soon) were removed from the Advanced and Premier feature lists.",
+    "detail": "line",
+    "record": {
+     "group": "up",
+     "delta": "AI agents removed",
+     "short": "BigTime removed the Time Agent and Expense Agent AI features, previously marked Coming Soon, from the Advanced and Premier plan lists.",
+     "pattern": "AI moves between tiers",
+     "seg": "B2B",
+     "ai": true,
+     "planLevel": "top",
+     "reach": 1
+    },
+    "promo": null
+   },
+   "outcome": "added bigtime-2026w52",
+   "decided_run": "2026-12-22T07"
   },
   {
    "report_id": "bigcontacts:2026-W52",
@@ -135732,12 +135825,28 @@
    "article_files": [],
    "title": "BIGContacts drops free plan, now offers only a 15-day trial of Business — Dec 21, 2026 · PricingSaaS Pulse",
    "first_seen_run": "2026-12-21T19",
-   "status": "todo",
+   "status": "done",
    "attempts": 0,
    "waits": 0,
-   "company": null,
-   "decision": null,
-   "outcome": null
+   "company": "bigcontacts",
+   "decision": {
+    "kind": "free_plan",
+    "why": "The free plan ($0.00, up to 100 contacts) was removed; the page now shows only Business with a 15-day free trial.",
+    "detail": "line",
+    "record": {
+     "group": "up",
+     "delta": "Free plan removed",
+     "short": "BIGContacts removed its $0.00 free plan for up to 100 contacts; the page now offers Business with a 15-day free trial.",
+     "pattern": "Free plans as funnels",
+     "seg": "B2B",
+     "ai": false,
+     "planLevel": "free",
+     "reach": 2
+    },
+    "promo": null
+   },
+   "outcome": "added bigcontacts-2026w52",
+   "decided_run": "2026-12-22T07"
   },
   {
    "report_id": "axioshq:2026-W52",
@@ -135753,12 +135862,19 @@
    "article_files": [],
    "title": "Axios HQ adds Custom Report Builder—free on Premier, paid add-on on Advanced — Dec 21, 2026 · PricingSaaS Pulse",
    "first_seen_run": "2026-12-21T19",
-   "status": "todo",
+   "status": "done",
    "attempts": 0,
    "waits": 0,
-   "company": null,
-   "decision": null,
-   "outcome": null
+   "company": "axios-hq",
+   "decision": {
+    "kind": "new_feature",
+    "why": "A new Custom report builder was added (free on Premier, paid add-on on Advanced) with no change to existing prices.",
+    "detail": "line",
+    "record": null,
+    "promo": null
+   },
+   "outcome": "dropped (new_feature)",
+   "decided_run": "2026-12-22T07"
   },
   {
    "report_id": "awork:2026-W52",
@@ -135774,12 +135890,19 @@
    "article_files": [],
    "title": "awork cuts AI Plus, Pro and Max tiers, leaving only Starter plan — Dec 21, 2026 · PricingSaaS Pulse",
    "first_seen_run": "2026-12-21T19",
-   "status": "todo",
+   "status": "done",
    "attempts": 0,
    "waits": 0,
-   "company": null,
-   "decision": null,
-   "outcome": null
+   "company": "awork",
+   "decision": {
+    "kind": "price_hidden",
+    "why": "The AI Plus, Pro and Max upgrade tiers are no longer listed; only AI Starter remains. The page text is inconsistent about whether Plus is still shown, so treated as prices removed.",
+    "detail": "line",
+    "record": null,
+    "promo": null
+   },
+   "outcome": "dropped (price_hidden)",
+   "decided_run": "2026-12-22T07"
   },
   {
    "report_id": "apyhub:2026-W52",
@@ -135795,12 +135918,28 @@
    "article_files": [],
    "title": "ApyHub rebuilds pricing as a 6-tier table, adds Team, Scale, Enterprise — Dec 21, 2026 · PricingSaaS Pulse",
    "first_seen_run": "2026-12-21T19",
-   "status": "todo",
+   "status": "done",
    "attempts": 0,
    "waits": 0,
-   "company": null,
-   "decision": null,
-   "outcome": null
+   "company": "apyhub",
+   "decision": {
+    "kind": "plan_change",
+    "why": "Team ($86/mo), Scale ($270/mo) and Enterprise tiers were added above Pro+; existing plan prices unchanged.",
+    "detail": "line",
+    "record": {
+     "group": "pack",
+     "delta": "+Team $86, Scale $270",
+     "short": "ApyHub added Team at $86/mo, Scale at $270/mo and a custom Enterprise tier above Pro+, with existing plan prices unchanged.",
+     "pattern": "New tier",
+     "seg": "B2B",
+     "ai": false,
+     "planLevel": "top",
+     "reach": 1
+    },
+    "promo": null
+   },
+   "outcome": "added apyhub-2026w52",
+   "decided_run": "2026-12-22T07"
   },
   {
    "report_id": "aiven:2026-W52",
@@ -135816,12 +135955,19 @@
    "article_files": [],
    "title": "Aiven adds paid cross-region backup add-on to Startup, Business, Premium — Dec 21, 2026 · PricingSaaS Pulse",
    "first_seen_run": "2026-12-21T19",
-   "status": "todo",
+   "status": "done",
    "attempts": 0,
    "waits": 0,
-   "company": null,
-   "decision": null,
-   "outcome": null
+   "company": "aiven",
+   "decision": {
+    "kind": "duplicate",
+    "why": "Already recorded as aiven-2026w52: add-ons such as backup to another region are now outside the included networking cost.",
+    "detail": "line",
+    "record": null,
+    "promo": null
+   },
+   "outcome": "dropped (duplicate)",
+   "decided_run": "2026-12-22T07"
   },
   {
    "report_id": "airwallex:2026-W52",
@@ -135837,12 +135983,19 @@
    "article_files": [],
    "title": "Airwallex: Airwallex Yield indicative USD returns rose by 0.10pp on each tier: 3.61% to 3.71%, 3.76% to 3.86%, 3.88% to… — Dec 21, 2026 · PricingSaaS Pulse",
    "first_seen_run": "2026-12-21T19",
-   "status": "todo",
+   "status": "done",
    "attempts": 0,
    "waits": 0,
-   "company": null,
-   "decision": null,
-   "outcome": null
+   "company": "airwallex",
+   "decision": {
+    "kind": "non_software",
+    "why": "Airwallex Yield indicative returns rose by 0.10pp per tier; these are interest rates, not software prices.",
+    "detail": "line",
+    "record": null,
+    "promo": null
+   },
+   "outcome": "dropped (non_software)",
+   "decided_run": "2026-12-22T07"
   },
   {
    "report_id": "agora:2026-W52",
@@ -135858,12 +136011,19 @@
    "article_files": [],
    "title": "Agora hikes recording fees 50% and ends free RTC minute coverage — Dec 21, 2026 · PricingSaaS Pulse",
    "first_seen_run": "2026-12-21T19",
-   "status": "todo",
+   "status": "done",
    "attempts": 0,
    "waits": 0,
-   "company": null,
-   "decision": null,
-   "outcome": null
+   "company": "agora",
+   "decision": {
+    "kind": "duplicate",
+    "why": "Already recorded as agora-2026w52: recording price $0.99 → $1.49 per 1,000 minutes and no longer covered by the free RTC minutes.",
+    "detail": "line",
+    "record": null,
+    "promo": null
+   },
+   "outcome": "dropped (duplicate)",
+   "decided_run": "2026-12-22T07"
   },
   {
    "report_id": "aihr:2026-W52",
@@ -135879,12 +136039,19 @@
    "article_files": [],
    "title": "AIHR: Soft Skills Hub removed from the Full Academy Access and Team License feature lists — Dec 21, 2026 · PricingSaaS Pulse",
    "first_seen_run": "2026-12-21T19",
-   "status": "todo",
+   "status": "done",
    "attempts": 0,
    "waits": 0,
-   "company": null,
-   "decision": null,
-   "outcome": null
+   "company": "aihr",
+   "decision": {
+    "kind": "duplicate",
+    "why": "Already recorded as aihr-2026w52: Soft Skills Hub no longer listed in the plan feature lists.",
+    "detail": "line",
+    "record": null,
+    "promo": null
+   },
+   "outcome": "dropped (duplicate)",
+   "decided_run": "2026-12-22T07"
   },
   {
    "report_id": "baseten:2026-W52#5",
@@ -135900,12 +136067,19 @@
    "article_files": [],
    "title": "Baseten doubles L4 GPU rate, adds B300 and GB300 tiers, drops A100 — Dec 21, 2026 · PricingSaaS Pulse",
    "first_seen_run": "2026-12-21T19",
-   "status": "todo",
+   "status": "done",
    "attempts": 0,
    "waits": 0,
-   "company": null,
-   "decision": null,
-   "outcome": null
+   "company": "baseten",
+   "decision": {
+    "kind": "duplicate",
+    "why": "Already recorded as baseten-2026w52: dedicated L4 and RTX-PRO-6000 GPU price rises (the B300/GB300 additions and A100 removal belong to the same restructure).",
+    "detail": "line",
+    "record": null,
+    "promo": null
+   },
+   "outcome": "dropped (duplicate)",
+   "decided_run": "2026-12-22T07"
   },
   {
    "report_id": "captions:2026-W52#2",
@@ -136154,6 +136328,248 @@
    },
    "outcome": "promo openart-promo-2026w52",
    "decided_run": "2026-12-21T19"
+  },
+  {
+   "report_id": "flipsnack:2026-W52",
+   "ps_slug": "flipsnack",
+   "week": "2026-W52",
+   "change_date": null,
+   "urls": [
+    "https://pricingsaas.com/companies/flipsnack/diffs/2026W52"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/flipsnack__2026W52.txt"
+   ],
+   "article_files": [],
+   "title": "Flipsnack splits pricing into business and individual plans, adds $360/mo team Business plan — Dec 21, 2026 · PricingSaaS Pulse",
+   "first_seen_run": "2026-12-22T07",
+   "status": "done",
+   "attempts": 0,
+   "waits": 0,
+   "company": "flipsnack",
+   "decision": {
+    "kind": "plan_change",
+    "why": "Pricing split into business and individual tabs; the old $85 plan became Advanced and a new team Business plan starts from $360 a month billed yearly.",
+    "detail": "line",
+    "record": {
+     "group": "pack",
+     "delta": "New $360 Business",
+     "short": "Flipsnack split its page into business and individual tabs: the $85 plan is now Advanced and a new team Business plan starts from $360 a month billed yearly.",
+     "pattern": "New tier",
+     "seg": "Both",
+     "ai": false,
+     "planLevel": "top",
+     "reach": 2
+    },
+    "promo": null
+   },
+   "outcome": "added flipsnack-2026w52",
+   "decided_run": "2026-12-22T07"
+  },
+  {
+   "report_id": "together:2026-W53",
+   "ps_slug": "together",
+   "week": "2026-W53",
+   "change_date": "2026-12-22",
+   "urls": [
+    "https://pricingsaas.com/companies/together/diffs/2026D356"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/together__2026D356.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/together-ended-its-h100-reservation-discount.txt"
+   ],
+   "title": "Together AI drops limited-time H100 promo: $3.28/GPU-hour reservation deal ends — Dec 22, 2026 · PricingSaaS Pulse",
+   "first_seen_run": "2026-12-22T07",
+   "status": "decided",
+   "attempts": 0,
+   "waits": 1,
+   "company": "together-ai",
+   "decision": {
+    "kind": "promo",
+    "why": "The limited-time H100 reservation promo (31-90 day reservations at $3.28/GPU-hour, 5% off $3.45) was removed from the page.",
+    "detail": "line",
+    "record": null,
+    "promo": {
+     "kind": "ended",
+     "text": "H100 reservation promo ended: 31-90 day reservations at $3.28/GPU-hour (5% off $3.45) for clusters starting by Dec 19."
+    }
+   },
+   "outcome": null,
+   "decided_run": "2026-12-22T07"
+  },
+  {
+   "report_id": "runwayml:2026-W53",
+   "ps_slug": "runwayml",
+   "week": "2026-W53",
+   "change_date": "2026-12-22",
+   "urls": [
+    "https://pricingsaas.com/companies/runwayml/diffs/2026D356"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/runwayml__2026D356.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/runway-updated-the-models-included-on-its-paid-plans.txt"
+   ],
+   "title": "Runway: Included model lineup updated on paid plans: Kling 4.0 replaced by Kling 4.5 (Standard, Pro, Max) and… — Dec 22, 2026 · PricingSaaS Pulse",
+   "first_seen_run": "2026-12-22T07",
+   "status": "done",
+   "attempts": 0,
+   "waits": 0,
+   "company": "runway",
+   "decision": {
+    "kind": "new_feature",
+    "why": "Included models were swapped for newer versions (Kling 4.0 → 4.5, Seedance 2.5 → 2.6) with no price change.",
+    "detail": "line",
+    "record": null,
+    "promo": null
+   },
+   "outcome": "dropped (new_feature)",
+   "decided_run": "2026-12-22T07"
+  },
+  {
+   "report_id": "shopify:2026-W53",
+   "ps_slug": "shopify",
+   "week": "2026-W53",
+   "change_date": "2026-12-22",
+   "urls": [
+    "https://pricingsaas.com/companies/shopify/diffs/2026D356"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/shopify__2026D356.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/shopify-cut-its-annual-grow-and-advanced-plan-prices.txt"
+   ],
+   "title": "Shopify cuts annual Grow plan to $79/mo and Advanced to $299/mo — Dec 22, 2026 · PricingSaaS Pulse",
+   "first_seen_run": "2026-12-22T07",
+   "status": "decided",
+   "attempts": 0,
+   "waits": 1,
+   "company": "shopify",
+   "decision": {
+    "kind": "price_cut",
+    "why": "Annual-billing prices fell: Grow $89 → $79 and Advanced $359 → $299 per month; monthly-billing prices unchanged.",
+    "detail": "card",
+    "record": {
+     "group": "down",
+     "delta": "−11% / −17%",
+     "short": "Shopify’s annual-billing Grow price fell from $89 to $79 a month and Advanced from $359 to $299; monthly-billing prices did not move.",
+     "pattern": "Price cut",
+     "seg": "Both",
+     "ai": false,
+     "planLevel": "mid",
+     "reach": 2,
+     "plan": "Grow and Advanced, billed annually",
+     "deltaSub": "annual-billing price per month",
+     "headline": "Shopify cut the annual-billing price of Grow from $89 to $79 a month and Advanced from $359 to $299, leaving monthly-billing prices unchanged.",
+     "rows": [
+      [
+       "Grow, per month, billed annually",
+       "$89",
+       "$79"
+      ],
+      [
+       "Advanced, per month, billed annually",
+       "$359",
+       "$299"
+      ],
+      [
+       "Grow / Advanced, per month, billed monthly",
+       "$105 / $399",
+       "$105 / $399"
+      ]
+     ],
+     "who": "Merchants on Grow or Advanced choosing annual billing; the page does not say whether existing subscribers get the new rate.",
+     "stated": null,
+     "statedUrl": null,
+     "read": "The cut brings the annual discount back to a wider gap against monthly billing and looks like a reversal of the annual rise recorded earlier in December, which pushes merchants toward annual commitments.",
+     "caveat": "Whether existing annual subscribers are repriced is not stated.",
+     "model": "Flat",
+     "modelBefore": "Flat",
+     "modelAfter": "Flat",
+     "appliesTo": "unknown",
+     "magnitude": {
+      "low": -17,
+      "high": -11,
+      "basis": "list price"
+     }
+    },
+    "promo": null
+   },
+   "outcome": null,
+   "decided_run": "2026-12-22T07"
+  },
+  {
+   "report_id": "mindsdb:2026-W53",
+   "ps_slug": "mindsdb",
+   "week": "2026-W53",
+   "change_date": "2026-12-22",
+   "urls": [
+    "https://pricingsaas.com/companies/mindsdb/diffs/2026D356"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/mindsdb__2026D356.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/mindsdb-launched-automatic-model-routing-for-pro-at-no-added-fee.txt"
+   ],
+   "title": "MindsDB Pro plan's automatic model routing goes live Dec 22, no routing fee — Dec 22, 2026 · PricingSaaS Pulse",
+   "first_seen_run": "2026-12-22T07",
+   "status": "done",
+   "attempts": 0,
+   "waits": 0,
+   "company": "mindsdb",
+   "decision": {
+    "kind": "new_feature",
+    "why": "Pro’s automatic model routing is now marked live Dec 22 at no routing fee; it was already added on Dec 20 and no price or limit changed.",
+    "detail": "line",
+    "record": null,
+    "promo": null
+   },
+   "outcome": "dropped (new_feature)",
+   "decided_run": "2026-12-22T07"
+  },
+  {
+   "report_id": "ideogram:2026-W53",
+   "ps_slug": "ideogram",
+   "week": "2026-W53",
+   "change_date": "2026-12-22",
+   "urls": [
+    "https://pricingsaas.com/companies/ideogram/diffs/2026D356"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/ideogram__2026D356.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/ideogram-removed-the-slow-queue-fallback-for-mcp-requests.txt"
+   ],
+   "title": "Ideogram MCP requests now halt when credits run out, no more slow queue — Dec 22, 2026 · PricingSaaS Pulse",
+   "first_seen_run": "2026-12-22T07",
+   "status": "done",
+   "attempts": 0,
+   "waits": 0,
+   "company": "ideogram",
+   "decision": {
+    "kind": "limit_change",
+    "why": "MCP requests now stop when credits run out instead of falling back to the slow queue.",
+    "detail": "line",
+    "record": {
+     "group": "up",
+     "delta": "Slow queue removed",
+     "short": "Ideogram MCP requests use the same credits but now stop when credits run out instead of moving to the slow queue.",
+     "pattern": "Limits tighten",
+     "seg": "Both",
+     "ai": true,
+     "planLevel": "all",
+     "reach": 1
+    },
+    "promo": null
+   },
+   "outcome": "added ideogram-2026w53",
+   "decided_run": "2026-12-22T07"
   }
  ]
 }

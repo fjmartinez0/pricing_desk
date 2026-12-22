@@ -54716,7 +54716,8 @@
    "first_seen": "2026-12-17T07",
    "found_via": [],
    "articles": [
-    "https://pricingsaas.com/news/article/mindsdb-narrowed-its-free-plan-to-agents-chat-only"
+    "https://pricingsaas.com/news/article/mindsdb-narrowed-its-free-plan-to-agents-chat-only",
+    "https://pricingsaas.com/news/article/mindsdb-launched-automatic-model-routing-for-pro-at-no-added-fee"
    ],
    "fetched_at": "2026-12-17T07:57:09-05:00",
    "file": "data/pricingsaas/pages/diffs/mindsdb__2026D351.txt",
@@ -54976,7 +54977,8 @@
    "first_seen": "2026-12-18T07",
    "found_via": [],
    "articles": [
-    "https://pricingsaas.com/news/article/together-cut-its-glm-5-3-us-pinned-price"
+    "https://pricingsaas.com/news/article/together-cut-its-glm-5-3-us-pinned-price",
+    "https://pricingsaas.com/news/article/together-ended-its-h100-reservation-discount"
    ],
    "fetched_at": "2026-12-18T07:56:25-05:00",
    "file": "data/pricingsaas/pages/diffs/together__2026D352.txt",
@@ -55212,7 +55214,8 @@
    "found_via": [],
    "articles": [
     "https://pricingsaas.com/news/article/runway-refreshed-its-video-image-and-audio-model-lineup",
-    "https://pricingsaas.com/news/article/canva-swapped-enterprise-s-dedicated-success-manager-for-professional-services"
+    "https://pricingsaas.com/news/article/canva-swapped-enterprise-s-dedicated-success-manager-for-professional-services",
+    "https://pricingsaas.com/news/article/runway-updated-the-models-included-on-its-paid-plans"
    ],
    "fetched_at": "2026-12-19T07:52:26-05:00",
    "file": "data/pricingsaas/pages/diffs/runwayml__2026D353.txt",
@@ -56293,7 +56296,10 @@
    "fetched_at": "2026-12-21T07:52:59-05:00",
    "file": "data/pricingsaas/pages/diffs/lastpass__2026W52.txt",
    "title": "LastPass drops sitewide 50%-off promo, swaps in generic free-trial pitch — Dec 21, 2026 · PricingSaaS Pulse",
-   "report_id": "lastpass:2026-W52"
+   "report_id": "lastpass:2026-W52",
+   "articles": [
+    "https://pricingsaas.com/news/article/together-ended-its-h100-reservation-discount"
+   ]
   },
   "https://pricingsaas.com/companies/holded/diffs/2026W52": {
    "type": "diff",
@@ -57471,7 +57477,10 @@
    "fetched_at": "2026-12-21T19:56:24-05:00",
    "file": "data/pricingsaas/pages/diffs/mindsdb__2026W52.txt",
    "title": "MindsDB Pro plan now includes automatic model routing — Dec 21, 2026 · PricingSaaS Pulse",
-   "report_id": "mindsdb:2026-W52#2"
+   "report_id": "mindsdb:2026-W52#2",
+   "articles": [
+    "https://pricingsaas.com/news/article/mindsdb-launched-automatic-model-routing-for-pro-at-no-added-fee"
+   ]
   },
   "https://pricingsaas.com/companies/helply/diffs/2026W52": {
    "type": "diff",
@@ -58496,13 +58505,17 @@
   },
   "https://pricingsaas.com/companies/flipsnack/diffs/2026W52": {
    "type": "diff",
-   "status": "failed",
+   "status": "fetched",
    "first_seen": "2026-12-21T07",
    "found_via": [
     "review 2026-W52"
    ],
    "error": "TimeoutError: The read operation timed out",
-   "fail_runs": 1
+   "fail_runs": 1,
+   "fetched_at": "2026-12-22T07:54:40-05:00",
+   "file": "data/pricingsaas/pages/diffs/flipsnack__2026W52.txt",
+   "title": "Flipsnack splits pricing into business and individual plans, adds $360/mo team Business plan — Dec 21, 2026 · PricingSaaS Pulse",
+   "report_id": "flipsnack:2026-W52"
   },
   "https://pricingsaas.com/companies/openart/diffs/2026D355": {
    "type": "diff",
@@ -58516,6 +58529,151 @@
    "file": "data/pricingsaas/pages/diffs/openart__2026D355.txt",
    "title": "OpenArt adds Seedance 2.6 Flash at 30% off in paid plans — Dec 21, 2026 · PricingSaaS Pulse",
    "report_id": "openart:2026-W52"
+  },
+  "https://pricingsaas.com/news/article/together-ended-its-h100-reservation-discount": {
+   "type": "article",
+   "status": "fetched",
+   "first_seen": "2026-12-22T07",
+   "found_via": [
+    "news"
+   ],
+   "fetched_at": "2026-12-22T07:54:40-05:00",
+   "file": "data/pricingsaas/pages/articles/together-ended-its-h100-reservation-discount.txt",
+   "title": "Together ended its H100 reservation discount",
+   "published": "2026-12-22T07:08:31.784168+00:00",
+   "diffs": [
+    "https://pricingsaas.com/companies/together/diffs/2026D356",
+    "https://pricingsaas.com/companies/together/diffs/2026D352",
+    "https://pricingsaas.com/companies/lastpass/diffs/2026W52"
+   ]
+  },
+  "https://pricingsaas.com/news/article/runway-updated-the-models-included-on-its-paid-plans": {
+   "type": "article",
+   "status": "fetched",
+   "first_seen": "2026-12-22T07",
+   "found_via": [
+    "news"
+   ],
+   "fetched_at": "2026-12-22T07:54:40-05:00",
+   "file": "data/pricingsaas/pages/articles/runway-updated-the-models-included-on-its-paid-plans.txt",
+   "title": "Runway updated the models included on its paid plans",
+   "published": "2026-12-22T07:03:35.436028+00:00",
+   "diffs": [
+    "https://pricingsaas.com/companies/runwayml/diffs/2026D356",
+    "https://pricingsaas.com/companies/runwayml/diffs/2026D353"
+   ]
+  },
+  "https://pricingsaas.com/news/article/shopify-cut-its-annual-grow-and-advanced-plan-prices": {
+   "type": "article",
+   "status": "fetched",
+   "first_seen": "2026-12-22T07",
+   "found_via": [
+    "news"
+   ],
+   "fetched_at": "2026-12-22T07:54:40-05:00",
+   "file": "data/pricingsaas/pages/articles/shopify-cut-its-annual-grow-and-advanced-plan-prices.txt",
+   "title": "Shopify cut its annual Grow and Advanced plan prices",
+   "published": "2026-12-22T07:03:05.830247+00:00",
+   "diffs": [
+    "https://pricingsaas.com/companies/shopify/diffs/2026D356"
+   ]
+  },
+  "https://pricingsaas.com/news/article/mindsdb-launched-automatic-model-routing-for-pro-at-no-added-fee": {
+   "type": "article",
+   "status": "fetched",
+   "first_seen": "2026-12-22T07",
+   "found_via": [
+    "news"
+   ],
+   "fetched_at": "2026-12-22T07:54:40-05:00",
+   "file": "data/pricingsaas/pages/articles/mindsdb-launched-automatic-model-routing-for-pro-at-no-added-fee.txt",
+   "title": "MindsDB launched automatic model routing for Pro at no added fee",
+   "published": "2026-12-22T07:02:38.492869+00:00",
+   "diffs": [
+    "https://pricingsaas.com/companies/mindsdb/diffs/2026D356",
+    "https://pricingsaas.com/companies/mindsdb/diffs/2026D351",
+    "https://pricingsaas.com/companies/mindsdb/diffs/2026W52"
+   ]
+  },
+  "https://pricingsaas.com/news/article/ideogram-removed-the-slow-queue-fallback-for-mcp-requests": {
+   "type": "article",
+   "status": "fetched",
+   "first_seen": "2026-12-22T07",
+   "found_via": [
+    "news"
+   ],
+   "fetched_at": "2026-12-22T07:54:40-05:00",
+   "file": "data/pricingsaas/pages/articles/ideogram-removed-the-slow-queue-fallback-for-mcp-requests.txt",
+   "title": "Ideogram removed the slow-queue fallback for MCP requests",
+   "published": "2026-12-22T06:59:08.494327+00:00",
+   "diffs": [
+    "https://pricingsaas.com/companies/ideogram/diffs/2026D356"
+   ]
+  },
+  "https://pricingsaas.com/companies/together/diffs/2026D356": {
+   "type": "diff",
+   "status": "fetched",
+   "first_seen": "2026-12-22T07",
+   "found_via": [],
+   "articles": [
+    "https://pricingsaas.com/news/article/together-ended-its-h100-reservation-discount"
+   ],
+   "fetched_at": "2026-12-22T07:54:40-05:00",
+   "file": "data/pricingsaas/pages/diffs/together__2026D356.txt",
+   "title": "Together AI drops limited-time H100 promo: $3.28/GPU-hour reservation deal ends — Dec 22, 2026 · PricingSaaS Pulse",
+   "report_id": "together:2026-W53"
+  },
+  "https://pricingsaas.com/companies/runwayml/diffs/2026D356": {
+   "type": "diff",
+   "status": "fetched",
+   "first_seen": "2026-12-22T07",
+   "found_via": [],
+   "articles": [
+    "https://pricingsaas.com/news/article/runway-updated-the-models-included-on-its-paid-plans"
+   ],
+   "fetched_at": "2026-12-22T07:54:40-05:00",
+   "file": "data/pricingsaas/pages/diffs/runwayml__2026D356.txt",
+   "title": "Runway: Included model lineup updated on paid plans: Kling 4.0 replaced by Kling 4.5 (Standard, Pro, Max) and… — Dec 22, 2026 · PricingSaaS Pulse",
+   "report_id": "runwayml:2026-W53"
+  },
+  "https://pricingsaas.com/companies/shopify/diffs/2026D356": {
+   "type": "diff",
+   "status": "fetched",
+   "first_seen": "2026-12-22T07",
+   "found_via": [],
+   "articles": [
+    "https://pricingsaas.com/news/article/shopify-cut-its-annual-grow-and-advanced-plan-prices"
+   ],
+   "fetched_at": "2026-12-22T07:54:40-05:00",
+   "file": "data/pricingsaas/pages/diffs/shopify__2026D356.txt",
+   "title": "Shopify cuts annual Grow plan to $79/mo and Advanced to $299/mo — Dec 22, 2026 · PricingSaaS Pulse",
+   "report_id": "shopify:2026-W53"
+  },
+  "https://pricingsaas.com/companies/mindsdb/diffs/2026D356": {
+   "type": "diff",
+   "status": "fetched",
+   "first_seen": "2026-12-22T07",
+   "found_via": [],
+   "articles": [
+    "https://pricingsaas.com/news/article/mindsdb-launched-automatic-model-routing-for-pro-at-no-added-fee"
+   ],
+   "fetched_at": "2026-12-22T07:54:40-05:00",
+   "file": "data/pricingsaas/pages/diffs/mindsdb__2026D356.txt",
+   "title": "MindsDB Pro plan's automatic model routing goes live Dec 22, no routing fee — Dec 22, 2026 · PricingSaaS Pulse",
+   "report_id": "mindsdb:2026-W53"
+  },
+  "https://pricingsaas.com/companies/ideogram/diffs/2026D356": {
+   "type": "diff",
+   "status": "fetched",
+   "first_seen": "2026-12-22T07",
+   "found_via": [],
+   "articles": [
+    "https://pricingsaas.com/news/article/ideogram-removed-the-slow-queue-fallback-for-mcp-requests"
+   ],
+   "fetched_at": "2026-12-22T07:54:40-05:00",
+   "file": "data/pricingsaas/pages/diffs/ideogram__2026D356.txt",
+   "title": "Ideogram MCP requests now halt when credits run out, no more slow queue — Dec 22, 2026 · PricingSaaS Pulse",
+   "report_id": "ideogram:2026-W53"
   }
  }
 }

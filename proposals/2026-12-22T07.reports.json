@@ -1,0 +1,422 @@
+{
+ "type": "reports",
+ "run": "2026-12-22T07",
+ "items": [
+  {
+   "report_id": "together:2026-W53",
+   "company": "together-ai",
+   "new_company": null,
+   "kind": "promo",
+   "why": "The limited-time H100 reservation promo (31-90 day reservations at $3.28/GPU-hour, 5% off $3.45) was removed from the page.",
+   "detail": "line",
+   "record": null,
+   "promo": {
+    "kind": "ended",
+    "text": "H100 reservation promo ended: 31-90 day reservations at $3.28/GPU-hour (5% off $3.45) for clusters starting by Dec 19."
+   }
+  },
+  {
+   "report_id": "shopify:2026-W53",
+   "company": "shopify",
+   "new_company": null,
+   "kind": "price_cut",
+   "why": "Annual-billing prices fell: Grow $89 → $79 and Advanced $359 → $299 per month; monthly-billing prices unchanged.",
+   "detail": "card",
+   "record": {
+    "group": "down",
+    "delta": "−11% / −17%",
+    "short": "Shopify’s annual-billing Grow price fell from $89 to $79 a month and Advanced from $359 to $299; monthly-billing prices did not move.",
+    "pattern": "Price cut",
+    "seg": "Both",
+    "ai": false,
+    "planLevel": "mid",
+    "reach": 2,
+    "plan": "Grow and Advanced, billed annually",
+    "deltaSub": "annual-billing price per month",
+    "headline": "Shopify cut the annual-billing price of Grow from $89 to $79 a month and Advanced from $359 to $299, leaving monthly-billing prices unchanged.",
+    "rows": [
+     [
+      "Grow, per month, billed annually",
+      "$89",
+      "$79"
+     ],
+     [
+      "Advanced, per month, billed annually",
+      "$359",
+      "$299"
+     ],
+     [
+      "Grow / Advanced, per month, billed monthly",
+      "$105 / $399",
+      "$105 / $399"
+     ]
+    ],
+    "who": "Merchants on Grow or Advanced choosing annual billing; the page does not say whether existing subscribers get the new rate.",
+    "stated": null,
+    "statedUrl": null,
+    "read": "The cut brings the annual discount back to a wider gap against monthly billing and looks like a reversal of the annual rise recorded earlier in December, which pushes merchants toward annual commitments.",
+    "caveat": "Whether existing annual subscribers are repriced is not stated.",
+    "model": "Flat",
+    "modelBefore": "Flat",
+    "modelAfter": "Flat",
+    "appliesTo": "unknown",
+    "magnitude": {
+     "low": -17,
+     "high": -11,
+     "basis": "list price"
+    }
+   },
+   "promo": null
+  },
+  {
+   "report_id": "runwayml:2026-W53",
+   "company": "runway",
+   "new_company": null,
+   "kind": "new_feature",
+   "why": "Included models were swapped for newer versions (Kling 4.0 → 4.5, Seedance 2.5 → 2.6) with no price change.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "mindsdb:2026-W53",
+   "company": "mindsdb",
+   "new_company": null,
+   "kind": "new_feature",
+   "why": "Pro’s automatic model routing is now marked live Dec 22 at no routing fee; it was already added on Dec 20 and no price or limit changed.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "ideogram:2026-W53",
+   "company": "ideogram",
+   "new_company": null,
+   "kind": "limit_change",
+   "why": "MCP requests now stop when credits run out instead of falling back to the slow queue.",
+   "detail": "line",
+   "record": {
+    "group": "up",
+    "delta": "Slow queue removed",
+    "short": "Ideogram MCP requests use the same credits but now stop when credits run out instead of moving to the slow queue.",
+    "pattern": "Limits tighten",
+    "seg": "Both",
+    "ai": true,
+    "planLevel": "all",
+    "reach": 1
+   },
+   "promo": null
+  },
+  {
+   "report_id": "flipsnack:2026-W52",
+   "company": "flipsnack",
+   "new_company": null,
+   "kind": "plan_change",
+   "why": "Pricing split into business and individual tabs; the old $85 plan became Advanced and a new team Business plan starts from $360 a month billed yearly.",
+   "detail": "line",
+   "record": {
+    "group": "pack",
+    "delta": "New $360 Business",
+    "short": "Flipsnack split its page into business and individual tabs: the $85 plan is now Advanced and a new team Business plan starts from $360 a month billed yearly.",
+    "pattern": "New tier",
+    "seg": "Both",
+    "ai": false,
+    "planLevel": "top",
+    "reach": 2
+   },
+   "promo": null
+  },
+  {
+   "report_id": "bitdefender.consumer:2026-W52",
+   "company": "bitdefender",
+   "new_company": null,
+   "kind": "promo",
+   "why": "The CyberSales promo ended, returning first-year prices to higher levels and removing the banner.",
+   "detail": "line",
+   "record": null,
+   "promo": {
+    "kind": "ended",
+    "text": "CyberSales ended: first-year prices rose for Total ($49.99 → $59.99), Premium ($59.99 → $79.99), Ultimate ($69.99 → $89.99) and Ultimate Plus ($119.99 → $139.99)."
+   }
+  },
+  {
+   "report_id": "bird:2026-W52",
+   "company": "bird",
+   "new_company": null,
+   "kind": "duplicate",
+   "why": "Already recorded as bird-2026w52: automations billed per run beyond a free allowance.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "biorender:2026-W52",
+   "company": "biorender",
+   "new_company": null,
+   "kind": "duplicate",
+   "why": "Already recorded as biorender-2026w52: the Lab plan subtitle change with the $99 for 5 seats price unchanged.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "bigtime:2026-W52",
+   "company": null,
+   "new_company": {
+    "name": "BigTime",
+    "category": "Project Management",
+    "segment": "B2B",
+    "pricing_urls": [],
+    "domains": [],
+    "source_url": "https://pricingsaas.com/companies/bigtime/diffs/2026W52",
+    "why": "reported by PricingSaaS"
+   },
+   "kind": "feature_move",
+   "why": "The Time Agent and Expense Agent AI features (marked Coming Soon) were removed from the Advanced and Premier feature lists.",
+   "detail": "line",
+   "record": {
+    "group": "up",
+    "delta": "AI agents removed",
+    "short": "BigTime removed the Time Agent and Expense Agent AI features, previously marked Coming Soon, from the Advanced and Premier plan lists.",
+    "pattern": "AI moves between tiers",
+    "seg": "B2B",
+    "ai": true,
+    "planLevel": "top",
+    "reach": 1
+   },
+   "promo": null
+  },
+  {
+   "report_id": "bigcontacts:2026-W52",
+   "company": null,
+   "new_company": {
+    "name": "BIGContacts",
+    "category": "Sales & Customer Relationship Management (CRM)",
+    "segment": "B2B",
+    "pricing_urls": [],
+    "domains": [],
+    "source_url": "https://pricingsaas.com/companies/bigcontacts/diffs/2026W52",
+    "why": "reported by PricingSaaS"
+   },
+   "kind": "free_plan",
+   "why": "The free plan ($0.00, up to 100 contacts) was removed; the page now shows only Business with a 15-day free trial.",
+   "detail": "line",
+   "record": {
+    "group": "up",
+    "delta": "Free plan removed",
+    "short": "BIGContacts removed its $0.00 free plan for up to 100 contacts; the page now offers Business with a 15-day free trial.",
+    "pattern": "Free plans as funnels",
+    "seg": "B2B",
+    "ai": false,
+    "planLevel": "free",
+    "reach": 2
+   },
+   "promo": null
+  },
+  {
+   "report_id": "betterstack:2026-W52",
+   "company": "betterstack",
+   "new_company": null,
+   "kind": "duplicate",
+   "why": "Already recorded as betterstack-2026w52: the $5.00 per server Vulnerability monitoring add-on is gone.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "betterment:2026-W52",
+   "company": null,
+   "new_company": {
+    "name": "Betterment",
+    "category": "Finance & Accounting",
+    "segment": "B2C",
+    "pricing_urls": [],
+    "domains": [],
+    "source_url": "https://pricingsaas.com/companies/betterment/diffs/2026W52",
+    "why": "reported by PricingSaaS"
+   },
+   "kind": "non_software",
+   "why": "The change is a Cash Reserve interest rate (APY 4.25% → 4.45%), not a software price.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "baseten:2026-W52#5",
+   "company": "baseten",
+   "new_company": null,
+   "kind": "duplicate",
+   "why": "Already recorded as baseten-2026w52: dedicated L4 and RTX-PRO-6000 GPU price rises (the B300/GB300 additions and A100 removal belong to the same restructure).",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "babelway:2026-W52",
+   "company": null,
+   "new_company": {
+    "name": "Babelway",
+    "category": "Business Operations",
+    "segment": "B2B",
+    "pricing_urls": [],
+    "domains": [],
+    "source_url": "https://pricingsaas.com/companies/babelway/diffs/2026W52",
+    "why": "reported by PricingSaaS"
+   },
+   "kind": "price_hidden",
+   "why": "The 8-tier price table was replaced by a single starting price with the rest behind Contact us.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "axioshq:2026-W52",
+   "company": null,
+   "new_company": {
+    "name": "Axios HQ",
+    "category": "Collaboration & Productivity",
+    "segment": "B2B",
+    "pricing_urls": [],
+    "domains": [],
+    "source_url": "https://pricingsaas.com/companies/axioshq/diffs/2026W52",
+    "why": "reported by PricingSaaS"
+   },
+   "kind": "new_feature",
+   "why": "A new Custom report builder was added (free on Premier, paid add-on on Advanced) with no change to existing prices.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "awork:2026-W52",
+   "company": null,
+   "new_company": {
+    "name": "awork",
+    "category": "Project Management",
+    "segment": "B2B",
+    "pricing_urls": [],
+    "domains": [],
+    "source_url": "https://pricingsaas.com/companies/awork/diffs/2026W52",
+    "why": "reported by PricingSaaS"
+   },
+   "kind": "price_hidden",
+   "why": "The AI Plus, Pro and Max upgrade tiers are no longer listed; only AI Starter remains. The page text is inconsistent about whether Plus is still shown, so treated as prices removed.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "avochato:2026-W52",
+   "company": null,
+   "new_company": {
+    "name": "Avochato",
+    "category": "Collaboration & Productivity",
+    "segment": "B2B",
+    "pricing_urls": [],
+    "domains": [],
+    "source_url": "https://pricingsaas.com/companies/avochato/diffs/2026W52",
+    "why": "reported by PricingSaaS"
+   },
+   "kind": "plan_change",
+   "why": "Usage-based Pay as you Go/Standard plans were replaced by flat Sprout/Guac/Avo Toast/Orchard tiers, plus a new $50/mo HIPAA add-on.",
+   "detail": "line",
+   "record": {
+    "group": "pack",
+    "delta": "$109-$384/mo flat",
+    "short": "Avochato replaced usage-based plans ($0-$210 fee plus $0.08-$0.03 per segment) with flat tiers at $109-$384/mo including credits, and added a $50/mo HIPAA add-on.",
+    "pattern": "Tier consolidation",
+    "seg": "B2B",
+    "ai": false,
+    "planLevel": "all",
+    "reach": 3
+   },
+   "promo": null
+  },
+  {
+   "report_id": "avatier:2026-W52",
+   "company": "avatier",
+   "new_company": null,
+   "kind": "limit_change",
+   "why": "Included credits rose at the same prices (Pro 400 → 1,000, Business 1,000 → 12,500) under a new weighted action-credit model.",
+   "detail": "line",
+   "record": {
+    "group": "down",
+    "delta": "+150% / +1150%",
+    "short": "Avatier raised included credits from 400 to 1,000 on Pro ($99/mo) and from 1,000 to 12,500 on Business ($999/mo) at the same prices, under a new weighted per-action credit model.",
+    "pattern": "Limits loosen",
+    "seg": "B2B",
+    "ai": true,
+    "planLevel": "mid",
+    "reach": 2
+   },
+   "promo": null
+  },
+  {
+   "report_id": "apyhub:2026-W52",
+   "company": null,
+   "new_company": {
+    "name": "ApyHub",
+    "category": "Cloud & DevOps",
+    "segment": "B2B",
+    "pricing_urls": [],
+    "domains": [],
+    "source_url": "https://pricingsaas.com/companies/apyhub/diffs/2026W52",
+    "why": "reported by PricingSaaS"
+   },
+   "kind": "plan_change",
+   "why": "Team ($86/mo), Scale ($270/mo) and Enterprise tiers were added above Pro+; existing plan prices unchanged.",
+   "detail": "line",
+   "record": {
+    "group": "pack",
+    "delta": "+Team $86, Scale $270",
+    "short": "ApyHub added Team at $86/mo, Scale at $270/mo and a custom Enterprise tier above Pro+, with existing plan prices unchanged.",
+    "pattern": "New tier",
+    "seg": "B2B",
+    "ai": false,
+    "planLevel": "top",
+    "reach": 1
+   },
+   "promo": null
+  },
+  {
+   "report_id": "aiven:2026-W52",
+   "company": "aiven",
+   "new_company": null,
+   "kind": "duplicate",
+   "why": "Already recorded as aiven-2026w52: add-ons such as backup to another region are now outside the included networking cost.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "airwallex:2026-W52",
+   "company": "airwallex",
+   "new_company": null,
+   "kind": "non_software",
+   "why": "Airwallex Yield indicative returns rose by 0.10pp per tier; these are interest rates, not software prices.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "aihr:2026-W52",
+   "company": "aihr",
+   "new_company": null,
+   "kind": "duplicate",
+   "why": "Already recorded as aihr-2026w52: Soft Skills Hub no longer listed in the plan feature lists.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "agora:2026-W52",
+   "company": "agora",
+   "new_company": null,
+   "kind": "duplicate",
+   "why": "Already recorded as agora-2026w52: recording price $0.99 → $1.49 per 1,000 minutes and no longer covered by the free RTC minutes.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  }
+ ]
+}
