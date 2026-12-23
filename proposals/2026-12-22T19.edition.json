@@ -1,0 +1,316 @@
+{"type": "edition", "run": "2026-12-22T19", "week": "2026-W52",
+ "news": [
+  {
+   "id": "gbb-nine-lessons-ai-leaders",
+   "lead": true,
+   "src": "PricingSaaS newsletter (Good Better Best)",
+   "by": "Rob Litterst",
+   "date": "18 Dec",
+   "topic": "AI pricing",
+   "rel": true,
+   "title": "9 Lessons SaaS companies can learn from AI Leaders",
+   "url": "https://newsletter.pricingsaas.com/p/9-lessons-saas-companies-can-learn-from-ai-leaders",
+   "gist": "Drawing on a panel with Nue’s CTO Tina Kung, Litterst argues that AI-native vendors ship pricing like product releases, mixing seats, usage, credits and commits, and that SaaS companies can copy them if their billing systems can keep up.",
+   "points": [
+    "AI leaders chase adoption before margin; adding minimums and commits too early hides whether the product or the price is failing",
+    "Commit drawdown is the favoured mid-market and enterprise structure, giving buyers predictable spend without a large upfront payment",
+    "Customers who can’t see or cap their usage push that risk into contracts through caps, unlimited plans and long negotiations",
+    "When quoting, metering and billing sit in separate systems, mid-term changes miss the meter and invoices drift from contracts"
+   ],
+   "nums": [
+    ["10%", "share of companies PricingSaaS tracks that now run a credit system"],
+    ["0.5%", "share that had one three years ago (under this figure)"],
+    ["180 countries", "roughly how many markets Anthropic, OpenAI, Cursor and Lovable launched in at once"],
+    ["400+", "pricing, packaging and product changes in the issue’s weekly roundup"]
+   ],
+   "why": "Ask a vendor how its credits roll over, how renewal volume is set and whether you can cap spend per user, since those levers now shape the bill as much as the list price."
+  },
+  {
+   "id": "baseten-dedicated-gpu-rise",
+   "lead": false,
+   "src": "PricingSaaS Pulse",
+   "by": "Rob Litterst",
+   "date": "16 Dec",
+   "topic": "AI infrastructure",
+   "rel": true,
+   "title": "Baseten raised Dedicated Inference GPU prices",
+   "url": "https://pricingsaas.com/news/article/baseten-raised-dedicated-inference-gpu-prices",
+   "gist": "Baseten raised hourly rates on two dedicated GPUs in the same update that added newer chips and dropped older hardware, and PricingSaaS calls a straight price rise rare, advising teams to model cost by how fast each SKU’s rate moves.",
+   "points": [
+    "The rise landed alongside newly listed chips and removed older hardware, so the table changed shape as well as price",
+    "It follows Baseten’s earlier rise on GLM-5.4 cache input pricing on 5 Dec",
+    "The author’s advice is to model cost by each SKU’s rate of change, not only by its headline price"
+   ],
+   "nums": [
+    ["$1.70", "new hourly L4 rate, up from $0.8484"],
+    ["$5.00", "new hourly RTX-PRO-6000 rate, up from $4.00"],
+    ["89", "price increases Pulse tracked across 78 companies in 180 days"],
+    ["1.7%", "share of all tracked changes those increases represent"]
+   ],
+   "why": "Teams running dedicated L4 deployments on Baseten now pay about double per hour, so re-price those workloads and compare the newer GPUs before the next invoice."
+  },
+  {
+   "id": "lumaai-gpt-image-rebalance",
+   "lead": false,
+   "src": "PricingSaaS Pulse",
+   "by": "Rob Litterst",
+   "date": "15 Dec",
+   "topic": "AI credits",
+   "rel": true,
+   "title": "Luma AI restructured its GPT Image credit pricing",
+   "url": "https://pricingsaas.com/news/article/lumaai-restructured-its-gpt-image-credit-pricing",
+   "gist": "Luma AI raised the credit cost of cheap low-resolution GPT Image generations and cut it for expensive high-resolution ones, which PricingSaaS reads as a rebalancing that shifts cost from heavy premium users onto light ones.",
+   "points": [
+    "The article calls it a credit-table rebalancing rather than a straight cut or rise",
+    "Repricing this often leaves little time for stable unit-cost planning, the author warns",
+    "Anyone reselling Luma credits is told to recheck their margins now"
+   ],
+   "nums": [
+    ["12", "credits per Low-1K generation, up from 3"],
+    ["175", "credits per Max-4K generation, down from 254"],
+    ["8", "Luma AI pricing changes Pulse tracked in 90 days"],
+    ["12.7%", "share of Pulse’s 5,302 changes in 180 days that involved credit or usage billing"]
+   ],
+   "why": "Light users of Luma’s GPT Image tiers now burn credits up to four times faster, so check which quality setting your work uses before buying more credits."
+  },
+  {
+   "id": "n8n-enterprise-byok",
+   "lead": false,
+   "src": "PricingSaaS Pulse",
+   "by": "Rob Litterst",
+   "date": "17 Dec",
+   "topic": "AI pricing",
+   "rel": true,
+   "title": "n8n added a BYOK option for Enterprise AI credits",
+   "url": "https://pricingsaas.com/news/article/n8n-added-a-byok-option-for-enterprise-ai-credits",
+   "gist": "n8n’s Enterprise row for Assistant credits changed from N/A to bring-your-own-key, which PricingSaaS reads as n8n easing its own AI margin pressure by letting large customers carry their inference costs.",
+   "points": [
+    "Starter and Pro keep their pooled Assistant credit allowances unchanged",
+    "It follows an October rebrand to Assistant credits that also cut the allowance",
+    "The author suggests watching whether Pro gets BYOK too, which would signal n8n stepping back from owning AI margin"
+   ],
+   "nums": [
+    ["1,600", "monthly Assistant credits on Starter, unchanged"],
+    ["9,600", "monthly Assistant credits on Pro, at most, unchanged"],
+    ["73 days", "gap since n8n’s previous change to its AI credits"],
+    ["12.7%", "share of Pulse’s 5,315 changes in 180 days involving credits or usage billing"]
+   ],
+   "why": "Enterprise buyers who take BYOK should add their model provider’s bill to the n8n contract, since the token cost moves off n8n’s invoice and onto theirs."
+  },
+  {
+   "id": "docker-sbx-plus",
+   "lead": false,
+   "src": "PricingSaaS Pulse",
+   "by": "Rob Litterst",
+   "date": "18 Dec",
+   "topic": "AI infrastructure",
+   "rel": true,
+   "title": "Docker launched its sbx+ cloud sandbox and inference bundle",
+   "url": "https://pricingsaas.com/news/article/docker-launched-its-sbx-cloud-sandbox-and-inference-bundle",
+   "gist": "Docker added a paid sbx+ plan to its Sandboxes pricing with an always-on cloud sandbox plus bundled inference and compute credits, which PricingSaaS reads as Docker using credits to move metered buyers toward a commitment.",
+   "points": [
+    "The plan is labelled a limited-time offer, and the author doubts that framing lasts past January 2027",
+    "Once the compute credit expires, usage reverts to the metered sbx flex rates",
+    "The large compute credit was added, pulled and restored within this fall"
+   ],
+   "nums": [
+    ["$20", "monthly price of sbx+"],
+    ["$30", "monthly inference credit included in sbx+"],
+    ["$250", "compute credit in sbx+, valid through January 2027"],
+    ["$0.07", "rate per vCPU-hour on the Cloud Sandboxes rate card"]
+   ],
+   "why": "Developers on sbx+ should note when the bundled compute credit expires and price their sandbox hours at the metered rate, since the plan is sold as limited-time."
+  },
+  {
+   "id": "openai-go-live-video",
+   "lead": false,
+   "src": "PricingSaaS Pulse",
+   "by": "Rob Litterst",
+   "date": "19 Dec",
+   "topic": "AI packaging",
+   "rel": true,
+   "title": "OpenAI relabeled voice with live video and cut Go’s access",
+   "url": "https://pricingsaas.com/news/article/openai-relabeled-voice-with-live-video-and-cut-go-s-access",
+   "gist": "OpenAI renamed its voice-with-video feature, promoted it on the Plus card and removed it from Go in the comparison table, which PricingSaaS reads as polishing Plus while quietly narrowing the cheaper plan.",
+   "points": [
+    "No price or seat change came with it on Plus",
+    "The Go removal shows only in the full feature table, so watching plan cards alone would miss it",
+    "It came about two weeks after OpenAI moved its Dots assistant down to Plus"
+   ],
+   "nums": [
+    ["41", "real pricing-page changes Pulse has logged at OpenAI since Nov 2023"],
+    ["27 days", "average gap between those changes"],
+    ["20", "OpenAI changes Pulse tracked in the last 90 days"],
+    ["1,000", "feature-addition changes Pulse tracked across 685 companies in 180 days"]
+   ],
+   "why": "Go subscribers who use live video in voice mode now need Plus for it, so check the feature table, not just the plan card, before picking a ChatGPT tier."
+  },
+  {
+   "id": "agentdeals-w51",
+   "lead": false,
+   "src": "AgentDeals",
+   "by": null,
+   "date": "14–20 Dec",
+   "topic": "Dev tools",
+   "rel": false,
+   "title": "Developer Tool Pricing Changes: December 14–20, 2026",
+   "url": "https://agentdeals.dev/digest/2026-w51",
+   "gist": "AgentDeals’ digest for our week lists only deprecations, led by OpenAI closing self-serve fine-tuning to new jobs early and Azure OpenAI retiring speech models with no named replacement, while Google’s suggested TTS successors double in price in January.",
+   "points": [
+    "OpenAI brought its fine-tuning cutoff forward from 6 January; existing fine-tuned models keep serving until their base model retires",
+    "Retired Azure whisper, tts and gpt-realtime-mini versions now return HTTP 410 Gone",
+    "GitHub Copilot deprecated six models on 14 Dec, with Kimi K3’s replacement still to be announced",
+    "Chroma Cloud stops serving reads on 22 Dec, so data has to be exported first"
+   ],
+   "nums": [
+    ["6", "tracked changes in the week, all deprecations"],
+    ["$18.00", "Standard audio output price per 1M tokens for gemini-3.8-flash-tts from 1 Jan, up from $9.00"],
+    ["$12.00", "same price for gemini-3.8-flash-lite-tts, up from $6.00"]
+   ],
+   "why": "If your code calls a retired model, requests now fail outright, and Google’s suggested TTS replacements double in price on 1 January, so budget the switch now."
+  }
+ ],
+ "patterns": [
+  {
+   "t": "Compute costs more, models cost less",
+   "p": "GPU hours, storage and video-model seconds got dearer this week while per-token and per-minute model rates fell. Buyers of AI infrastructure should split their bill into raw compute and model calls, because the two are moving in opposite directions.",
+   "points": [
+    {"id": "baseten-2026w52", "text": "doubled the dedicated L4 GPU rate from $0.8484 to $1.70 an hour and lifted RTX-PRO-6000 from $4.00 to $5.00"},
+    {"id": "runpod-2026w52", "text": "moved standard network storage to a flat $0.09 per GB a month, ending the $0.05 rate above 1TB"},
+    {"id": "fal-2026w52", "text": "raised per-second prices on three video models by 21% to 167%"},
+    {"id": "hedra-2026w52", "text": "raised AMD Instinct MI355X compute from $5 to $7.00 per GPU-hour and moved NVIDIA B200 to contact-us pricing"},
+    {"id": "telnyx-2026w52", "text": "cut its own speech-to-text model from $0.015 to $0.0015 a minute"},
+    {"id": "together-ai-2026w52", "text": "cut US geo-pinned GLM-5.3 input, cached input and output prices by 10%"},
+    {"id": "baseten-2026w52-2", "text": "cut DeepSeek V4.1 Flash output from $1.20 to $1.00 per 1M tokens"}
+   ]
+  },
+  {
+   "t": "Free plans widen for AI, narrow elsewhere",
+   "p": "AI products opened apps, agent access and starter credits to free users, while others removed a free plan or cut what it covers. A free tier is now a sampling tool for AI features, not a promise of lasting free use.",
+   "points": [
+    {"id": "anthropic-2026w52", "text": "opened Claude Sheets and Claude Whiteboards to the Free plan and dropped their beta labels"},
+    {"id": "langchain-2026w52", "text": "made Engine available on the free Developer plan, metered in LSUs"},
+    {"id": "moqups-2026w52", "text": "added MCP Server access with limited calls to the Free plan"},
+    {"id": "captions-2026w52", "text": "gave Free users up to 200 credits to start but kept export behind a subscription"},
+    {"id": "pagerduty-2026w52", "text": "removed the Free Incident Management plan, leaving Professional at $21 per user as the entry point"},
+    {"id": "mindsdb-2026w52", "text": "dropped Jev and Decisions-API access from Free, leaving only Agents chat"},
+    {"id": "docker-2026w52", "text": "cut the sign-up compute credit on the free pay-as-you-go sandbox plan from $250 to $50"}
+   ]
+  },
+  {
+   "t": "Upgrade gates move down a tier",
+   "p": "SSO, content tools, a bundled CRM and agent limits moved onto cheaper plans this week, removing common reasons to upgrade. The exception points the other way: a feature left the cheapest paid AI plan to make the next one look richer.",
+   "points": [
+    {"id": "intercom-2026w52", "text": "moved SSO and identity management from the Expert-only list to the Essential plan"},
+    {"id": "lovable-2026w52", "text": "listed SSO on the Free and Pro plan cards instead of the Business card"},
+    {"id": "semrush-2026w52", "text": "listed content creation and optimization on the $139 SEO plan"},
+    {"id": "slack-2026w52-2", "text": "put Slack CRM back into Business+ at no extra cost after the page had dropped it earlier in the week"},
+    {"id": "figma-2026w52-2", "text": "raised paid MCP server limits from 200–600 to 5,000–10,000 tool calls a day"},
+    {"id": "openai-2026w52", "text": "took Voice with live video off Go while promoting it on the Plus card"}
+   ]
+  }
+ ],
+ "stats_analysis": [
+  {
+   "t": "Rises edged out cuts",
+   "fig": "59 vs 53",
+   "figNote": "changes that cost buyers more vs less, of 159",
+   "p": "Of 159 changes, 59 made plans dearer and 53 cheaper, with 47 packaging moves in between. By pattern, price increases outnumbered price cuts 23 to 17, much of it in compute and storage.",
+   "ids": ["runpod-2026w52", "baseten-2026w52", "fal-2026w52", "signnow-2026w52", "mailercloud-2026w52", "agora-2026w52", "telnyx-2026w52", "keap-2026w52"]
+  },
+  {
+   "t": "Limits moved both ways in equal measure",
+   "fig": "20 vs 19",
+   "figNote": "changes that loosened vs tightened limits",
+   "p": "Allowances were as likely to grow as to shrink: 20 changes loosened limits and 19 tightened them. Several did both at once, raising one allowance while cutting another on the same page.",
+   "ids": ["figma-2026w52-2", "render-2026w52", "elevenlabs-2026w52", "browse-ai-2026w52-2", "maropost-2026w52", "appfollow-2026w52", "krea-2026w52"]
+  },
+  {
+   "t": "Big vendors mostly took things away",
+   "fig": "5 of 11",
+   "figNote": "changes at our largest tracked vendors that cost buyers more",
+   "p": "Among the 11 changes at our largest tracked vendors, 5 removed or narrowed something, 4 gave something and 2 were packaging moves. Both OpenAI removals rest on PricingSaaS reports rather than our own captures.",
+   "ids": ["openai-2026w52", "openai-2026w52-2", "slack-2026w52", "figma-2026w52", "calendly-2026w52"]
+  },
+  {
+   "t": "AI touches a large share of changes",
+   "fig": "67 of 159",
+   "figNote": "changes involving an AI feature, model or credit",
+   "p": "67 of the 159 changes touched AI features, models or credits. AI also accounts for the newer pattern types this week: costs passed through to customers in 3 changes, AI moving between tiers in 4 and AI getting its own meter in 2.",
+   "ids": ["n8n-2026w52", "gitlab-2026w52", "openai-2026w52", "printify-2026w52", "lumaai-2026w52-2"]
+  },
+  {
+   "t": "Free plans were a hot spot",
+   "fig": "17",
+   "figNote": "changes aimed at free plans",
+   "p": "17 changes targeted free plans, and 10 used the free plan as a funnel, opening or closing an entry point. Among the 22 changes we wrote up in full, 3 were free-plan funnel moves.",
+   "ids": ["anthropic-2026w52", "langchain-2026w52", "pagerduty-2026w52", "moqups-2026w52", "captions-2026w52", "mindsdb-2026w52", "todoist-2026w52"]
+  }
+ ],
+ "news_trends": [
+  {
+   "t": "AI cost moves onto the customer’s own bill",
+   "p": "Bring-your-own-key and at-cost token billing keep spreading: n8n now offers BYOK on Enterprise, following the agent-or-MCP debate, Linear’s at-cost agents and pass-through models such as Gumloop’s. Vendors keep the seat or platform fee and hand inference spend to the buyer’s model provider.",
+   "nums": [
+    ["1,600", "monthly Assistant credits n8n Starter keeps while Enterprise moves to BYOK"],
+    ["8%", "Gumloop’s orchestration fee on top of tokens billed at cost"],
+    ["roughly 50%", "share of work in Linear now created by agents"]
+   ],
+   "news": ["n8n-enterprise-byok", "gbb-agent-or-mcp", "gbb-linear-ai-at-cost", "gu-pass-through-pricing", "agentdeals-w48"],
+   "changes": ["n8n-2026w52", "n8n-2026w51", "gitlab-2026w52"]
+  },
+  {
+   "t": "GPU hours get dearer, SKU by SKU",
+   "p": "Stories across the quarter show inference hosts repricing hardware one line at a time: fal raised H100 rates in October, Hugging Face and Baseten delisted older GPUs, and Baseten has now doubled its L4 rate. The cheapest hardware option keeps disappearing or getting dearer even as model token prices fall.",
+   "nums": [
+    ["$1.70", "Baseten’s new hourly L4 rate, up from $0.8484"],
+    ["$0.6312", "approximate hourly price of the T4 that Baseten removed"],
+    ["$2.49/hr", "fal’s raised serverless H100 rate in October"]
+   ],
+   "news": ["baseten-dedicated-gpu-rise", "baseten-t4-removed", "huggingface-h100-delisted", "fal-gpu-rates", "fireworks-spot-expanded"],
+   "changes": ["baseten-2026w52", "runpod-2026w52", "hedra-2026w52", "fal-2026w52"]
+  },
+  {
+   "t": "Credit tables get rebalanced, not repriced",
+   "p": "Credit-based vendors increasingly change what a credit buys rather than what it costs: Luma rebalanced GPT Image credits, Krea and Pika shifted per-generation costs, and Braintrust and CodeRabbit redefined their units. Plan prices stay put, so the change shows up only in how fast an allowance runs out.",
+   "nums": [
+    ["10%", "share of companies PricingSaaS tracks that now run a credit system"],
+    ["12.7%", "share of Pulse’s 180-day changes involving credits or usage billing"],
+    ["16", "Seedance videos a month on Krea Basic after its model upgrade, down from about 31"]
+   ],
+   "news": ["lumaai-gpt-image-rebalance", "gbb-nine-lessons-ai-leaders", "krea-seedance-cut", "braintrust-flat-overage", "coderabbit-agent-credits"],
+   "changes": ["lumaai-2026w52", "lumaai-2026w52-2", "pika-2026w52", "krea-2026w52", "printify-2026w52", "coderabbit-2026w52"]
+  },
+  {
+   "t": "Retirements are the quiet price changes",
+   "p": "Most of AgentDeals’ digests since mid-November have been mostly or entirely deprecations, and this week OpenAI closed self-serve fine-tuning early. A retired model or feature forces a move to a replacement with its own rate, often a higher one.",
+   "nums": [
+    ["6", "AgentDeals-tracked changes this week, all deprecations"],
+    ["9", "tracked changes the week before, also all deprecations"],
+    ["$18.00", "per 1M audio output tokens for Google’s suggested TTS replacement from 1 Jan, up from $9.00"]
+   ],
+   "news": ["agentdeals-w51", "agentdeals-w50", "agentdeals-w49", "agentdeals-w47"],
+   "changes": ["openai-2026w52-2", "calendly-2026w52", "figma-2026w52"]
+  }
+ ],
+ "missed": [
+  {
+   "name": "Trafft",
+   "category": "Business Operations",
+   "segment": "B2B",
+   "pricing_urls": ["https://trafft.com/pricing/"],
+   "domains": ["trafft.com"],
+   "source_url": "https://pricingsaas.com/companies/trafft/diffs/2026W52",
+   "why": "Appointment-scheduling software; between 14 and 21 Dec its sale discount fell from 50% to 25% off, so displayed prices rose (Professional $19.99 → $29.99, Business $31.99 → $49.99) with list prices unchanged."
+  },
+  {
+   "name": "Lightyear",
+   "category": "Finance & Accounting",
+   "segment": "B2B",
+   "pricing_urls": ["https://www.lightyear.cloud/pricing"],
+   "domains": ["lightyear.cloud"],
+   "source_url": "https://pricingsaas.com/companies/lightyear/diffs/2026W52",
+   "why": "Accounts-payable automation; PricingSaaS saw Essentials go from $199 to $209 and Standard from $319 to $339 a month (detected 20 Dec). The live page now shows Essentials at $219, so it may have moved again."
+  }
+ ]
+}

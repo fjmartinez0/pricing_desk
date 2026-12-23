@@ -20537,14 +20537,12 @@
    "category": "Sales & Customer Relationship Management (CRM)",
    "segment": "B2B",
    "watch": false,
-   "pricing_urls": [
-    "https://www.act.com/pricing-2/"
-   ],
+   "pricing_urls": [],
    "domains": [
     "act.com"
    ],
    "capture": "static",
-   "status": "candidate",
+   "status": "needs_url",
    "aiNative": null,
    "ownership": null,
    "hq": null,
@@ -20554,8 +20552,8 @@
    "added": "2026-10-29",
    "source": "agent 2026-10-29T19",
    "source_url": "https://pricingsaas.com/companies/act/diffs/2026W42",
-   "url_attempts": 1,
-   "notes": "rejected https://www.act.com/pricing/: fetch failed 4 times: HTTP 403; browser page shows no prices",
+   "url_attempts": 2,
+   "notes": "rejected https://www.act.com/pricing-2/: fetch failed 4 times: HTTP 403; browser page shows no prices",
    "ps_slugs": [
     "act"
    ]
@@ -45929,12 +45927,14 @@
    "category": "Cybersecurity & Identity Management",
    "segment": "B2B",
    "watch": false,
-   "pricing_urls": [],
+   "pricing_urls": [
+    "https://www.avatier.com/pricing/"
+   ],
    "domains": [
     "avatier.com"
    ],
    "capture": "static",
-   "status": "needs_url",
+   "status": "candidate",
    "aiNative": null,
    "ownership": null,
    "hq": null,
@@ -48370,12 +48370,14 @@
    "category": "Finance & Accounting",
    "segment": "B2B",
    "watch": false,
-   "pricing_urls": [],
+   "pricing_urls": [
+    "https://www.asset-map.com/pricing"
+   ],
    "domains": [
     "asset-map.com"
    ],
    "capture": "static",
-   "status": "needs_url",
+   "status": "candidate",
    "aiNative": null,
    "ownership": null,
    "hq": null,
@@ -50314,10 +50316,14 @@
    "category": "Project Management",
    "segment": "B2B",
    "watch": false,
-   "pricing_urls": [],
-   "domains": [],
+   "pricing_urls": [
+    "https://www.awork.com/pricing"
+   ],
+   "domains": [
+    "awork.com"
+   ],
    "capture": "static",
-   "status": "needs_url",
+   "status": "candidate",
    "aiNative": null,
    "ownership": null,
    "hq": null,
@@ -50339,10 +50345,14 @@
    "category": "Collaboration & Productivity",
    "segment": "B2B",
    "watch": false,
-   "pricing_urls": [],
-   "domains": [],
+   "pricing_urls": [
+    "https://www.avochato.com/pricing"
+   ],
+   "domains": [
+    "avochato.com"
+   ],
    "capture": "static",
-   "status": "needs_url",
+   "status": "candidate",
    "aiNative": null,
    "ownership": null,
    "hq": null,
@@ -50364,10 +50374,14 @@
    "category": "Cloud & DevOps",
    "segment": "B2B",
    "watch": false,
-   "pricing_urls": [],
-   "domains": [],
+   "pricing_urls": [
+    "https://apyhub.com/pricing"
+   ],
+   "domains": [
+    "apyhub.com"
+   ],
    "capture": "static",
-   "status": "needs_url",
+   "status": "candidate",
    "aiNative": null,
    "ownership": null,
    "hq": null,
@@ -50382,6 +50396,58 @@
    "ps_slugs": [
     "apyhub"
    ]
+  },
+  "trafft": {
+   "name": "Trafft",
+   "tier": 3,
+   "category": "Business Operations",
+   "segment": "B2B",
+   "watch": false,
+   "pricing_urls": [
+    "https://trafft.com/pricing/"
+   ],
+   "domains": [
+    "trafft.com"
+   ],
+   "capture": "static",
+   "status": "candidate",
+   "aiNative": null,
+   "ownership": null,
+   "hq": null,
+   "funding": null,
+   "employees": null,
+   "ignore_patterns": [],
+   "added": "2026-12-22",
+   "source": "agent 2026-12-22T19",
+   "source_url": "https://pricingsaas.com/companies/trafft/diffs/2026W52",
+   "url_attempts": 0,
+   "notes": "Appointment-scheduling software; between 14 and 21 Dec its sale discount fell from 50% to 25% off, so displayed prices rose (Professional $19.99 → $29.99, Business $31.99 → $49.99) with list prices un"
+  },
+  "lightyear": {
+   "name": "Lightyear",
+   "tier": 3,
+   "category": "Finance & Accounting",
+   "segment": "B2B",
+   "watch": false,
+   "pricing_urls": [
+    "https://www.lightyear.cloud/pricing"
+   ],
+   "domains": [
+    "lightyear.cloud"
+   ],
+   "capture": "static",
+   "status": "candidate",
+   "aiNative": null,
+   "ownership": null,
+   "hq": null,
+   "funding": null,
+   "employees": null,
+   "ignore_patterns": [],
+   "added": "2026-12-22",
+   "source": "agent 2026-12-22T19",
+   "source_url": "https://pricingsaas.com/companies/lightyear/diffs/2026W52",
+   "url_attempts": 0,
+   "notes": "Accounts-payable automation; PricingSaaS saw Essentials go from $199 to $209 and Standard from $319 to $339 a month (detected 20 Dec). The live page now shows Essentials at $219, so it may have moved "
   }
  }
 }
