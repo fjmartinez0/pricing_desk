@@ -1,0 +1,44 @@
+Skip to content
+Sign in
+⌘K
+Sign inGet started
+Back
+Pricing briefing
+B
+Baseten
+PACKAGING CHANGE
+Baseten added a new Inkling model to Serverless Loops
+By Rob Litterst, Co-founder, PricingSaaS
+Published Dec 23, 2026
+Baseten added Inkling 2 Small to its Serverless Loops training pricing.
+See before and after
+Enlarge
+Baseten’s pricing page · Change detected Dec 23, 2026
+INKLING 2 SMALL·first seen Dec 23, 2026
+What changed
+Per the pricing page Pulse saved on Dec 23, 2026, Baseten added a new model, Inkling 2 Small, to the Serverless Loops training token pricing table at $0.30 per 1M prefill tokens, $0.03 per 1M cached prefill tokens, $1.00 per 1M sample tokens and $3.00 per 1M train tokens. Pulse tracked Baseten adding Inkling 2 Mini to the same table four days earlier, on Dec 19, 2026, at $0.15 prefill, $0.015 cached prefill, $0.50 sample and $1.50 train per 1M tokens.
+Why it matters
+Baseten added Inkling 2 Small just four days after adding Inkling 2 Mini to the same Serverless Loops training table, on Dec 19, 2026, and Pulse tracked 22 changes to Baseten's pricing page in the last 90 days — about one every 6 days. For a product leader, the $3.00-per-1M-token train rate on Inkling 2 Small, cited from Baseten's pricing page saved on Dec 23, 2026, barely doubles Inkling 2 Mini's $1.50 train rate from four days earlier — not enough on its own to change anyone's bill. The real signal is the packaging shape: Baseten keeps adding narrow, per-model token rows to this table rather than consolidating models into tiers, the same usage-metered pattern Pulse tracked in 748 pricing changes across 404 companies in the last 180 days. Teams pricing their own inference or fine-tuning products by model should watch whether Baseten keeps this granular, per-model row structure as its catalogue grows, or eventually rolls the smaller, cheaper models into a shared tier.
+In context
+Baseten has priced the Serverless Loops training table in narrow, per-model installments since launching it on Nov 7, 2026 with discounted GLM-5.3 and Qwen3.6 pricing, then kept adding rows: a Qwen4 fine-tuning model on Dec 15, 2026, and a DeepSeek V4.1 Flash cut with a new Fast tier on Dec 17, 2026. Pulse tracked 22 changes to Baseten's pricing page in the last 90 days, about one every 6 days. The pattern is bigger than Baseten: Pulse tracked 748 pricing changes across 404 companies touching credits and usage billing in the last 180 days, led by Pika and Lambdatest, with Ideogram tightening MCP credit limits and Scrapingbee raising Hobby-plan credits this week. What the row understates is the catalogue's shape: rather than re-tiering older models, Baseten keeps layering new ones in at their own rate, keeping the table legible row-by-row but making a side-by-side total harder to compute as rows pile up.
+Common questions
+How would I size the cost of Inkling 2 Small for my own usage?
+Multiply the per-token rate for whichever Inkling 2 Small metric applies — prefill, cached prefill, sample or train — by your expected monthly volume on that specific model; Baseten bills each row in this table independently of the others.
+Is this part of a broader pattern at Baseten, or a one-off?
+It fits a cadence Baseten has kept up all year on this exact table: each new model arrives as its own priced row instead of folding into an existing tier, so expect further additions on a similar rhythm rather than a one-time update.
+What should a product leader actually check on Baseten's pricing page itself?
+Compare Inkling 2 Small against the neighboring rows on the same Serverless Loops table before building a cost model — the Mini vs. Small naming alone doesn't say which metric, prefill, cached, sample or train, will account for most of your workload's spend.
+Sources
+Pulse: Baseten pricing changes, Dec 23, 2026pricingsaas.com/companies/baseten/diffs/2026D357
+Baseten pricing pagebaseten.co/pricing
+Keep exploring
+All changes from BasetenAll pricing news
+B
+Baseten
+Baseten cut DeepSeek V4.1 Flash prices and launched a Fast tier
+K
+Krea
+Krea added free Seedance generations to Pro and Max
+T
+Together
+Together cut its GLM-5.3 US-pinned price

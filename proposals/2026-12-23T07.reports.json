@@ -1,0 +1,106 @@
+{
+ "type": "reports",
+ "run": "2026-12-23T07",
+ "items": [
+  {
+   "report_id": "synthesia:2026-W53",
+   "company": "synthesia",
+   "new_company": null,
+   "kind": "promo",
+   "why": "Pro promo price moved from $59/mo to $44/mo as the Holiday Sale rotated to a New Year Offer; the $89/mo list price is unchanged.",
+   "detail": "card",
+   "record": null,
+   "promo": {
+    "kind": "changed",
+    "text": "Pro promo price $59/mo → $44/mo in the New Year Offer (list price $89/mo)"
+   }
+  },
+  {
+   "report_id": "mistral:2026-W53",
+   "company": "mistral-ai",
+   "new_company": null,
+   "kind": "plan_change",
+   "why": "New Max plan at $74.99/mo (5x Pro usage) added and the Enterprise card removed from the pricing page.",
+   "detail": "line",
+   "record": {
+    "group": "pack",
+    "delta": "New tier",
+    "short": "Mistral adds a self-serve Max plan at $74.99/mo (5x Pro usage) and drops the Enterprise card from its pricing page.",
+    "pattern": "New tier",
+    "seg": "Both",
+    "ai": true,
+    "planLevel": "top",
+    "reach": 2
+   },
+   "promo": null
+  },
+  {
+   "report_id": "mindsdb:2026-W53#2",
+   "company": "mindsdb",
+   "new_company": null,
+   "kind": "new_feature",
+   "why": "Three models (Claude Opus 5.6, Gemini 4 Helium, Muse Ember 1.1) added to the Pro model price table; no existing price changed.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "heygen:2026-W53",
+   "company": "heygen",
+   "new_company": null,
+   "kind": "metering",
+   "why": "Free Seedance 2.5 access removed from the Pro highlights and replaced by a Model pricing section charging credits per clip or image.",
+   "detail": "line",
+   "record": {
+    "group": "up",
+    "delta": "Credits per clip",
+    "short": "HeyGen no longer lists free Seedance 2.5 access on Pro; a new Model pricing section charges credits per clip, against 600 credits/mo on Creator and 1,000 on Pro.",
+    "pattern": "AI gets a meter",
+    "seg": "Both",
+    "ai": true,
+    "planLevel": "mid",
+    "reach": 2
+   },
+   "promo": null
+  },
+  {
+   "report_id": "baseten:2026-W53",
+   "company": "baseten",
+   "new_company": null,
+   "kind": "new_feature",
+   "why": "Inkling 2 Small added to the Serverless Loops training token price table; no existing price changed, and not covered by the earlier W52 records.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "synthesia:2026-W52",
+   "company": "synthesia",
+   "new_company": null,
+   "kind": "new_feature",
+   "why": "Seedance 2.6 premium video model newly listed as included on paid individual plans; no price changed.",
+   "detail": "card",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "scrapingbee:2026-W52",
+   "company": "scrapingbee",
+   "new_company": null,
+   "kind": "limit_change",
+   "why": "Hobby plan monthly API credits raised from 75,000 to 100,000 at the same $19/mo.",
+   "detail": "line",
+   "record": {
+    "group": "down",
+    "delta": "+33%",
+    "short": "ScrapingBee raises Hobby plan API credits from 75,000 → 100,000 a month, still $19/mo.",
+    "pattern": "Limits loosen",
+    "seg": "B2B",
+    "ai": false,
+    "planLevel": "entry",
+    "reach": 1
+   },
+   "promo": null
+  }
+ ]
+}
