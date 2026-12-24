@@ -136382,7 +136382,7 @@
    ],
    "title": "Together AI drops limited-time H100 promo: $3.28/GPU-hour reservation deal ends — Dec 22, 2026 · PricingSaaS Pulse",
    "first_seen_run": "2026-12-22T07",
-   "status": "decided",
+   "status": "done",
    "attempts": 0,
    "waits": 4,
    "company": "together-ai",
@@ -136396,7 +136396,7 @@
      "text": "H100 reservation promo ended: 31-90 day reservations at $3.28/GPU-hour (5% off $3.45) for clusters starting by Dec 19."
     }
    },
-   "outcome": null,
+   "outcome": "promo together-ai-promo-2026w53",
    "decided_run": "2026-12-22T07"
   },
   {
@@ -136445,7 +136445,7 @@
    ],
    "title": "Shopify cuts annual Grow plan to $79/mo and Advanced to $299/mo — Dec 22, 2026 · PricingSaaS Pulse",
    "first_seen_run": "2026-12-22T07",
-   "status": "decided",
+   "status": "done",
    "attempts": 0,
    "waits": 4,
    "company": "shopify",
@@ -136499,7 +136499,7 @@
     },
     "promo": null
    },
-   "outcome": null,
+   "outcome": "added shopify-2026w53",
    "decided_run": "2026-12-22T07"
   },
   {
@@ -136589,7 +136589,7 @@
    "first_seen_run": "2026-12-23T07",
    "status": "decided",
    "attempts": 0,
-   "waits": 2,
+   "waits": 3,
    "company": "heygen",
    "decision": {
     "kind": "metering",
@@ -136810,6 +136810,206 @@
    },
    "outcome": "dropped (new_feature)",
    "decided_run": "2026-12-23T07"
+  },
+  {
+   "report_id": "synthesia:2026-W53#2",
+   "ps_slug": "synthesia",
+   "week": "2026-W53",
+   "change_date": "2026-12-24",
+   "urls": [
+    "https://pricingsaas.com/companies/synthesia/diffs/2026D358"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/synthesia__2026D358.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/synthesia-increased-its-starter-and-pro-video-allowances.txt"
+   ],
+   "title": "Synthesia boosts video allowances 35% on Starter and Pro, prices unchanged — Dec 24, 2026 · PricingSaaS Pulse",
+   "first_seen_run": "2026-12-24T07",
+   "status": "done",
+   "attempts": 0,
+   "waits": 0,
+   "company": "synthesia",
+   "decision": {
+    "kind": "limit_change",
+    "why": "Estimated yearly video allowance raised on Starter (~24 → ~35) and Pro (~96 → ~130); credits and prices unchanged.",
+    "detail": "card",
+    "record": {
+     "group": "down",
+     "delta": "+35–46% videos",
+     "short": "Synthesia raises the estimated yearly video allowance on Starter from ~24 to ~35 and on Pro from ~96 to ~130, with prices unchanged.",
+     "pattern": "Limits loosen",
+     "seg": "B2B",
+     "ai": true,
+     "planLevel": "mid",
+     "reach": 3,
+     "plan": "Starter, Pro",
+     "deltaSub": "estimated videos per year",
+     "headline": "Synthesia raised the estimated number of videos per year that Starter and Pro credits cover, from ~24 to ~35 and from ~96 to ~130, leaving credit amounts and prices as they were.",
+     "rows": [
+      [
+       "Starter, est. videos per year",
+       "~24",
+       "~35"
+      ],
+      [
+       "Pro, est. videos per year",
+       "~96",
+       "~130"
+      ]
+     ],
+     "who": "Customers on the Starter and Pro plans.",
+     "stated": null,
+     "statedUrl": null,
+     "read": "The credit pool is the same, so this looks like a change to how many videos Synthesia says the credits cover, not extra credits. Customers see more headroom without any price change.",
+     "caveat": "The allowance is an estimate shown on the page; the credits needed per video were not published, so the real value to customers is unclear.",
+     "model": "Usage",
+     "modelBefore": "Usage",
+     "modelAfter": "Usage",
+     "appliesTo": "all",
+     "magnitude": {
+      "low": 35,
+      "high": 46,
+      "basis": "allowance"
+     }
+    },
+    "promo": null
+   },
+   "outcome": "corroborates synthesia-2026w53, synthesia-promo-2026w53",
+   "decided_run": "2026-12-24T07"
+  },
+  {
+   "report_id": "shopify:2026-W53#2",
+   "ps_slug": "shopify",
+   "week": "2026-W53",
+   "change_date": "2026-12-24",
+   "urls": [
+    "https://pricingsaas.com/companies/shopify/diffs/2026D358"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/shopify__2026D358.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/shopify-raised-its-grow-and-advanced-plan-prices.txt"
+   ],
+   "title": "Shopify raises annual Grow and Advanced plan prices by up to 20% — Dec 24, 2026 · PricingSaaS Pulse",
+   "first_seen_run": "2026-12-24T07",
+   "status": "decided",
+   "attempts": 0,
+   "waits": 1,
+   "company": "shopify",
+   "decision": {
+    "kind": "price_increase",
+    "why": "Annual-billing Grow rose $79 → $89 and Advanced $299 → $359 per month, reversing the Dec 22 cut.",
+    "detail": "card",
+    "record": {
+     "group": "up",
+     "delta": "+13% / +20%",
+     "short": "Shopify raises annual-billing Grow from $79 to $89 and Advanced from $299 to $359 per month.",
+     "pattern": "Price increase",
+     "seg": "B2B",
+     "ai": false,
+     "planLevel": "mid",
+     "reach": 3,
+     "plan": "Grow, Advanced",
+     "deltaSub": "monthly price, annual billing",
+     "headline": "Shopify raised the annual-billing prices of Grow to $89 and Advanced to $359 per month, while Basic stayed at $29.",
+     "rows": [
+      [
+       "Grow, per month (annual billing)",
+       "$79",
+       "$89"
+      ],
+      [
+       "Advanced, per month (annual billing)",
+       "$299",
+       "$359"
+      ]
+     ],
+     "who": "Merchants on Grow and Advanced paying annually; Basic, Plus and monthly prices were reported unchanged. Whether existing subscribers are affected is not shown.",
+     "stated": null,
+     "statedUrl": null,
+     "read": "These are the same prices that appeared on Dec 10, were cut back on Dec 22 and are back now. That points to Shopify still settling on the level, so the price may not hold.",
+     "caveat": "The price has moved up and down several times this month, so it may change again. Reports say the page showed no sign of a split test.",
+     "model": "Flat",
+     "modelBefore": "Flat",
+     "modelAfter": "Flat",
+     "appliesTo": "unknown",
+     "magnitude": {
+      "low": 13,
+      "high": 20,
+      "basis": "list price"
+     }
+    },
+    "promo": null
+   },
+   "outcome": null,
+   "decided_run": "2026-12-24T07"
+  },
+  {
+   "report_id": "intercom:2026-W53",
+   "ps_slug": "intercom",
+   "week": "2026-W53",
+   "change_date": "2026-12-22",
+   "urls": [
+    "https://pricingsaas.com/companies/intercom/diffs/2026D358",
+    "https://pricingsaas.com/companies/intercom/diffs/2026D356",
+    "https://pricingsaas.com/companies/intercom/diffs/2026D357"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/intercom__2026D358.txt",
+    "data/pricingsaas/pages/diffs/intercom__2026D356.txt",
+    "data/pricingsaas/pages/diffs/intercom__2026D357.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/intercom-a-b-tested-its-early-stage-discount.txt"
+   ],
+   "title": "Intercom cuts startup discount to 93%, example cost jumps from $30 to $65/mo — Dec 24, 2026 · PricingSaaS Pulse",
+   "first_seen_run": "2026-12-24T07",
+   "status": "done",
+   "attempts": 0,
+   "waits": 0,
+   "company": "intercom",
+   "decision": {
+    "kind": "noise",
+    "why": "Early Stage discount banner flips between 93% and 96% (example $65 vs $30/mo) from a live experiment flag on the same page; no list price or plan changed, so there is no decided change.",
+    "detail": "line",
+    "record": null,
+    "promo": null
+   },
+   "outcome": "dropped (noise)",
+   "decided_run": "2026-12-24T07"
+  },
+  {
+   "report_id": "airtable:2026-W53",
+   "ps_slug": "airtable",
+   "week": "2026-W53",
+   "change_date": "2026-12-24",
+   "urls": [
+    "https://pricingsaas.com/companies/airtable/diffs/2026D358"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/airtable__2026D358.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/airtable-disclosed-monthly-billing-prices-for-its-team-and-business-plans.txt"
+   ],
+   "title": "Airtable reveals monthly billing: Team $24/seat, Business $54/seat — Dec 24, 2026 · PricingSaaS Pulse",
+   "first_seen_run": "2026-12-24T07",
+   "status": "done",
+   "attempts": 0,
+   "waits": 0,
+   "company": "airtable",
+   "decision": {
+    "kind": "price_reveal",
+    "why": "Monthly-billing prices ($24 Team, $54 Business per seat) now shown for the first time next to the unchanged annual $20 and $45.",
+    "detail": "line",
+    "record": null,
+    "promo": null
+   },
+   "outcome": "dropped (price_reveal)",
+   "decided_run": "2026-12-24T07"
   }
  ]
 }

@@ -1,0 +1,60 @@
+Skip to content
+Sign in
+⌘K
+Sign inGet started
+Back
+Pricing briefing
+I
+Intercom
+A/B TEST
+Intercom A/B tested its Early Stage discount
+By Rob Litterst, Co-founder, PricingSaaS
+Published Dec 24, 2026
+Intercom ran two different Early Stage discount prices through a live split test.
+See before and after
+Enlarge
+Intercom’s pricing page · Change detected Dec 24, 2026
+What changed
+On Dec 24, 2026, Intercom's pricing page showed its Early Stage startup-discount banner reading 93% off, putting the page's illustrative Essential-plan example at $65/mo. The same page also returned the alternate reading, 96% off with a $30/mo example, according to Intercom's pricing page on Dec 24, 2026. Pulse tracked this same 93%-versus-96% swap on Dec 11, 2026, again on Dec 18, 2026, and again on Dec 22, 2026.
+An experiment flag named team-web-early-stage-claim-offer-cta sits in Intercom's pricing-page markup on Dec 24, 2026, where the 96%-off version pairs with an "Apply now" link and the 93%-off version pairs with "Claim startup offer" text, with nothing else on the page — including the eligibility terms and plan copy — different between them. Intercom has not announced an end to the Early Stage program itself.
+Why it matters
+For a product leader, the real risk here is reading an A/B test as a pricing signal: anyone tracking Intercom's startup discount, a competitor or your own team, sees whichever arm their session lands in, and two people checking the same page an hour apart can walk away with contradictory numbers. That is a reason to treat a single site visit as weak evidence of a competitor's move, especially on any page running client-side experimentation tooling, where the rendered price depends on cookies and session assignment, not on what the vendor actually decided.
+It also hints at how Intercom is optimizing its startup funnel: testing the size of the headline discount alongside the call-to-action wording suggests Intercom cares as much about framing and urgency language as about the raw percentage — a cheaper lever than cutting list price outright, and one any team running a startup or student discount could run today.
+Watch whether Intercom settles on one arm once the test ends, and whether the settled discount lands nearer the smaller or the larger of the two readings this week showed — that would be the actual pricing signal, not this week's flip.
+In context
+Intercom's own record makes this one easy to miscall: tracked since Nov 14, 2023, the company touches its pricing page every 38 days on average, but this single line — the Early Stage startup discount — has swapped between 93% and 96% off across Dec 11, Dec 18, Dec 22 and Dec 23, 2026, each swap reading in isolation like a fresh price change. Pulse tracked 321 discount changes across 174 companies in the last 180 days, and Intercom's own 9 of them trail only Openart (12) and Upstage (10) — this is a company that touches its discount copy often, exactly the kind of page where a live experiment is easy to mistake for a string of real repricings. What the raw diff undersells is that Intercom's pricing team has not moved a number at all: a growth test is sitting on top of unchanged plan pricing, and the real decision — which arm wins — has not been made yet.
+Common questions
+Which number should I use if I'm quoting Intercom's startup discount?
+Neither alone — Pulse found both readings live on the same day, so treat whichever number you see as one arm of a test, not the settled price, until Intercom locks the experiment.
+Is this the kind of test I could run on my own discount page?
+Yes — testing the headline percentage against the call-to-action wording, the way this flag does, needs no price change, just an experimentation tool and a willingness to show different visitors different copy.
+How do I tell a real price change from a test like this on a page I'm watching?
+Check the same page twice in a short window with a fresh session each time; if the number flips with nothing else on the page changed, an experimentation vendor's script in the page source is the likely explanation.
+What people are saying
+@chiburabuildsX
+“PricingSaaS just spotted Intercom running a live A/B test on its startup discount: 93% off ($65/mo) vs 96% off ($30/mo)
+Same pricing page, two versions served at once via a PostHog flag:
+→ 93% off ($65/mo) with "Claim startup offer"
+→ 96% off ($30/mo) with "Apply now"
+They've flipped between 93% and 96% three times since November. Meanwhile most small businesses pick a price once, feel weird about it, and don't touch it for two years
+When's the last time you tested a new price or button on your offer page?”
+View original
+@rivaleadX
+“Intercom cuts Early Stage startup price from $65/mo to $30/mo (pricing page, Dec 16):
+• Early Stage plan price: $65/mo → $30/mo
+• Early Stage startup discount: Startups save 93% with Early Stage → Startups save 96% with Early Stage”
+View original
+Sources
+Pulse: Intercom pricing changes, Dec 24, 2026pricingsaas.com/companies/intercom/diffs/2026D358
+Intercom pricing pageintercom.com/pricing
+Keep exploring
+All changes from IntercomAll pricing news
+L
+Lumaai
+Luma AI raised prices for its GPT Image Flare and Sunburst models
+M
+Manus
+Manus added a Free Video Pass promo
+A
+Anthropic
+Anthropic opened Claude Sheets and Whiteboards to Free plan users

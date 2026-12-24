@@ -1,0 +1,361 @@
+=== https://modal.com/pricing ===
+Skip to content
+MiniMax M4 is now available on Model APIs: 3T-class frontier intelligence at a fraction of the cost. MiniMax M4 is now available on Model APIs: 3T-class frontier intelligence at a fraction of the cost.
+Learn more
+Product
+Inference Serve LLMs, image, video, and audio models, from real-time to batch Sandboxes Isolated environments for coding agents, RL rollouts, and untrusted code Training Fine-tune, run RL, and evaluate models on GPUs that spin up in seconds Model APIs Access the latest open weight models, optimized for production performance and security
+Featured models
+MiniMax M4 Kimi K3.1 Pro GLM 5.4 DeepSeek v4.1 Flash 1017 See all models
+Tools
+GPU Glossary A fast guide to GPU concepts Modal-Bench Agents ranked on real Modal tasks LLM Engine Advisor Find the right setup to serve your LLM
+Resources
+Blog Changelog Startup Credits Partners Slack Community
+Company
+About Careers Events
+Featured
+Scaling to 1 million concurrent sandboxes in seconds Engineering
+Log in Sign up
+Pricing
+Pricing as magical as our product
+With Modal, you always pay for what you use and nothing more. You never pay for idle resources — just actual compute time, by the CPU cycle.
+Get startedContact sales
+Functions & Servers
+Hour Per hour
+Second Per second
+GPU
+Nvidia B300 $0.002497 0.002497 / sec
+Nvidia B200 $0.002081 0.002081 / sec
+Nvidia H200 SXM $0.001386 0.001386 / sec
+Nvidia H100 SXM5 $0.001192 0.001192 / sec
+Nvidia RTX PRO 6000 $0.000942 0.000942 / sec
+Nvidia A100, 80 GB $0.000747 0.000747 / sec
+Nvidia A100, 40 GB $0.000608 0.000608 / sec
+Nvidia L40S $0.000553 0.000553 / sec
+Nvidia A10 $0.000275 0.000275 / sec
+Nvidia L4 $0.000206 0.000206 / sec
+Nvidia T4 $0.000150 0.000150 / sec
+CPU
+CPU $0.0000131 0.0000131 / core / sec
+Physical core (2 vCPU equivalent)
+*minimum of 0.125 cores per container
+Memory $0.00000222 0.00000222 / GiB / sec
+*minimum of 128 MiB per container
+Contact sales
+Sandboxes
+Active billing on CPU and memory, only pay for what you use. Burst up to what you need without over-allocating resources in advance.
+Limit
+Caps what your Sandbox can use (the size of its computer).
+Bursting
+Grows past the request when needed. Pay only for what you use.
+Request
+Guaranteed. Billed even when idle.
+Limit
+Caps what your Sandbox can use (the size of its computer).
+Bursting
+Grows past the request when needed. Pay only for what you use.
+Request
+Guaranteed. Billed even when idle.
+Compute costs
+Hour Per hour
+Second Per second
+CPU
+*minimum of 0.125 cores per sandbox
+$0.00003942 0.00003942 / core / sec
+$0.1419 0.1419 / core / h
+equivalent to
+$0.05/core/h
+fixed billing
+equivalent to
+$0.00001389/core/sec
+fixed billing
+Memory
+*minimum of 128 MiB per sandbox
+$0.00000667 0.00000667 / GiB / sec
+$0.024 0.024 / GiB / h
+equivalent to
+$0.018/GiB/h
+fixed billing
+equivalent to
+$0.000005/GiB/sec
+fixed billing
+GPU
+GPU Sandbox docs
+A default-sized Sandbox costs $0.0207/hour on average and can burst to 4 cores and 8
+GiB reliably.
+Limit
+Caps what your Sandbox can use (the size of its computer).
+Bursting
+Grows past the request when needed. Pay only for what you use.
+Request
+Guaranteed. Billed even when idle.
+Limit
+Caps what your Sandbox can use (the size of its computer).
+Bursting
+Grows past the request when needed. Pay only for what you use.
+Request
+Guaranteed. Billed even when idle.
+Storage & Networking
+Volumes
+$0.09 / GiB / mo
+*includes 1 TiB / mo free
+Egress
+$0.04 / GiB
+*see plan for included usage / mo
+Model APIs
+Model PromptCached promptCompletion
+DeepSeek V4.1 Flash $0.30 / Mtok $0.03 / Mtok $1.20 / Mtok Try model
+DeepSeek V4.1 Flash 1017 $0.25 / Mtok $0.005 / Mtok $1.00 / Mtok Try model
+DeepSeek V4.1 Flash 1017 EU $0.375 / Mtok $0.0075 / Mtok $1.50 / Mtok Try model
+DeepSeek V4.1 Flash 1017 Fast $0.50 / Mtok $0.01 / Mtok $2.00 / Mtok Try model
+DeepSeek V4.1 Flash 1214 $0.25 / Mtok $0.005 / Mtok $1.00 / Mtok Try model
+DeepSeek V4.1 Flash 1214 EU $0.375 / Mtok $0.0075 / Mtok $1.50 / Mtok Try model
+DeepSeek V4.1 Flash 1214 Fast $0.50 / Mtok $0.01 / Mtok $2.00 / Mtok Try model
+GLM 5.3 $1.40 / Mtok $0.26 / Mtok $4.40 / Mtok Try model
+GLM 5.3 Flash $0.45 / Mtok $0.09 / Mtok $1.50 / Mtok Try model
+GLM 5.3 Flash NVFP4 $0.15 / Mtok $0.03 / Mtok $0.50 / Mtok Try model
+GLM 5.4 $1.40 / Mtok $0.26 / Mtok $4.40 / Mtok Try model
+Inkling 2 Small $0.30 / Mtok $0.03 / Mtok $1.00 / Mtok Try model
+Inkling NVFP4 $1.20 / Mtok $0.27 / Mtok $5.00 / Mtok Try model
+Kimi K3 $3.00 / Mtok $0.30 / Mtok $15.00 / Mtok Try model
+Kimi K3.1 Pro $2.00 / Mtok $0.20 / Mtok $10.00 / Mtok Try model
+MiniMax M4 $0.80 / Mtok $0.05 / Mtok $3.10 / Mtok Try model
+Muse Spark Open $1.25 / Mtok $0.15 / Mtok $4.25 / Mtok Try model
+Qwen3.8-Max $2.00 / Mtok $0.25 / Mtok $6.00 / Mtok Try model
+Qwen3.8-Max VL $2.00 / Mtok $0.25 / Mtok $6.00 / Mtok Try model
+Qwen4 35B A3B $0.06 / Mtok $0.003 / Mtok $0.36 / Mtok Try model
+Why serverless?
+Modal is serverless, which means that we instantly autoscale up and down for you based on request volume. For spiky or unpredictable workloads, we are more cost-effective than fixed on-demand/reserved compute.
+Traditional cloud
+You’re billed for reserved GPUs, even when usage drops.
+Fixed compute 1007550250
+12 AM3 AM6 AM9 AM12 PM3 PM6 PM9 PM12 AM
+Degraded service at peak demand
+Wasted resources
+$5,400
+75 GPUs × 24 hrs × $3 / GPU-hr
+Modal serverless cloud
+Only pay for what you use, when you use it.
+Serverless compute 1007550250
+12 AM3 AM6 AM9 AM12 PM3 PM6 PM9 PM12 AM
+Handle peak demand without idle capacity
+$4,740
+Avg 50 GPUs × 24 hrs × $3.95 / GPU-hr
+12% lower cost
+Programs and purchasing options
+Credit grants for startups
+Early-stage startups can get free compute credits on Modal.
+More for startups
+Credit grants for academics
+Graduate students, labs, and researchers can get up to $10k free compute credits on Modal.
+More for academics
+Use committed spend on Modal
+Transact through the AWS and GCP marketplace to use committed spend on Modal.
+Contact sales
+Compare features
+Plans
+Compare features
+Starter
+$0 + $30/m compute credits
+Team
+$250 + $100/m compute credits
+Enterprise
+Custom compute
+Get started
+Contact sales
+Compare Starter, Team, and Enterprise plans
+Plans
+Starter: $0 + compute / month
+Team: $250 + compute / month
+Enterprise: Custom compute
+Workspace
+Number of seats
+Up to 3
+Unlimited
+Credits and variable costs
+Included compute
+$30 / month
+$100 / month
+Custom
+Included network egress
+1 TiB / month
+10 TiB / month
+100 TiB / month
+Features
+Containers
+250
+10,000
+Custom
+GPU concurrency
+10
+50
+Custom
+Deployed apps
+200
+1,000
+Log retention
+1 day
+30 days
+Custom
+Custom domains
+Not included
+Included
+Real-time metrics
+Included
+Sharing and collaboration
+Included
+Secrets
+Unlimited
+Custom images
+Unlimited
+Instant deploys
+Unlimited
+Cron jobs
+5 deployed crons
+Unlimited
+Deployment rollbacks
+Not included
+3 versions
+Custom
+Environment-level budgets
+Not included
+Included
+Distributed queue
+Unlimited
+Distributed dict
+Unlimited
+Region selection
+1.15 - 1.75x base prices
+Non-preemptible execution
+3x base prices
+Cloud Marketplaces
+Not included
+Use committed spend on AWS and GCP
+Support
+Access to Modal Community Slack
++ Support via private Slack
++ Embedded ML engineering services
+Security
+SOC 2 compliance
+Included
+HIPAA compatibility
+Not included
+Included
+Audit logs
+Included
+Static IP proxy
+Not included
+Included
+RBAC
+Included
+SSO
+Not included
+Included
+Load more
+Starter
+$0 + $30/m compute credits
+Get started
+Starter
+Team
+Enterprise
+Workspace
+Number of seats
+Up to 3
+Credits and variable costs
+Included compute
+$30 / month
+Included network egress
+1 TiB / month
+Features
+Containers
+250
+GPU concurrency
+10
+Deployed apps
+200
+Log retention
+1 day
+Custom domains
+Not included
+Real-time metrics
+Included
+Sharing and collaboration
+Included
+Secrets
+Unlimited
+Custom images
+Unlimited
+Instant deploys
+Unlimited
+Cron jobs
+5 deployed crons
+Deployment rollbacks
+Not included
+Environment-level budgets
+Not included
+Distributed queue
+Unlimited
+Distributed dict
+Unlimited
+Region selection
+1.15 - 1.75x base prices
+Non-preemptible execution
+3x base prices
+Cloud Marketplaces
+Not included
+Support
+Access to Modal Community Slack
+Security
+SOC 2 compliance
+Included
+HIPAA compatibility
+Not included
+Audit logs
+Included
+Static IP proxy
+Not included
+RBAC
+Included
+SSO
+Not included
+Load more
+Frequently asked questions
+What counts as billable time?
+Modal bills you during application load time and during the time your container is processing inputs. By default, we keep containers alive for 60 seconds after the last inputs before we shut them down, which we also bill for. However, this timeout length is configurable. Once your application has scaled down to zero containers you no longer get charged.
+How are CPU and memory usage metered?
+Modal offers active CPU billing and active memory billing. Modal continuously records CPU and memory consumption, tracking CPU usage in terms of fractional physical cores, allowing for higher utilization compared to providers that set minimum thresholds for core charges. Note that each physical core is equivalent to 2 vCPUs as offered by AWS or GCP.
+You'll be charged based on whichever is higher: the amount you request or the amount you actually use. Each container has a minimum request of 128 MiB of memory and 0.125 CPU cores, which you can increase if you need more resources.
+Why are Sandboxes and Functions billed at different CPU and memory rates?
+Modal Sandboxes are priced at the rate of non-preemptible Functions.
+Modal Functions are subject to preemption by default; while interruptions are rare, they can happen. CPU Sandboxes, on the other hand, are not subject to preemption. On Modal, a 3x multiplier is applied to the CPU and Memory list price for non-preemptible resources.
+How does serverless pricing differ from traditional on-demand pricing?
+Modal's serverless pricing can't be directly compared to traditional on-demand or spot instance pricing.
+Traditional cloud compute doesn't have instant spin-up times. You might spend 10+ minutes provisioning an instance and another 5 terminating it. You also have to commit to a minimum usage time per instance, usually between 1 minute and 1 hour. All this time is billable. In contrast, Modal spins containers up and down in 1-2 seconds. You don't commit to any minimum usage time per instance.
+Even though our per-hour prices may sometimes appear higher, your overall costs are lower if your request volumes are spiky or unpredictable. Modal autoscales fast, so you pay for significantly less non-execution time versus traditional compute. You also save on cost by not having to over-provision compute to handle peak loads.
+What's an example of real-world CPU billing?
+You schedule a job to run once a day for an hour. The job uses 50% of one CPU core and 256 MiB of memory.
+This job will cost $0.02365/day for the CPU, and $0.00200/day for the memory, adding up to $0.02565/day, or $0.77 over 30 days.
+What's an example of real-world GPU billing?
+You run stable diffusion on an A10G GPU. This will run for about 1.5 seconds to generate each image, while using 4 GiB RAM and 1 CPU.
+This will cost approximately $0.000412/image in GPU charges, $0.000020/image in CPU charges, and $0.000013/image in memory charges, adding up to $0.000446/image in total charges, i.e., $0.446 per 1,000 images.
+How should I estimate the total cost of Modal Sandboxes?
+Because Modal Sandboxes are billed based on active resources, you should estimate total cost differently than you would with other Sandbox providers who charge based on fixed reservations. For CPU, you can estimate by calculating: Sandbox duration × rate × average CPU cores used. For memory, you can estimate by calculating: Sandbox duration × rate × average GiB used.
+It's important to use the average resource consumption instead of the peak because Modal Sandboxes are charged based on the max(request, usage). For most Modal Sandboxes, the guidance is to not request any resources, defaulting to a small reservation of 0.125 cores and 128 MiB of memory. Modal Sandboxes are designed to burst above their reservation as needed. Since Sandboxes typically have bursty resource consumption, the difference between peak usage and average usage can be significant. Calculating the price of Modal Sandboxes by using peak resource consumption will usually significantly overestimate the total cost.
+How are the Sandbox equivalent fixed billing rates calculated?
+We aggregated peak-to-average ratios across our Sandbox customer base to understand how provisioned billing providers would have to price 4 CPU cores and 8 GiB of memory to provide an equivalent service to Modal. In a 31-hour sample of 39,220 Sandboxes, fixed capacity sized to each Sandbox's observed peak needed 14.3x the CPU-hours and 4.4x the RAM-hours actually used.
+Do I need to purchase credits?
+Workspaces receive a free allotment of compute per month, but usage on the Starter and Team plans is pay-as-you-go and does not require pre-purchasing compute or tokens. If you want to limit your monthly spend, you can set a Workspace budget.
+Can I add more than 3 team members on the starter plan?
+The starter plan allows up to 3 users in a workspace. Upgrading to the team plan unlocks an unlimited number of seats.
+What kinds of applications can I deploy using Modal?
+You can deploy any application that can be containerized, using Python. Modal is especially well-suited for compute-intensive workloads that benefit from horizontal scaling. This includes ML inference at scale, model training & fine-tuning, data pipelines, numerical & scientific computing, compute-heavy job queues, and much more.
+Can I use my AWS, GCP, or Azure credits on Modal?
+At the moment, credits from AWS, GCP, or Azure cannot be applied towards your Modal usage.
+What does my included usage cover?
+Included usage applies to compute: Functions and Sandboxes, billed by the second for CPU, memory, and GPU time. Volumes include up to 1 TiB free.
+It does not apply to Model APIs, which are billed per token rather than per second. Token usage is always billed, starting from your first request. To cap out-of-pocket charges, see spend limits.
+I'm on the Starter plan. Why am I being charged?
+Starter has no monthly fee and includes $30 of compute (GPUs, CPUs, Memory) per month. You're billed when you exceed that, or when you use something the included compute doesn't cover.
+Free usage of Model APIs is not part of the Starter plan. Tokens are billed from your first request, so they will appear on your invoice even if you haven't used your full $30 of included compute. This took effect September 1, 2026.
+Ship your first app in minutes
+Get started Contact us
+$30 / month free compute
