@@ -1,0 +1,115 @@
+{
+ "type": "changes",
+ "run": "2026-12-25T07",
+ "items": [
+  {"diff_id": "coderabbit-2026-12-25T07", "kind": "noise", "why": "Only a line break between 'Select a plan' and 'Essentials' in the comparison table header changed.", "detail": "line", "record": null, "promo": null},
+  {
+   "diff_id": "fal-2026-12-25T07",
+   "kind": "price_increase",
+   "why": "Meshy 6 Multi Image To 3D rises from $0.40 to $0.60 per generation; Seedance V1 Pro Fast Image To Video returns to per-second pricing at $0.049 / second.",
+   "detail": "card",
+   "record": {
+    "group": "up",
+    "delta": "+50%",
+    "short": "fal raised Meshy 6 Multi Image To 3D from $0.40 to $0.60 per generation.",
+    "pattern": "Price increase",
+    "seg": "B2B",
+    "ai": true,
+    "planLevel": "all",
+    "reach": 1,
+    "plan": "Meshy 6 Multi Image To 3D",
+    "deltaSub": "per generation, pay-per-use",
+    "headline": "fal now charges $0.60 per generation for Meshy 6 Multi Image To 3D, up from $0.40, so $1 buys 1.67 generations instead of 2.5.",
+    "rows": [
+     ["Meshy 6 Multi Image To 3D, per generation", "$0.40 / generation", "$0.60 / generation"],
+     ["Generations per $1", "2.5 generations", "1.67 generations"],
+     ["Seedance V1 Pro Fast Image To Video", "$1.00 / m token", "$0.049 / second"]
+    ],
+    "who": "Anyone running this 3D model through fal’s pay-per-use API.",
+    "stated": null,
+    "statedUrl": null,
+    "read": "A 50% rise on a single model listing is most likely a pass-through of a change by the model’s provider, though that is an inference. The Seedance listing flipping back to per-second pricing a few days after moving to tokens suggests the page is still being adjusted.",
+    "caveat": "No reason is given on the page. The Seedance row reverses the change recorded on 23 Dec, so that listing is back to where it was before.",
+    "model": "Usage",
+    "modelBefore": "Usage",
+    "modelAfter": "Usage",
+    "appliesTo": "all",
+    "magnitude": {"low": 50, "high": 50, "basis": "unit price"}
+   },
+   "promo": null
+  },
+  {"diff_id": "linear-2026-12-25T07", "kind": "duplicate", "why": "Code Intelligence was dropped from the Business plan summary list; the comparison table (Not included on Basic, Usage-based on Business) did not change and is already recorded in linear-2026w53.", "detail": "card", "record": null, "promo": null},
+  {"diff_id": "n8n-2026-12-25T07", "kind": "noise", "why": "Only the Community Edition GitHub counter changed (214,985 → 215,375).", "detail": "card", "record": null, "promo": null},
+  {"diff_id": "render-2026-12-25T07", "kind": "promo", "why": "A holiday banner offering new customers $15 in credits was added; plan and compute prices are unchanged and the rest is page re-layout.", "detail": "card", "record": null, "promo": {"kind": "new", "text": "Happy holidays! New customers get $15 in Render credits."}},
+  {
+   "diff_id": "vercel-2026-12-25T07",
+   "kind": "limit_change",
+   "why": "Token Pass at $5/team/month now includes a 5-hour usage limit, which Token Pass Plus at $20 removes while doubling the monthly allowance; a GLM 5.4 row was added.",
+   "detail": "line",
+   "record": {
+    "group": "up",
+    "delta": "5-hour limit added",
+    "short": "Token Pass at $5/mo now carries a 5-hour usage limit; Token Pass Plus at $20/mo gives 2× monthly usage with no 5-hour limit.",
+    "pattern": "Limits tighten",
+    "seg": "B2B",
+    "ai": true,
+    "planLevel": "entry",
+    "reach": 1
+   },
+   "promo": null
+  },
+  {"diff_id": "fireworks-ai-2026-12-25T07", "kind": "new_feature", "why": "New models (DeepSeek V4.1 Flash 1017 and 1214, Inkling 2 Small, Qwen 3.8 27B) were added to the price list; no existing price changed.", "detail": "line", "record": null, "promo": null},
+  {"diff_id": "elevenlabs-2026-12-25T07", "kind": "noise", "why": "Only duplicated header button text (Contact sales / Sign up) changed.", "detail": "line", "record": null, "promo": null},
+  {"diff_id": "melio-2026-12-25T07", "kind": "promo", "why": "The expired $300 fee-credit banner (ended 24 Dec) was replaced by an offer of 90 days free access to everything.", "detail": "line", "record": null, "promo": {"kind": "changed", "text": "Special offer: Get access to everything Melio has to offer, free for your first 90 days (replaces the $300 credit offer that ended December 24)."}},
+  {"diff_id": "kinsta-2026-12-25T07", "kind": "noise", "why": "Only the rotating customer testimonials changed.", "detail": "line", "record": null, "promo": null},
+  {"diff_id": "browser-use-2026-12-25T07", "kind": "noise", "why": "Only whitespace and an arrow added to the 'Get API key' button; $0.06 per browser-hour unchanged.", "detail": "line", "record": null, "promo": null},
+  {"diff_id": "airwallex-2026-12-25T07", "kind": "noise", "why": "Only the footnote date for the indicative yield rate changed (December 23 → 24).", "detail": "line", "record": null, "promo": null},
+  {
+   "diff_id": "chromatic-2026-12-25T07",
+   "kind": "limit_change",
+   "why": "Plan cards now show 'effective snapshots' with TurboSnap (Free 9,000, Starter 69,000, Pro 168,000) in place of the old 'Equivalent to 25k / 175k / 425k turbosnaps'; billed snapshots (5,000 / 35,000 / 85,000) and prices are unchanged.",
+   "detail": "line",
+   "record": {
+    "group": "up",
+    "delta": "25k → 9,000",
+    "short": "Chromatic’s Free plan now claims 9,000 effective snapshots with TurboSnap where it showed 25k turbosnaps for the same 5,000 billed snapshots (Starter 175k → 69,000, Pro 425k → 168,000).",
+    "pattern": "Limits tighten",
+    "seg": "B2B",
+    "ai": false,
+    "planLevel": "all",
+    "reach": 2
+   },
+   "promo": null
+  },
+  {"diff_id": "ab-tasty-2026-12-25T07", "kind": "noise", "why": "Only demo-booking form field text was removed.", "detail": "line", "record": null, "promo": null},
+  {"diff_id": "quintadb-2026-12-25T07", "kind": "wording", "why": "Only the help call-to-action copy changed ('Not sure where to start?' → 'Want to build it together?'); no number or plan changed.", "detail": "line", "record": null, "promo": null},
+  {"diff_id": "name-com-2026-12-25T07", "kind": "noise", "why": "CA$ prices moved by 1–4 cents (e.g. CA$8.88 → CA$8.86), a currency-conversion rendering difference, not a list-price change.", "detail": "line", "record": null, "promo": null},
+  {"diff_id": "bizzabo-2026-12-25T07", "kind": "noise", "why": "Only a duplicated 'Get a Demo' nav link was removed.", "detail": "line", "record": null, "promo": null},
+  {"diff_id": "predictleads-2026-12-25T07", "kind": "wording", "why": "Credit expiry reworded from 'a year' / '1 year' to '12 months'; same term.", "detail": "line", "record": null, "promo": null},
+  {"diff_id": "sapling-2026-12-25T07", "kind": "noise", "why": "Only the position of the 'Create a free account without a credit card' text moved; a duplicate line was removed.", "detail": "line", "record": null, "promo": null},
+  {"diff_id": "callback-hvac-2026-12-25T07", "kind": "wording", "why": "Trial call-to-action and setup copy reworded; $99/month, $149 guided setup and 14-day trial unchanged.", "detail": "line", "record": null, "promo": null},
+  {"diff_id": "meetedgar-2026-12-25T07", "kind": "noise", "why": "Only the latest blog article list changed.", "detail": "line", "record": null, "promo": null},
+  {"diff_id": "medrecords-ai-2026-12-25T07", "kind": "new_feature", "why": "The Signals product banner badge changed from Beta to New; it is a product announcement, not a plan or price change.", "detail": "line", "record": null, "promo": null},
+  {
+   "diff_id": "meez-2026-12-25T07",
+   "kind": "plan_change",
+   "why": "The Pro plan ($89/mo annual) was removed and folded into Premium, which now costs $159/mo annual (was $179); Starter month-to-month rose from $24 to $39.",
+   "detail": "line",
+   "record": {
+    "group": "pack",
+    "delta": "Pro merged away",
+    "short": "meez removed its Pro plan ($89/mo billed annually) and lowered Premium from $179 to $159; Starter monthly billing rose from $24 to $39.",
+    "pattern": "Tier consolidation",
+    "seg": "B2B",
+    "ai": false,
+    "planLevel": "all",
+    "reach": 2
+   },
+   "promo": null
+  },
+  {"diff_id": "dropified-2026-12-25T07", "kind": "noise", "why": "Only cookie consent text was added.", "detail": "line", "record": null, "promo": null},
+  {"diff_id": "alpaca-2026-12-25T07", "kind": "noise", "why": "Only a docs 'Updated' relative timestamp changed.", "detail": "line", "record": null, "promo": null},
+  {"diff_id": "outplay-2026-12-25T07", "kind": "noise", "why": "Only a typo appeared in a label ('account' → 'accounet'); limits unchanged.", "detail": "line", "record": null, "promo": null},
+  {"diff_id": "netumo-2026-12-25T07", "kind": "trial", "why": "The 30-day Plus trial now excludes SMS notifications, which start with a paid plan; a trial-terms change, with no plan price or allowance changed.", "detail": "line", "record": null, "promo": null}
+ ]
+}

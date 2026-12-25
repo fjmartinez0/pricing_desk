@@ -136587,7 +136587,7 @@
    ],
    "title": "HeyGen drops free Seedance 2.5 access from Pro, adds per-model credit pricing — Dec 23, 2026 · PricingSaaS Pulse",
    "first_seen_run": "2026-12-23T07",
-   "status": "decided",
+   "status": "done",
    "attempts": 0,
    "waits": 4,
    "company": "heygen",
@@ -136607,7 +136607,7 @@
     },
     "promo": null
    },
-   "outcome": null,
+   "outcome": "added heygen-2026w53",
    "decided_run": "2026-12-23T07"
   },
   {
@@ -136897,7 +136897,7 @@
    "first_seen_run": "2026-12-24T07",
    "status": "decided",
    "attempts": 0,
-   "waits": 2,
+   "waits": 3,
    "company": "shopify",
    "decision": {
     "kind": "price_increase",
@@ -137010,6 +137010,294 @@
    },
    "outcome": "dropped (price_reveal)",
    "decided_run": "2026-12-24T07"
+  },
+  {
+   "report_id": "monday:2026-W53",
+   "ps_slug": "monday",
+   "week": "2026-W53",
+   "change_date": "2026-12-25",
+   "urls": [
+    "https://pricingsaas.com/companies/monday/diffs/2026D359"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/monday__2026D359.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/monday-com-tied-ai-credit-allotments-to-seat-count.txt"
+   ],
+   "title": "monday.com: Basic/Standard/Pro prices increase, AI credits move per-seat (+1 more) — Dec 25, 2026 · PricingSaaS Pulse",
+   "first_seen_run": "2026-12-25T07",
+   "status": "done",
+   "attempts": 0,
+   "waits": 0,
+   "company": "monday-com",
+   "decision": {
+    "kind": "duplicate",
+    "why": "The 10-seat totals of $100/$140/$220 and the per-seat AI credits (600/1,000/1,500) are the same change as the Dec 18 report (monday:2026-W52#2); the page flipped back to $90/$120/$190 on Dec 19 and returned to the Dec 18 numbers on Dec 25.",
+    "detail": "line",
+    "record": null,
+    "promo": null
+   },
+   "outcome": "dropped (duplicate)",
+   "decided_run": "2026-12-25T07"
+  },
+  {
+   "report_id": "monday:2026-W52#2",
+   "ps_slug": "monday",
+   "week": "2026-W52",
+   "change_date": "2026-12-18",
+   "urls": [
+    "https://pricingsaas.com/companies/monday/diffs/2026D352",
+    "https://pricingsaas.com/companies/monday/diffs/2026D353"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/monday__2026D352.txt",
+    "data/pricingsaas/pages/diffs/monday__2026D353.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/monday-com-tied-ai-credit-allotments-to-seat-count.txt"
+   ],
+   "title": "monday.com: 10-seat annual totals rose (Basic $90 to $100, Standard $120 to $140, Pro $190 to $220/month) as the monthly… — Dec 18, 2026 · PricingSaaS Pulse",
+   "first_seen_run": "2026-12-25T07",
+   "status": "decided",
+   "attempts": 0,
+   "waits": 1,
+   "company": "monday-com",
+   "decision": {
+    "kind": "price_increase",
+    "why": "monday.com’s 10-seat annual totals rose from $90/$120/$190 to $100/$140/$220 a month as the discount was dropped, and AI credits moved from flat plan pools to per-seat amounts.",
+    "detail": "line",
+    "record": {
+     "group": "up",
+     "delta": "+11% to +17%",
+     "short": "monday.com’s 10-seat annual totals rose from $90 to $100 (Basic), $120 to $140 (Standard) and $190 to $220 (Pro) a month, and AI credits moved from flat pools of 1,000/2,000/3,000 to 600/1,000/1,500 per seat.",
+     "pattern": "Price increase",
+     "seg": "B2B",
+     "ai": true,
+     "planLevel": "all",
+     "reach": 3
+    },
+    "promo": null
+   },
+   "outcome": null,
+   "decided_run": "2026-12-25T07"
+  },
+  {
+   "report_id": "manus:2026-W53",
+   "ps_slug": "manus",
+   "week": "2026-W53",
+   "change_date": "2026-12-25",
+   "urls": [
+    "https://pricingsaas.com/companies/manus/diffs/2026D359"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/manus__2026D359.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/manus-replaced-its-video-pass-bonus-with-extra-credits.txt",
+    "data/pricingsaas/pages/articles/monday-com-tied-ai-credit-allotments-to-seat-count.txt"
+   ],
+   "title": "Manus drops Video Pass bonus, now offers up to 10,000 extra credits on Max — Dec 25, 2026 · PricingSaaS Pulse",
+   "first_seen_run": "2026-12-25T07",
+   "status": "decided",
+   "attempts": 0,
+   "waits": 1,
+   "company": "manus",
+   "decision": {
+    "kind": "promo",
+    "why": "Manus replaced its limited-time Video Pass bonus on the Pro and Max cards with an Extra +1,000 / +10,000 credit badge; plan prices did not change.",
+    "detail": "line",
+    "record": null,
+    "promo": {
+     "kind": "changed",
+     "text": "Video Pass bonus (1 pass on Pro, 10 on Max) replaced by Extra +1,000 credits on Pro and Extra +10,000 on Max"
+    }
+   },
+   "outcome": null,
+   "decided_run": "2026-12-25T07"
+  },
+  {
+   "report_id": "intercom:2026-W53#2",
+   "ps_slug": "intercom",
+   "week": "2026-W53",
+   "change_date": "2026-12-25",
+   "urls": [
+    "https://pricingsaas.com/companies/intercom/diffs/2026D359"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/intercom__2026D359.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/intercom-ran-an-early-stage-discount-price-test.txt"
+   ],
+   "title": "Intercom boosts Early Stage startup discount to 96%, cutting price to $30/mo — Dec 25, 2026 · PricingSaaS Pulse",
+   "first_seen_run": "2026-12-25T07",
+   "status": "done",
+   "attempts": 0,
+   "waits": 0,
+   "company": "intercom",
+   "decision": {
+    "kind": "duplicate",
+    "why": "The Early Stage discount flip between 93% ($65/mo) and 96% ($30/mo) is a live A/B test already recorded in intercom-2026w49 and intercom-2026w51; this is another snapshot of the same test.",
+    "detail": "card",
+    "record": null,
+    "promo": null
+   },
+   "outcome": "dropped (duplicate)",
+   "decided_run": "2026-12-25T07"
+  },
+  {
+   "report_id": "fal:2026-W53",
+   "ps_slug": "fal",
+   "week": "2026-W53",
+   "change_date": "2026-12-25",
+   "urls": [
+    "https://pricingsaas.com/companies/fal/diffs/2026D359"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/fal__2026D359.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/fal-raised-its-meshy-multi-image-to-3d-price.txt"
+   ],
+   "title": "fal hikes Meshy 6 multi-image-to-3D price 50% to $0.60 per generation — Dec 25, 2026 · PricingSaaS Pulse",
+   "first_seen_run": "2026-12-25T07",
+   "status": "done",
+   "attempts": 0,
+   "waits": 0,
+   "company": "fal",
+   "decision": {
+    "kind": "price_increase",
+    "why": "fal raised the Meshy 6 Multi Image To 3D price from $0.40 to $0.60 per generation; no existing record covers this model.",
+    "detail": "card",
+    "record": {
+     "group": "up",
+     "delta": "+50%",
+     "short": "fal raised the Meshy 6 Multi Image To 3D price from $0.40 to $0.60 per generation.",
+     "pattern": "Price increase",
+     "seg": "B2B",
+     "ai": true,
+     "planLevel": "add-on",
+     "reach": 1,
+     "plan": "Meshy 6 Multi Image To 3D",
+     "deltaSub": "per generation",
+     "headline": "fal raised the per-generation price of its Meshy 6 Multi Image To 3D model by 50%, from $0.40 to $0.60.",
+     "rows": [
+      [
+       "Meshy 6 Multi Image To 3D, per generation",
+       "$0.40",
+       "$0.60"
+      ]
+     ],
+     "who": "Anyone calling this model through fal’s pay-as-you-go API.",
+     "stated": null,
+     "statedUrl": null,
+     "read": "fal has repriced several third-party models upward this month, so this looks like it is passing on higher upstream costs or adjusting margin on a single model.",
+     "caveat": "Reported by PricingSaaS from page captures on Dec 24 and Dec 25; not confirmed on fal’s own page by us.",
+     "model": "Usage",
+     "modelBefore": "Usage",
+     "modelAfter": "Usage",
+     "appliesTo": "all",
+     "magnitude": {
+      "low": 50,
+      "high": 50,
+      "basis": "unit price"
+     }
+    },
+    "promo": null
+   },
+   "outcome": "corroborates fal-2026w53, fal-2026w53-2",
+   "decided_run": "2026-12-25T07"
+  },
+  {
+   "report_id": "krea:2026-W53",
+   "ps_slug": "krea",
+   "week": "2026-W53",
+   "change_date": "2026-12-25",
+   "urls": [
+    "https://pricingsaas.com/companies/krea/diffs/2026D359"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/krea__2026D359.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/krea-replaced-generic-plan-perks-with-named-ai-tools.txt"
+   ],
+   "title": "Krea adds Krea 3, Agent, Nodes and App Builder to plans, commercial license — Dec 25, 2026 · PricingSaaS Pulse",
+   "first_seen_run": "2026-12-25T07",
+   "status": "done",
+   "attempts": 0,
+   "waits": 0,
+   "company": "krea",
+   "decision": {
+    "kind": "new_feature",
+    "why": "Krea 3, Agent, Nodes and App Builder and an explicit commercial license were listed on plan cards; no price or limit changed.",
+    "detail": "line",
+    "record": null,
+    "promo": null
+   },
+   "outcome": "dropped (new_feature)",
+   "decided_run": "2026-12-25T07"
+  },
+  {
+   "report_id": "canva:2026-W53",
+   "ps_slug": "canva",
+   "week": "2026-W53",
+   "change_date": "2026-12-25",
+   "urls": [
+    "https://pricingsaas.com/companies/canva/diffs/2026D359"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/canva__2026D359.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/canva-renamed-enterprise-priority-support-to-premium-support.txt"
+   ],
+   "title": "Canva: Enterprise plan support changed from 'Priority support and dedicated success manager' to 'Premium support and… — Dec 25, 2026 · PricingSaaS Pulse",
+   "first_seen_run": "2026-12-25T07",
+   "status": "done",
+   "attempts": 0,
+   "waits": 0,
+   "company": "canva",
+   "decision": {
+    "kind": "support",
+    "why": "Enterprise support line reworded from 'Priority support and dedicated success manager' to 'Premium support and professional services'; support and services only, no price or limit.",
+    "detail": "card",
+    "record": null,
+    "promo": null
+   },
+   "outcome": "dropped (support)",
+   "decided_run": "2026-12-25T07"
+  },
+  {
+   "report_id": "printify:2026-W52",
+   "ps_slug": "printify",
+   "week": "2026-W52",
+   "change_date": null,
+   "urls": [
+    "https://pricingsaas.com/companies/printify/diffs/2026W52"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/printify__2026W52.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/manus-replaced-its-video-pass-bonus-with-extra-credits.txt"
+   ],
+   "title": "Printify swaps 25 daily AI mockups for 1,000 monthly AI Studio credits — Dec 21, 2026 · PricingSaaS Pulse",
+   "first_seen_run": "2026-12-25T07",
+   "status": "done",
+   "attempts": 0,
+   "waits": 0,
+   "company": "printify",
+   "decision": {
+    "kind": "duplicate",
+    "why": "Same swap of 25 daily AI mockups for 1,000 monthly AI Studio credits (Free 25 per month) is already recorded in printify-2026w52.",
+    "detail": "line",
+    "record": null,
+    "promo": null
+   },
+   "outcome": "dropped (duplicate)",
+   "decided_run": "2026-12-25T07"
   }
  ]
 }

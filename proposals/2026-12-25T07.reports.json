@@ -1,0 +1,131 @@
+{
+ "type": "reports",
+ "run": "2026-12-25T07",
+ "items": [
+  {
+   "report_id": "monday:2026-W53",
+   "company": "monday-com",
+   "new_company": null,
+   "kind": "duplicate",
+   "why": "The 10-seat totals of $100/$140/$220 and the per-seat AI credits (600/1,000/1,500) are the same change as the Dec 18 report (monday:2026-W52#2); the page flipped back to $90/$120/$190 on Dec 19 and returned to the Dec 18 numbers on Dec 25.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "manus:2026-W53",
+   "company": "manus",
+   "new_company": null,
+   "kind": "promo",
+   "why": "Manus replaced its limited-time Video Pass bonus on the Pro and Max cards with an Extra +1,000 / +10,000 credit badge; plan prices did not change.",
+   "detail": "line",
+   "record": null,
+   "promo": {
+    "kind": "changed",
+    "text": "Video Pass bonus (1 pass on Pro, 10 on Max) replaced by Extra +1,000 credits on Pro and Extra +10,000 on Max"
+   }
+  },
+  {
+   "report_id": "krea:2026-W53",
+   "company": "krea",
+   "new_company": null,
+   "kind": "new_feature",
+   "why": "Krea 3, Agent, Nodes and App Builder and an explicit commercial license were listed on plan cards; no price or limit changed.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "intercom:2026-W53#2",
+   "company": "intercom",
+   "new_company": null,
+   "kind": "duplicate",
+   "why": "The Early Stage discount flip between 93% ($65/mo) and 96% ($30/mo) is a live A/B test already recorded in intercom-2026w49 and intercom-2026w51; this is another snapshot of the same test.",
+   "detail": "card",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "fal:2026-W53",
+   "company": "fal",
+   "new_company": null,
+   "kind": "price_increase",
+   "why": "fal raised the Meshy 6 Multi Image To 3D price from $0.40 to $0.60 per generation; no existing record covers this model.",
+   "detail": "card",
+   "record": {
+    "group": "up",
+    "delta": "+50%",
+    "short": "fal raised the Meshy 6 Multi Image To 3D price from $0.40 to $0.60 per generation.",
+    "pattern": "Price increase",
+    "seg": "B2B",
+    "ai": true,
+    "planLevel": "add-on",
+    "reach": 1,
+    "plan": "Meshy 6 Multi Image To 3D",
+    "deltaSub": "per generation",
+    "headline": "fal raised the per-generation price of its Meshy 6 Multi Image To 3D model by 50%, from $0.40 to $0.60.",
+    "rows": [
+     [
+      "Meshy 6 Multi Image To 3D, per generation",
+      "$0.40",
+      "$0.60"
+     ]
+    ],
+    "who": "Anyone calling this model through fal’s pay-as-you-go API.",
+    "stated": null,
+    "statedUrl": null,
+    "read": "fal has repriced several third-party models upward this month, so this looks like it is passing on higher upstream costs or adjusting margin on a single model.",
+    "caveat": "Reported by PricingSaaS from page captures on Dec 24 and Dec 25; not confirmed on fal’s own page by us.",
+    "model": "Usage",
+    "modelBefore": "Usage",
+    "modelAfter": "Usage",
+    "appliesTo": "all",
+    "magnitude": {
+     "low": 50,
+     "high": 50,
+     "basis": "unit price"
+    }
+   },
+   "promo": null
+  },
+  {
+   "report_id": "canva:2026-W53",
+   "company": "canva",
+   "new_company": null,
+   "kind": "support",
+   "why": "Enterprise support line reworded from 'Priority support and dedicated success manager' to 'Premium support and professional services'; support and services only, no price or limit.",
+   "detail": "card",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "printify:2026-W52",
+   "company": "printify",
+   "new_company": null,
+   "kind": "duplicate",
+   "why": "Same swap of 25 daily AI mockups for 1,000 monthly AI Studio credits (Free 25 per month) is already recorded in printify-2026w52.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "monday:2026-W52#2",
+   "company": "monday-com",
+   "new_company": null,
+   "kind": "price_increase",
+   "why": "monday.com’s 10-seat annual totals rose from $90/$120/$190 to $100/$140/$220 a month as the discount was dropped, and AI credits moved from flat plan pools to per-seat amounts.",
+   "detail": "line",
+   "record": {
+    "group": "up",
+    "delta": "+11% to +17%",
+    "short": "monday.com’s 10-seat annual totals rose from $90 to $100 (Basic), $120 to $140 (Standard) and $190 to $220 (Pro) a month, and AI credits moved from flat pools of 1,000/2,000/3,000 to 600/1,000/1,500 per seat.",
+    "pattern": "Price increase",
+    "seg": "B2B",
+    "ai": true,
+    "planLevel": "all",
+    "reach": 3
+   },
+   "promo": null
+  }
+ ]
+}
