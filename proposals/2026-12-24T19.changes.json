@@ -1,0 +1,124 @@
+{
+ "type": "changes",
+ "run": "2026-12-24T19",
+ "items": [
+  {"diff_id": "dropbox-2026-12-24T19", "kind": "noise", "why": "The only change is a \"Help me choose\" link removed from the plan selector; no price, plan or limit changed.", "detail": null, "record": null, "promo": null},
+  {"diff_id": "moodle-2026-12-24T19", "kind": "noise", "why": "AUD list prices are unchanged; only the USD, EUR, GBP, CAD and INR renderings moved by about 1%, which looks like exchange-rate refresh.", "detail": null, "record": null, "promo": null},
+  {
+   "diff_id": "zoho-2026-12-24T19",
+   "kind": "plan_change",
+   "why": "The Ultimate edition card (bespoke, enhanced limits, consulting) is gone from the Zoho CRM pricing section, which was also reorganised with Free and Bigin blocks moved up.",
+   "detail": "card",
+   "record": {
+    "group": "pack",
+    "delta": "Ultimate removed",
+    "short": "The Ultimate edition of Zoho CRM is no longer shown as a plan on the CRM pricing page.",
+    "pattern": "Tier consolidation",
+    "seg": "B2B",
+    "ai": false,
+    "planLevel": "top",
+    "reach": 1,
+    "plan": "Zoho CRM Ultimate",
+    "deltaSub": "top CRM edition listing",
+    "headline": "Zoho CRM’s pricing page no longer lists the Ultimate edition, leaving Standard, Professional and Enterprise as the paid CRM editions shown.",
+    "rows": [
+     ["Zoho CRM Ultimate edition card", "Listed", "Removed"]
+    ],
+    "who": "Buyers looking at the top CRM edition; existing Ultimate customers are not addressed on the page.",
+    "stated": null,
+    "statedUrl": null,
+    "read": "Zoho may be steering large buyers to Enterprise or to sales-led deals instead of a self-serve top edition. The page was also restructured, so this could be a layout change.",
+    "caveat": "The FAQ on the same page still says Zoho CRM has an Ultimate edition, so the card may have moved or been hidden rather than discontinued. No prices appear in the captured text.",
+    "model": "Seat",
+    "modelBefore": "Seat",
+    "modelAfter": "Seat",
+    "appliesTo": "unknown",
+    "magnitude": null
+   },
+   "promo": null
+  },
+  {"diff_id": "shopify-2026-12-24T19", "kind": "noise", "why": "Only the \"accurate as of\" date in the Balance rewards footnote changed; the rates are unchanged and are not software pricing.", "detail": null, "record": null, "promo": null},
+  {
+   "diff_id": "bolt-2026-12-24T19",
+   "kind": "feature_move",
+   "why": "The pricing page was redesigned; the Pro plan list no longer includes \"Image editing with AI\", while the plan prices and allowances are unchanged.",
+   "detail": "line",
+   "record": {
+    "group": "up",
+    "delta": "Image editing cut",
+    "short": "Pro ($25) no longer lists AI image editing; plan prices and token allowances are unchanged.",
+    "pattern": "Unbundling",
+    "seg": "Both",
+    "ai": true,
+    "planLevel": "mid",
+    "reach": 2
+   },
+   "promo": null
+  },
+  {"diff_id": "mercury-2026-12-24T19", "kind": "non_software", "why": "Only the \"yields as of\" date in a Treasury yield disclosure changed; this is investment yield, not software pricing.", "detail": null, "record": null, "promo": null},
+  {
+   "diff_id": "heymarket-2026-12-24T19",
+   "kind": "metering",
+   "why": "A new AI Automations meter (AI Intent, AI Tone, AI Extract) charges 0.2 credits per incoming message checked, and the page also adds a long-SMS-as-MMS option and changes WhatsApp on Enterprise to \"Contact us\".",
+   "detail": "line",
+   "record": {
+    "group": "up",
+    "delta": "0.2 credits / check",
+    "short": "New AI Automations meter: AI Intent, AI Tone and AI Extract use 0.2 credits per incoming message checked.",
+    "pattern": "AI gets a meter",
+    "seg": "B2B",
+    "ai": true,
+    "planLevel": "all",
+    "reach": 2
+   },
+   "promo": null
+  },
+  {"diff_id": "airslate-2026-12-24T19", "kind": "noise", "why": "The two captured versions differ only in rating-number formatting and a cookie banner; no pricing text changed.", "detail": null, "record": null, "promo": null},
+  {
+   "diff_id": "clueso-2026-12-24T19",
+   "kind": "promo",
+   "why": "The Thanksgiving sale banner and sale prices were removed. The displayed yearly prices ($40 Solo, $120 Business) equal the 20% yearly discount on the old full prices, so list prices are unchanged. This is recorded as a promo ending.",
+   "detail": null,
+   "record": null,
+   "promo": {"kind": "ended", "text": "Thanksgiving Sale, up to 50% off annual plans, ended; Solo now $40/mo and Business $120/mo billed yearly (was $30 and $75 during the sale)"}
+  },
+  {"diff_id": "akiflow-2026-12-24T19", "kind": "wording", "why": "The 25% off banner kept the same code and discount; only its headline and subtext changed (\"Before you go\" → \"Happy holidays\").", "detail": null, "record": null, "promo": null},
+  {"diff_id": "247hrm-2026-12-24T19", "kind": "wording", "why": "The page title, a \"1500+\" → \"1,500+\" format change and the \"prices updated\" date changed; every plan price and the 15% annual discount are unchanged.", "detail": null, "record": null, "promo": null},
+  {"diff_id": "ollama-2026-12-24T19", "kind": "new_feature", "why": "A new model, nemotron-3.5-super, was added to the API price list; no existing price changed.", "detail": null, "record": null, "promo": null},
+  {"diff_id": "smoobu-2026-12-24T19", "kind": "noise", "why": "Only the USD and GBP renderings moved by cents; EUR prices are unchanged, so this is an exchange-rate refresh.", "detail": null, "record": null, "promo": null},
+  {
+   "diff_id": "pressable-2026-12-24T19",
+   "kind": "promo",
+   "why": "The existing YEAREND20 offer (20% off the first year of annual Signature 1-4 plans) now states an end date.",
+   "detail": null,
+   "record": null,
+   "promo": {"kind": "changed", "text": "20% off first year of annual Signature 1-4 plans with code YEAREND20, now ends Dec 31"}
+  },
+  {
+   "diff_id": "kualitee-2026-12-24T19",
+   "kind": "limit_change",
+   "why": "AI credit allowances are now stated as monthly (20 a month on free Growth, 100 a month on Hypergrowth) instead of a free-trial credit allowance, and the FAQ no longer says there are no AI usage limits. Plan prices are unchanged.",
+   "detail": "line",
+   "record": {
+    "group": "up",
+    "delta": "AI credits capped",
+    "short": "AI credits are now stated as 20 a month on free Growth and 100 a month on Hypergrowth, and the FAQ no longer promises no AI usage limits.",
+    "pattern": "Limits tighten",
+    "seg": "B2B",
+    "ai": true,
+    "planLevel": "all",
+    "reach": 2
+   },
+   "promo": null
+  },
+  {
+   "diff_id": "blacksmith-2026-12-24T19",
+   "kind": "promo",
+   "why": "The startup program changed from \"reach out for a discount\" to stated terms: 10,000 free GitHub Actions minutes a month plus 50% off for 12 months or until you save $10,000. Recorded as a promo change.",
+   "detail": null,
+   "record": null,
+   "promo": {"kind": "changed", "text": "Startup program: 10,000 free GitHub Actions minutes a month plus 50% off for 12 months or until you save $10,000 (companies under 100 employees, under $50M raised, under 5 years in business)"}
+  },
+  {"diff_id": "apyhub-2026-12-24T19", "kind": "noise", "why": "The comparison table and FAQ are missing from the capture and the plan cards show \"Loading…\", so this looks like a partial render. Prices and the headline allowances ($16 Pro, $42 Pro+) are unchanged.", "detail": null, "record": null, "promo": null}
+ ]
+}
