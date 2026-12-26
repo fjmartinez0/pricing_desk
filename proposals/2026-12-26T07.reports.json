@@ -1,0 +1,45 @@
+{
+ "type": "reports",
+ "run": "2026-12-26T07",
+ "items": [
+  {
+   "report_id": "pika:2026-W53",
+   "company": "pika",
+   "new_company": null,
+   "kind": "new_feature",
+   "why": "Pika added a showcase naming newly available models (Seedance 2.6, GPT Image 2.6, Grok Imagine 1.5) on all plans; no existing price or allowance changed.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "heygen:2026-W53#2",
+   "company": "heygen",
+   "new_company": null,
+   "kind": "price_increase",
+   "why": "Kling 4.5 Preview 1080p (10s clip) rose from 57 to 60 credits per clip, cutting Pro's yield from 17 to 16 clips; distinct from the Dec 23 Seedance/model-pricing record.",
+   "detail": "line",
+   "record": {
+    "group": "up",
+    "delta": "+5%",
+    "short": "HeyGen raised the Kling 4.5 Preview clip cost from 57 to 60 credits, so Pro’s monthly credits now cover 16 clips instead of 17.",
+    "pattern": "AI costs pass through",
+    "seg": "Both",
+    "ai": true,
+    "planLevel": "mid",
+    "reach": 2
+   },
+   "promo": null
+  },
+  {
+   "report_id": "bolt:2026-W53",
+   "company": "bolt",
+   "new_company": null,
+   "kind": "duplicate",
+   "why": "Our own capture already recorded Pro dropping AI image editing in 2026-W53 (bolt-2026w53); PricingSaaS also flags it as a likely A/B test.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  }
+ ]
+}

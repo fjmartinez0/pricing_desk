@@ -136895,7 +136895,7 @@
    ],
    "title": "Shopify raises annual Grow and Advanced plan prices by up to 20% — Dec 24, 2026 · PricingSaaS Pulse",
    "first_seen_run": "2026-12-24T07",
-   "status": "decided",
+   "status": "done",
    "attempts": 0,
    "waits": 4,
    "company": "shopify",
@@ -136944,7 +136944,7 @@
     },
     "promo": null
    },
-   "outcome": null,
+   "outcome": "added shopify-2026w53-2",
    "decided_run": "2026-12-24T07"
   },
   {
@@ -137061,7 +137061,7 @@
    "first_seen_run": "2026-12-25T07",
    "status": "decided",
    "attempts": 0,
-   "waits": 2,
+   "waits": 3,
    "company": "monday-com",
    "decision": {
     "kind": "price_increase",
@@ -137101,7 +137101,7 @@
    "first_seen_run": "2026-12-25T07",
    "status": "decided",
    "attempts": 0,
-   "waits": 2,
+   "waits": 3,
    "company": "manus",
    "decision": {
     "kind": "promo",
@@ -137298,6 +137298,105 @@
    },
    "outcome": "dropped (duplicate)",
    "decided_run": "2026-12-25T07"
+  },
+  {
+   "report_id": "heygen:2026-W53#2",
+   "ps_slug": "heygen",
+   "week": "2026-W53",
+   "change_date": "2026-12-26",
+   "urls": [
+    "https://pricingsaas.com/companies/heygen/diffs/2026D360"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/heygen__2026D360.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/heygen-raised-its-kling-video-credit-cost.txt"
+   ],
+   "title": "HeyGen hikes Kling 4.5 Preview to 60 credits a clip, trims Pro to 16 clips — Dec 26, 2026 · PricingSaaS Pulse",
+   "first_seen_run": "2026-12-26T07",
+   "status": "decided",
+   "attempts": 0,
+   "waits": 1,
+   "company": "heygen",
+   "decision": {
+    "kind": "price_increase",
+    "why": "Kling 4.5 Preview 1080p (10s clip) rose from 57 to 60 credits per clip, cutting Pro's yield from 17 to 16 clips; distinct from the Dec 23 Seedance/model-pricing record.",
+    "detail": "line",
+    "record": {
+     "group": "up",
+     "delta": "+5%",
+     "short": "HeyGen raised the Kling 4.5 Preview clip cost from 57 to 60 credits, so Pro’s monthly credits now cover 16 clips instead of 17.",
+     "pattern": "AI costs pass through",
+     "seg": "Both",
+     "ai": true,
+     "planLevel": "mid",
+     "reach": 2
+    },
+    "promo": null
+   },
+   "outcome": null,
+   "decided_run": "2026-12-26T07"
+  },
+  {
+   "report_id": "pika:2026-W53",
+   "ps_slug": "pika",
+   "week": "2026-W53",
+   "change_date": "2026-12-26",
+   "urls": [
+    "https://pricingsaas.com/companies/pika/diffs/2026D360"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/pika__2026D360.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/pika-added-new-models-to-every-plan.txt"
+   ],
+   "title": "Pika adds Seedance 2.6, GPT Image 2.6 and Grok Imagine 1.5 to all plans — Dec 26, 2026 · PricingSaaS Pulse",
+   "first_seen_run": "2026-12-26T07",
+   "status": "done",
+   "attempts": 0,
+   "waits": 0,
+   "company": "pika",
+   "decision": {
+    "kind": "new_feature",
+    "why": "Pika added a showcase naming newly available models (Seedance 2.6, GPT Image 2.6, Grok Imagine 1.5) on all plans; no existing price or allowance changed.",
+    "detail": "line",
+    "record": null,
+    "promo": null
+   },
+   "outcome": "dropped (new_feature)",
+   "decided_run": "2026-12-26T07"
+  },
+  {
+   "report_id": "bolt:2026-W53",
+   "ps_slug": "bolt",
+   "week": "2026-W53",
+   "change_date": "2026-12-26",
+   "urls": [
+    "https://pricingsaas.com/companies/bolt/diffs/2026D360"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/bolt__2026D360.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/bolt-tested-swapping-pro-s-ai-image-editing-for-model-access.txt"
+   ],
+   "title": "Bolt: Pro plan swaps AI image editing for broader AI model access — Dec 26, 2026 · PricingSaaS Pulse",
+   "first_seen_run": "2026-12-26T07",
+   "status": "done",
+   "attempts": 0,
+   "waits": 0,
+   "company": "bolt",
+   "decision": {
+    "kind": "duplicate",
+    "why": "Our own capture already recorded Pro dropping AI image editing in 2026-W53 (bolt-2026w53); PricingSaaS also flags it as a likely A/B test.",
+    "detail": "line",
+    "record": null,
+    "promo": null
+   },
+   "outcome": "dropped (duplicate)",
+   "decided_run": "2026-12-26T07"
   }
  ]
 }
