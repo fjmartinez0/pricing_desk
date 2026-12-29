@@ -1,0 +1,43 @@
+Skip to content
+Sign in
+⌘K
+Sign inGet started
+Back
+Pricing briefing
+P
+Pinecone
+PRICING METRIC
+Pinecone clarified how hybrid search counts read units
+By Rob Litterst, Co-founder, PricingSaaS
+Published Dec 29, 2026
+Pinecone clarified that merging two hybrid search rankings counts as two read units.
+See before and after
+Enlarge
+Pinecone’s pricing page · Change detected Dec 29, 2026
+What changed
+Pinecone clarified its hybrid search billing on its pricing page; Pulse detected the change on Dec 29, 2026. The page now says a hybrid search that filters by text match and ranks by vector counts once, while a search that merges two rankings counts twice — even when Pinecone is the one merging them in one request rather than the client doing it.
+Why it matters
+If your product runs retrieval-augmented generation or any hybrid (text plus vector) search on Pinecone, this billing clarification changes how you should estimate read-unit cost for merged queries. A hybrid query that merges two rankings — say a keyword-match pass and a semantic-similarity pass — now counts twice no matter which side does the merging; the page previously said a hybrid search sent as one request counted once. For a product leader sizing a RAG feature's unit economics, that means budgeting for the higher count by default rather than assuming how you batch the request can keep the cost down. Watch whether Pinecone extends the same merge-doubles-the-count logic to other combined-query patterns, such as multi-index fan-out, which would be the next place a doubled count could show up.
+In context
+Pulse's record shows Pinecone has made 22 real pricing changes since it began tracking the company on Jan 5, 2024, with this one landing 27 days after Pinecone tied the Enterprise 99.95% uptime SLA to an annual commitment on Dec 2, 2026 [[pinecone/2026D336]]. Billing-mechanic clarifications like this one fit a pattern: Pinecone itself added a new egress pricing dimension in July 2026 [[pinecone/2026W28]], and Pulse tracked 126 pricing-metric changes across 105 companies in the last 180 days — monday.com redefined how AI credits are billed per seat on Dec 25, 2026 [[monday/2026D359]], and Announcekit widened its MAU definition on Dec 28, 2026 [[announcekit/2026W53]]. The sharper read: no list price changed, but Pinecone now ties the read-unit count to what a hybrid query does rather than to how the request was sent, so teams that counted on batching a merge into one request to save read units should re-check their usage now that the count follows the query type instead.
+Common questions
+Does this change what we're already paying for hybrid search?
+Only for calls that already merge two rankings — check your usage logs for that merge step to find them, since a plain filter-and-rank call is unaffected.
+What should we check in our own Pinecone usage because of this?
+Look for any hybrid calls your code currently sends as separate steps instead of letting Pinecone merge them — those already count twice and are unaffected; the ones you were relying on Pinecone to combine in one request are the ones whose bill just changed.
+Is this part of a broader move by Pinecone to tighten billing definitions?
+It's not isolated — Pinecone separately introduced a dedicated egress pricing meter earlier this year, consistent with sharpening how usage gets billed rather than changing sticker prices.
+Sources
+Pulse: Pinecone pricing changes, Dec 29, 2026pricingsaas.com/companies/pinecone/diffs/2026D363
+Pinecone pricing pagepinecone.io/pricing
+Keep exploring
+All changes from PineconeAll pricing news
+f
+fal
+fal raised its video model prices
+S
+Synthesia
+Synthesia cut its Pro plan price for a New Year offer
+H
+Heygen
+Heygen swapped free Seedance access for per-model credit pricing

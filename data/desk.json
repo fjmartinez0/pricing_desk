@@ -1,9 +1,10 @@
 {
  "current_week": "2026-W52",
- "today": "2026-12-28",
+ "today": "2026-12-29",
  "edition_date": "2026-12-22",
  "period": "14–20 Dec",
  "week_order": [
+  "2027-W01",
   "2026-W53",
   "2026-W52",
   "2026-W51",
@@ -25,6 +26,12 @@
   "2026-W35"
  ],
  "weeks": [
+  {
+   "week": "2027-W01",
+   "label": "28 Dec–3 Jan",
+   "start": "2026-12-28",
+   "source_week": "Pricing Desk capture"
+  },
   {
    "week": "2026-W53",
    "label": "21–27 Dec",
@@ -70309,6 +70316,99 @@
    "reported": true,
    "detail": "line",
    "score": 37.5
+  },
+  {
+   "id": "lobbypms-2027w01",
+   "week": "2027-W01",
+   "rank": 1,
+   "co": "LobbyPMS",
+   "company": "lobbypms",
+   "tier": 3,
+   "group": "up",
+   "delta": "+7% to +45%",
+   "short": "LobbyPMS raised its monthly price in every room band: the 1 to 5 band went from $205.000 to $225.000 and from $40 to $55, and the 50 to 59 band from $465.000 to $499.000 and from $88 to $125.",
+   "pattern": "Price increase",
+   "seg": "B2B",
+   "ai": false,
+   "planLevel": "all",
+   "reach": 3,
+   "magnitude": null,
+   "seen": "2026-12-28",
+   "seenLabel": "28 Dec–3 Jan",
+   "when": "28 Dec",
+   "src": "Pricing Desk capture",
+   "url": "https://lobbypms.com/precios",
+   "evidence": {
+    "before": "data/snapshots/lobbypms/2026-11-16T19.txt",
+    "after": "data/snapshots/lobbypms/2026-12-29T07.txt",
+    "diff": "lobbypms-2026-12-29T07"
+   },
+   "detail": "line",
+   "score": 37.5
+  },
+  {
+   "id": "browserling-2027w01",
+   "week": "2027-W01",
+   "rank": 2,
+   "co": "Browserling",
+   "company": "browserling",
+   "tier": 3,
+   "group": "down",
+   "delta": "Co-browse: Pro → Basic",
+   "short": "Browserling’s Team plans now list co-browsing and session sharing in the Essential plan ($19 per user per month, billed annually) instead of only the Complete plan ($59).",
+   "pattern": "Bundling",
+   "seg": "B2B",
+   "ai": false,
+   "planLevel": "entry",
+   "reach": 2,
+   "magnitude": null,
+   "seen": "2026-12-28",
+   "seenLabel": "28 Dec–3 Jan",
+   "when": "28 Dec",
+   "src": "Pricing Desk capture",
+   "url": "https://www.browserling.com/web-testing/pricing",
+   "evidence": {
+    "before": "data/snapshots/browserling/2026-12-28T07.txt",
+    "after": "data/snapshots/browserling/2026-12-29T07.txt",
+    "diff": "browserling-2026-12-29T07"
+   },
+   "detail": "line",
+   "score": 25.0
+  },
+  {
+   "id": "pinecone-2027w01",
+   "week": "2027-W01",
+   "rank": 3,
+   "co": "Pinecone",
+   "company": "pinecone",
+   "tier": 3,
+   "group": "up",
+   "delta": "Merge counts ×2",
+   "short": "Pinecone’s pricing page now says a hybrid search that merges two rankings counts twice for read units, even when Pinecone does the merge in one request, while filter plus rank counts once.",
+   "pattern": "New billing units",
+   "seg": "B2B",
+   "ai": true,
+   "planLevel": "all",
+   "reach": 1,
+   "magnitude": null,
+   "seen": "2026-12-28",
+   "seenLabel": "28 Dec–3 Jan",
+   "when": "29 Dec",
+   "src": "PricingSaaS report",
+   "url": "https://pricingsaas.com/companies/pinecone/diffs/2026D363",
+   "evidence": {
+    "report": "pinecone:2027-W01",
+    "files": [
+     "data/pricingsaas/pages/diffs/pinecone__2026D363.txt",
+     "data/pricingsaas/pages/articles/pinecone-clarified-how-hybrid-search-counts-read-units.txt"
+    ],
+    "source": [
+     "https://pricingsaas.com/companies/pinecone/diffs/2026D363"
+    ]
+   },
+   "reported": true,
+   "detail": "line",
+   "score": 12.5
   }
  ],
  "categories": [
@@ -91822,6 +91922,15 @@
    "text": "40% off first month applied automatically: Pro $9.60, Pro+ $25.20, Team $51.60, Scale $162 (limited time)",
    "src": "PricingSaaS report",
    "reported": true
+  },
+  {
+   "id": "adcreative-ai-promo-2027w01",
+   "week": "2027-W01",
+   "company": "adcreative-ai",
+   "co": "AdCreative.ai",
+   "kind": "ended",
+   "text": "6 months free note removed from the yearly plans; Save $57, $372 and $1,497 labels remain",
+   "src": "Pricing Desk capture"
   }
  ],
  "news": [

@@ -1,0 +1,146 @@
+{
+ "type": "reports",
+ "run": "2026-12-29T07",
+ "items": [
+  {
+   "report_id": "pinecone:2027-W01",
+   "company": "pinecone",
+   "new_company": null,
+   "kind": "metering",
+   "why": "Pinecone’s page now spells out read-unit counting for hybrid search: filter-plus-rank counts once, merging two rankings counts twice even when Pinecone merges in one request; no list price changed.",
+   "detail": "line",
+   "record": {
+    "group": "up",
+    "delta": "Merge counts ×2",
+    "short": "Pinecone’s pricing page now says a hybrid search that merges two rankings counts twice for read units, even when Pinecone does the merge in one request, while filter plus rank counts once.",
+    "pattern": "New billing units",
+    "seg": "B2B",
+    "ai": true,
+    "planLevel": "all",
+    "reach": 1
+   },
+   "promo": null
+  },
+  {
+   "report_id": "intercom:2027-W01",
+   "company": "intercom",
+   "new_company": null,
+   "kind": "price_cut",
+   "why": "Early Stage startup discount shown as 96% (example Essential $30/mo) after 93% ($65/mo) the day before; PricingSaaS reports this is flipping like an A/B test.",
+   "detail": "card",
+   "record": {
+    "group": "down",
+    "delta": "93% → 96% off",
+    "short": "Intercom’s Early Stage startup discount reads 96% off instead of 93%, taking the example Essential price from $65/mo to $30/mo, but the page appears to be running a test.",
+    "pattern": "Price cut",
+    "seg": "B2B",
+    "ai": false,
+    "planLevel": "entry",
+    "reach": 1,
+    "plan": "Early Stage (startup program)",
+    "deltaSub": "startup discount, example price",
+    "headline": "Intercom’s pricing page showed a deeper Early Stage startup discount of 96% off, with the example price at $30/mo instead of $65/mo, in what looks like a live test.",
+    "rows": [
+     [
+      "Early Stage startup discount",
+      "93%",
+      "96%"
+     ],
+     [
+      "Example price with Early Stage",
+      "$65/mo",
+      "$30/mo"
+     ]
+    ],
+    "who": "Early-stage startups that qualify for Intercom’s startup program and see this arm of the page.",
+    "stated": null,
+    "statedUrl": null,
+    "read": "The rate has moved between 93% and 96% on consecutive days, and different page loads show different values, so this looks like a pricing experiment rather than a settled decision. Treat the 96% as one arm of a test until it holds for a few weeks.",
+    "caveat": "Likely A/B test: the page flipped back from 93% the day before and PricingSaaS reports an experiment flag and a split across page loads. Our existing record for 2026-W53 covers the 96% → 93% move.",
+    "model": "Hybrid",
+    "modelBefore": "Hybrid",
+    "modelAfter": "Hybrid",
+    "appliesTo": "new",
+    "magnitude": {
+     "low": -54,
+     "high": -54,
+     "basis": "list price"
+    }
+   },
+   "promo": null
+  },
+  {
+   "report_id": "coderabbit:2027-W01",
+   "company": "coderabbit",
+   "new_company": null,
+   "kind": "free_plan",
+   "why": "New Individual Developer offer: 50 free Carrot credits ($50) a month on a personal GitHub account.",
+   "detail": "line",
+   "record": {
+    "group": "down",
+    "delta": "$50 free / month",
+    "short": "CodeRabbit adds an Individual Developer offer: 50 free Carrot credits ($50) a month on a personal GitHub account, usable across Reviews, Verify, Deep Scan and CodeRabbit Agent.",
+    "pattern": "Free plans as funnels",
+    "seg": "B2B",
+    "ai": true,
+    "planLevel": "free",
+    "reach": 1
+   },
+   "promo": null
+  },
+  {
+   "report_id": "adyen:2026-W53",
+   "company": null,
+   "new_company": {
+    "name": "Adyen",
+    "category": "Finance & Accounting",
+    "segment": "B2B",
+    "pricing_urls": [
+     "https://www.adyen.com/pricing"
+    ],
+    "domains": [
+     "adyen.com"
+    ],
+    "source_url": "https://pricingsaas.com/companies/adyen/diffs/2026W53",
+    "why": "reported by PricingSaaS"
+   },
+   "kind": "new_feature",
+   "why": "A new payment method (US EBT) was added to the pricing table with its own fee; no existing price changed.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "activtrak:2026-W53",
+   "company": "activtrak",
+   "new_company": null,
+   "kind": "price_hidden",
+   "why": "Public per-worker prices for three plans replaced with custom quotes.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "4degrees:2026-W53",
+   "company": null,
+   "new_company": {
+    "name": "4Degrees",
+    "category": "Sales & Customer Relationship Management (CRM)",
+    "segment": "B2B",
+    "pricing_urls": [
+     "https://www.4degrees.ai/pricing"
+    ],
+    "domains": [
+     "4degrees.ai"
+    ],
+    "source_url": "https://pricingsaas.com/companies/4degrees/diffs/2026W53",
+    "why": "reported by PricingSaaS"
+   },
+   "kind": "price_reveal",
+   "why": "Quote-only pricing replaced by a public Standard plan price for the first time, plus a custom Enterprise plan.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  }
+ ]
+}
