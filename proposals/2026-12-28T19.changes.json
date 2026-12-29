@@ -1,0 +1,24 @@
+{"type": "changes", "run": "2026-12-28T19", "items": [
+{"diff_id": "gitbook-2026-12-28T19", "kind": "wording", "why": "Two feature bullets on the Premium plan were reworded and split into heading and description; no number, label or plan placement changed.", "detail": "line", "record": null, "promo": null},
+{"diff_id": "intercom-2026-12-28T19", "kind": "price_increase", "why": "Early Stage startup discount shrank from 96% to 93% off (example Essential price with the program $30/mo → $65/mo) and the CTA changed from Apply now to Claim startup offer.", "detail": "card", "record": {
+ "group": "up", "delta": "96% → 93% off", "short": "Intercom’s Early Stage startup discount falls from 96% to 93% off, and the example Essential price with it goes from $30/mo to $65/mo.", "pattern": "Price increase", "seg": "B2B", "ai": false, "planLevel": "all", "reach": 1,
+ "plan": "Early Stage startup program", "deltaSub": "startup discount off list price",
+ "headline": "Intercom’s pricing page now says startups save 93% with Early Stage, where it said 96% before, and the example startup price for Essential rises from $30/mo to $65/mo.",
+ "rows": [["Startup discount (Essential and Advanced)", "96%", "93%"], ["Expert startup discount", "96% off", "93% off"], ["Example Essential price with Early Stage", "$30/mo", "$65/mo"]],
+ "who": "Startups under $10M raised with 15 employees or fewer applying to Early Stage; list prices for other customers are unchanged.",
+ "stated": null, "statedUrl": null,
+ "read": "Cutting the startup discount makes the entry price for qualifying startups noticeably higher while list prices stay put. This is our inference from the page text, and Intercom gives no reason.",
+ "caveat": "The page was flagged unstable: the two captures in this run differ only in call-to-action wording (Apply now vs Claim startup offer), and both show the 93% figure. Treat as a page change seen in this run, not yet confirmed as permanent. The $65/mo figure appears in one capture’s full text.",
+ "model": "Seat", "modelBefore": "Seat", "modelAfter": "Seat", "appliesTo": "new", "magnitude": {"low": 0, "high": 0, "basis": "list price"}}, "promo": null},
+{"diff_id": "fireflies-ai-2026-12-28T19", "kind": "limit_change", "why": "Beyond many added feature descriptions, the page now states new Free API users get 14 days at Pro limits and that payment by invoice is for invoices above $10,000.", "detail": "line", "record": {
+ "group": "pack", "delta": "14 days Pro API", "short": "Fireflies now states new Free API users get 14 days at Pro limits, and that payment by invoice applies to invoices above $10,000.", "pattern": "Limits tighten", "seg": "B2B", "ai": false, "planLevel": "all", "reach": 1,
+ "caveat": "Most of the diff is explanatory copy added under existing features, and the listed API rates did not change. The 14-day Pro-limit window and the $10,000 invoice threshold may be existing policy now written down, so this could be a wording change."}, "promo": null},
+{"diff_id": "chameleon-2026-12-28T19", "kind": "feature_move", "why": "Interactive Demos on Pro went from Basic to not included, while Growth and Enterprise went from Full AI+ access to a plain check; In-app Experiences was also renamed Experiences and Research with forms added.", "detail": "line", "record": {
+ "group": "up", "delta": "Pro loses demos", "short": "Interactive Demos on Pro goes from Basic to not included, leaving it to Growth and Enterprise.", "pattern": "Unbundling", "seg": "B2B", "ai": true, "planLevel": "entry", "reach": 2}, "promo": null},
+{"diff_id": "puzzle-2026-12-28T19", "kind": "wording", "why": "Bullet changed from Named bookkeeper to An accountant owns your monthly close; no price, limit or plan change.", "detail": "line", "record": null, "promo": null},
+{"diff_id": "boostsite-2026-12-28T19", "kind": "noise", "why": "The page went from a suspended-account notice to a hosting provider’s default parked page; no pricing content in either version.", "detail": "line", "record": null, "promo": null},
+{"diff_id": "novu-2026-12-28T19", "kind": "noise", "why": "Only the GitHub star counter changed (40.5k → 40.6k).", "detail": "line", "record": null, "promo": null},
+{"diff_id": "notta-2026-12-28T19", "kind": "noise", "why": "Only the top banner changed, from a service-restored notice to a scheduled maintenance notice; no pricing change.", "detail": "line", "record": null, "promo": null},
+{"diff_id": "picktime-2026-12-28T19", "kind": "noise", "why": "Only the chat widget text (Questions? Chat with us / We are away) disappeared; no pricing content changed.", "detail": "line", "record": null, "promo": null},
+{"diff_id": "solvimon-2026-12-28T19", "kind": "wording", "why": "Footer call-to-action reworded to Your first $1M is free, then 0.5%; the same $1M free then 0.5% of volume was already in the plan description, so no pricing change.", "detail": "line", "record": null, "promo": null}
+]}
