@@ -1,0 +1,45 @@
+{"type": "changes", "run": "2026-12-30T07", "items": [
+{"diff_id": "moodle-2026-12-30T07", "kind": "noise", "why": "Only converted-currency renderings shifted slightly (INR, Medium plan USD/CAD); AUD list prices unchanged.", "detail": "line", "record": null, "promo": null},
+{"diff_id": "vapi-2026-12-30T07", "kind": "price_increase", "why": "The “Provider costs with no markup” and “Models pass-through at cost” claims were replaced by “published rates” wording on all plans; no number changed.", "detail": "card", "record": {
+  "group": "up", "delta": "No-markup claim dropped", "short": "Vapi replaced “Models pass-through at cost” with “Plus model and voice usage at published rates” on every plan.", "pattern": "AI costs pass through", "seg": "B2B", "ai": true, "planLevel": "all", "reach": 3,
+  "plan": "All plans", "deltaSub": "model and voice cost basis",
+  "headline": "Vapi no longer says model costs are passed through at cost with no markup; the pricing page now says model and voice usage is billed at published rates.",
+  "rows": [["Model cost, Free and Pro plans", "Models pass-through at cost", "Plus model and voice usage at published rates"], ["Model cost, Enterprise", "Models pass-through at cost", "Plus model and voice usage at published rates"], ["Models line in feature list", "Provider costs with no markup", "Any supported provider, billed at published per-minute rates"]],
+  "who": "Everyone paying for model and voice usage on any plan; unclear whether current rates changed.",
+  "stated": null, "statedUrl": null,
+  "read": "Dropping the explicit “no markup / at cost” promise leaves room for Vapi to charge above provider cost. The page shows no new numbers, so this is a change of commitment rather than a confirmed price rise.",
+  "caveat": "No numeric change found on the page; classified as a price increase only because the at-cost guarantee was removed. The published rates may equal provider rates.",
+  "model": "Usage", "modelBefore": "Usage", "modelAfter": "Usage", "appliesTo": "unknown", "magnitude": null}, "promo": null},
+{"diff_id": "warp-2026-12-30T07", "kind": "limit_change", "why": "A new “Concurrent compute limits” row in the plan comparison lists caps of 24, 160 and 800 vCPUs by plan; CTA buttons were relabelled “Build A Factory”.", "detail": "card", "record": {
+  "group": "pack", "delta": "Compute caps listed", "short": "Warp now lists concurrent Warp-hosted compute caps: 24 vCPUs, 64 GB RAM on Start, 160 vCPUs, 400 GB RAM on Scale, 800 vCPUs, 1,600 GB RAM on Enterprise.", "pattern": "Limits tighten", "seg": "Both", "ai": true, "planLevel": "all", "reach": 3,
+  "plan": "Start, Scale, Enterprise", "deltaSub": "concurrent hosted compute per workspace",
+  "headline": "Warp’s plan comparison now shows a cap on the Warp-hosted vCPUs and RAM a workspace can use at the same time, rising by plan.",
+  "rows": [["Concurrent compute, Start", "Not offered", "24 vCPUs, 64 GB RAM"], ["Concurrent compute, Scale", "Not offered", "160 vCPUs, 400 GB RAM"], ["Concurrent compute, Enterprise", "Not offered", "800 vCPUs, 1,600 GB RAM"]],
+  "who": "Workspaces on Start, Scale and Enterprise running Warp-hosted cloud sandboxes.",
+  "stated": null, "statedUrl": null,
+  "read": "Publishing hard concurrency ceilings makes compute a limit that separates plans and pushes heavy users toward Scale or Enterprise.",
+  "caveat": "These caps may have existed before and only been disclosed now; the earlier page did not show them.",
+  "model": "Hybrid", "modelBefore": "Hybrid", "modelAfter": "Hybrid", "appliesTo": "unknown", "magnitude": null}, "promo": null},
+{"diff_id": "shopify-2026-12-30T07", "kind": "non_software", "why": "Only the as-of date of the Balance earnings-rate footnote changed; rates (3.79% / 2.76%) are unchanged and not a software price.", "detail": "line", "record": null, "promo": null},
+{"diff_id": "leadmagic-2026-12-30T07", "kind": "limit_change", "why": "Top-up minimum purchases cut on the three discounted tiers (e.g. 20,000 → 10,000 credits); per-credit rates unchanged; cookie text moved.", "detail": "line", "record": {
+  "group": "down", "delta": "Top-up minimums −50–80%", "short": "Top-up minimum purchase fell: $0.022 tier 20,000 → 10,000 credits ($440 → $220), $0.018 tier 50,000 → 10,000 ($900 → $180), $0.016 tier 100,000 → 20,000 ($1,600 → $320).", "pattern": "Minimums", "seg": "B2B", "ai": false, "planLevel": "all", "reach": 2}, "promo": null},
+{"diff_id": "kinsta-2026-12-30T07", "kind": "noise", "why": "Rotating customer testimonials only.", "detail": "line", "record": null, "promo": null},
+{"diff_id": "iadvize-2026-12-30T07", "kind": "noise", "why": "Promotional study banner removed; no pricing content changed.", "detail": "line", "record": null, "promo": null},
+{"diff_id": "redocly-2026-12-30T07", "kind": "new_feature", "why": "New comparison row “API calls through the MCP server” (Add-on* on one plan) is a new capability; the rest is line-break layout only and no price changed.", "detail": "line", "record": null, "promo": null},
+{"diff_id": "quriobot-2026-12-30T07", "kind": "noise", "why": "Every price moved by exactly $1 (91→90, 153→152, 532→531), consistent with currency-conversion rendering, not a repricing.", "detail": "line", "record": null, "promo": null},
+{"diff_id": "airwallex-2026-12-30T07", "kind": "non_software", "why": "Only the daily Yield interest rates (e.g. 3.74% → 3.75%) and their as-of date changed.", "detail": "line", "record": null, "promo": null},
+{"diff_id": "247hrm-2026-12-30T07", "kind": "wording", "why": "Headline reworded and “Prices updated” date changed; all prices unchanged.", "detail": "line", "record": null, "promo": null},
+{"diff_id": "elementor-2026-12-30T07", "kind": "wording", "why": "Empty price placeholders now render ($5/Mo etc., a rendering fix), hidden 4-year SKU codes dropped, and FAQ copy renamed products (Site Mailer, Image Optimizer, etc.); no price or allowance changed.", "detail": "line", "record": null, "promo": null},
+{"diff_id": "ollama-2026-12-30T07", "kind": "noise", "why": "GitHub star counter only.", "detail": "line", "record": null, "promo": null},
+{"diff_id": "jfrog-2026-12-30T07", "kind": "wording", "why": "A “Buy Now” button became “Contact Us” on two entries; displayed prices ($50 / Month) unchanged.", "detail": "line", "record": null, "promo": null},
+{"diff_id": "checkly-2026-12-30T07", "kind": "support", "why": "Enterprise “Security review” row reworded to say Checkly completes vendor security questionnaires; a service, not a price or allowance.", "detail": "line", "record": null, "promo": null},
+{"diff_id": "blues-2026-12-30T07", "kind": "noise", "why": "Site navigation menu text now captured; no pricing content changed.", "detail": "line", "record": null, "promo": null},
+{"diff_id": "assemblyai-2026-12-30T07", "kind": "price_increase", "why": "In the model price list GLM-5.3 rose from $0.95 / $3.40 to $1.40 / $4.40 per 1M tokens, while Sonnet 5 fell from $3.00 / $15.00 to $2.00 / $10.00; Mercury models were removed and others added.", "detail": "line", "record": {
+  "group": "pack", "delta": "GLM-5.3 +47%", "short": "Model list repriced: GLM-5.3 $0.95 / $3.40 → $1.40 / $4.40 per 1M in/out, Sonnet 5 $3.00 / $15.00 → $2.00 / $10.00; Mercury models removed.", "pattern": "Price increase", "seg": "B2B", "ai": true, "planLevel": "all", "reach": 2}, "promo": null},
+{"diff_id": "browserling-2026-12-30T07", "kind": "wording", "why": "Team plans renamed (Basic → Team Basic etc.) and feature bullets reordered or renamed (“Unified billing” → “Centralized billing”); prices unchanged.", "detail": "line", "record": null, "promo": null},
+{"diff_id": "adeptia-2026-12-30T07", "kind": "price_hidden", "why": "The whole enterprise pricing section ($125K, $250K, Workload prices, pilot) disappeared from the page.", "detail": "line", "record": null, "promo": null},
+{"diff_id": "blaze-2026-12-30T07", "kind": "feature_move", "why": "Pinterest removed from the list of platforms Blaze Creator publishes to, and the “20 platforms” claim was replaced with generic wording.", "detail": "line", "record": {
+  "group": "up", "delta": "Pinterest removed", "short": "Blaze Creator’s “posts written and published on 20 platforms” became “on the accounts you connect”, and Pinterest left the supported list.", "pattern": "Limits tighten", "seg": "B2B", "ai": false, "planLevel": "entry", "reach": 2}, "promo": null},
+{"diff_id": "vidiq-2026-12-30T07", "kind": "wording", "why": "FAQ example now also states Max AI Coach messages cost 50 credits; the page already said Max uses more credits, and no plan allowance changed.", "detail": "line", "record": null, "promo": null},
+{"diff_id": "builderprime-2026-12-30T07", "kind": "wording", "why": "Bolt Insights add-on now displays “$25 to $50/core user/mo”; the sliding scale ($50 at 3 users down to $25 at 12+) is explained in the FAQ and not shown as new. Testimonial also rotated.", "detail": "line", "record": null, "promo": null}
+]}

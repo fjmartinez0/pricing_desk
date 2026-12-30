@@ -58822,7 +58822,8 @@
    "found_via": [],
    "articles": [
     "https://pricingsaas.com/news/article/mindsdb-added-new-models-to-its-pro-plan-price-table",
-    "https://pricingsaas.com/news/article/pika-added-new-models-to-every-plan"
+    "https://pricingsaas.com/news/article/pika-added-new-models-to-every-plan",
+    "https://pricingsaas.com/news/article/mindsdb-added-new-models-to-its-api-rate-card"
    ],
    "fetched_at": "2026-12-23T07:55:23-05:00",
    "file": "data/pricingsaas/pages/diffs/mindsdb__2026D357.txt",
@@ -62376,6 +62377,63 @@
    "file": "data/pricingsaas/pages/diffs/pinecone__2026D363.txt",
    "title": "Pinecone hybrid search billing: filter plus rank counts once, merges twice — Dec 29, 2026 · PricingSaaS Pulse",
    "report_id": "pinecone:2027-W01"
+  },
+  "https://pricingsaas.com/news/article/warp-disclosed-factories-compute-limits-by-plan": {
+   "type": "article",
+   "status": "fetched",
+   "first_seen": "2026-12-30T07",
+   "found_via": [
+    "news"
+   ],
+   "fetched_at": "2026-12-30T07:54:17-05:00",
+   "file": "data/pricingsaas/pages/articles/warp-disclosed-factories-compute-limits-by-plan.txt",
+   "title": "Warp disclosed Factories compute limits by plan",
+   "published": "2026-12-30T07:05:34.740037+00:00",
+   "diffs": [
+    "https://pricingsaas.com/companies/warp/diffs/2026D364"
+   ]
+  },
+  "https://pricingsaas.com/news/article/mindsdb-added-new-models-to-its-api-rate-card": {
+   "type": "article",
+   "status": "fetched",
+   "first_seen": "2026-12-30T07",
+   "found_via": [
+    "news"
+   ],
+   "fetched_at": "2026-12-30T07:54:17-05:00",
+   "file": "data/pricingsaas/pages/articles/mindsdb-added-new-models-to-its-api-rate-card.txt",
+   "title": "MindsDB added new models to its API rate card",
+   "published": "2026-12-30T06:59:12.824973+00:00",
+   "diffs": [
+    "https://pricingsaas.com/companies/mindsdb/diffs/2026D364",
+    "https://pricingsaas.com/companies/mindsdb/diffs/2026D357"
+   ]
+  },
+  "https://pricingsaas.com/companies/warp/diffs/2026D364": {
+   "type": "diff",
+   "status": "fetched",
+   "first_seen": "2026-12-30T07",
+   "found_via": [],
+   "articles": [
+    "https://pricingsaas.com/news/article/warp-disclosed-factories-compute-limits-by-plan"
+   ],
+   "fetched_at": "2026-12-30T07:54:17-05:00",
+   "file": "data/pricingsaas/pages/diffs/warp__2026D364.txt",
+   "title": "Warp reveals Factories compute caps, from 24 vCPUs up to 800 on Enterprise — Dec 30, 2026 · PricingSaaS Pulse",
+   "report_id": "warp:2027-W01"
+  },
+  "https://pricingsaas.com/companies/mindsdb/diffs/2026D364": {
+   "type": "diff",
+   "status": "fetched",
+   "first_seen": "2026-12-30T07",
+   "found_via": [],
+   "articles": [
+    "https://pricingsaas.com/news/article/mindsdb-added-new-models-to-its-api-rate-card"
+   ],
+   "fetched_at": "2026-12-30T07:54:17-05:00",
+   "file": "data/pricingsaas/pages/diffs/mindsdb__2026D364.txt",
+   "title": "MindsDB adds Claude Sonnet 5.6 and Jev 1.16.0 to its model rate card — Dec 30, 2026 · PricingSaaS Pulse",
+   "report_id": "mindsdb:2027-W01"
   }
  }
 }
