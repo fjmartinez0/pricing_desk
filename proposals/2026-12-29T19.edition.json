@@ -1,0 +1,317 @@
+{
+ "type": "edition",
+ "run": "2026-12-29T19",
+ "week": "2026-W53",
+ "news": [
+  {
+   "id": "shopify-reinstates-grow-advanced",
+   "lead": true,
+   "src": "PricingSaaS Pulse",
+   "by": "Rob Litterst",
+   "date": "24 Dec",
+   "topic": "Price testing",
+   "rel": true,
+   "title": "Shopify raised its Grow and Advanced plan prices",
+   "url": "https://pricingsaas.com/news/article/shopify-raised-its-grow-and-advanced-plan-prices",
+   "gist": "Shopify put its annual Grow and Advanced prices back up two days after rolling them back, and PricingSaaS now reads the swings as real changes to the live page rather than a short A/B test, so the current level should be treated as provisional.",
+   "points": [
+    "Basic stayed at its existing price throughout",
+    "The same pair first rose on 10 Dec and fell back on 22 Dec, after an October swing Pulse later tied to a finished A/B test",
+    "Anyone quoting Shopify’s prices, in a deck for example, is told to check the live page rather than rely on one saved snapshot",
+    "The open question is whether Shopify holds the reinstated level or rolls it back again"
+   ],
+   "nums": [
+    ["$89", "annual-billing Grow price per month, restored from $79"],
+    ["$359", "annual-billing Advanced price per month, restored from $299"],
+    ["37 days", "Shopify’s average gap between pricing changes since tracking began in Jan 2024"],
+    ["94", "price increases Pulse tracked across 83 companies in 180 days"]
+   ],
+   "why": "Merchants choosing annual billing on Grow or Advanced should confirm the price at checkout and keep a record of it, since the page has moved both ways three times this month."
+  },
+  {
+   "id": "monday-seat-credits",
+   "lead": false,
+   "src": "PricingSaaS Pulse",
+   "by": "Rob Litterst",
+   "date": "25 Dec",
+   "topic": "AI credits",
+   "rel": true,
+   "title": "Monday.com tied AI credit allotments to seat count",
+   "url": "https://pricingsaas.com/news/article/monday-com-tied-ai-credit-allotments-to-seat-count",
+   "gist": "monday.com replaced the pooled AI credits on each plan with per-seat allotments, which PricingSaaS says rewards larger teams and leaves very small ones with fewer credits, while the listed Pro total keeps flipping between offers.",
+   "points": [
+    "Pro keeps a shared credit pool on top of its per-seat allotment; Basic and Standard are per seat only",
+    "Basic and Standard each gained one tool in the same update",
+    "The 10-seat Pro total swung between two discount labels several times between 17 and 25 Dec",
+    "Vendors are warned not to copy seat-based credits unless headcount is what actually drives their usage"
+   ],
+   "nums": [
+    ["600", "AI credits per seat a month on Basic, which had 1,000 pooled across the plan"],
+    ["1,500", "AI credits per seat on Pro, plus a shared 2,000-credit pool, against 3,000 pooled before"],
+    ["$220", "monthly 10-seat Pro total on annual billing, which has swung back and forth with $190"],
+    ["751", "credit or usage-billing changes Pulse tracked across 406 companies in 180 days"]
+   ],
+   "why": "Single-seat accounts on Basic or Standard now get fewer AI credits than the old pool gave, so multiply your seats by the new per-seat figure before renewing."
+  },
+  {
+   "id": "heygen-kling-credit-cost",
+   "lead": false,
+   "src": "PricingSaaS Pulse",
+   "by": "Rob Litterst",
+   "date": "26 Dec",
+   "topic": "AI credits",
+   "rel": true,
+   "title": "Heygen raised its Kling video credit cost",
+   "url": "https://pricingsaas.com/news/article/heygen-raised-its-kling-video-credit-cost",
+   "gist": "HeyGen raised the credit cost of one video model without touching any plan price, which PricingSaaS calls a softer route to more revenue than a list-price rise, made possible by the per-model credit table HeyGen added days earlier.",
+   "points": [
+    "The per-model table arrived on 23 Dec, when Pro also lost its free Seedance 2.5 access",
+    "Creator’s clip count from this model did not change",
+    "Vendors are advised to publish per-model credit lines so one model can be repriced without a plan-wide change",
+    "Buyers comparing video tools are told to recheck the credit table before deciding, since other models may follow"
+   ],
+   "nums": [
+    ["60", "credits per Kling 4.5 Preview clip, up from 57"],
+    ["16", "clips Pro’s 1,000 monthly credits now buy from this model, down from 17"],
+    ["5", "HeyGen pricing changes Pulse logged in the last 90 days"],
+    ["12.9%", "share of Pulse’s 5,820 tracked changes in 180 days involving credits and usage billing"]
+   ],
+   "why": "HeyGen Pro users making Kling clips now get one clip fewer a month, so compare video tools on credits per clip, not on plan price."
+  },
+  {
+   "id": "intercom-early-stage-test",
+   "lead": false,
+   "src": "PricingSaaS Pulse",
+   "by": "Rob Litterst",
+   "date": "29 Dec",
+   "topic": "Price testing",
+   "rel": true,
+   "title": "Intercom ran a pricing test on its early-stage startup discount",
+   "url": "https://pricingsaas.com/news/article/intercom-ran-a-pricing-test-on-its-early-stage-startup-discount",
+   "gist": "Intercom’s Early Stage startup discount flipped between two rates on consecutive days, and PricingSaaS reads it as a live A/B test in which the rate a visitor sees depends on which arm loads, so neither should be cited yet.",
+   "points": [
+    "Fresh page loads on 29 Dec split evenly between the two example prices",
+    "Other swings in the discount line were logged on 20, 23, 24 and 25 Dec",
+    "Changing a discount is common, the author notes, but flipping it back and forth is not",
+    "Suggested check: note the rate and date you see, then look again in a couple of weeks"
+   ],
+   "nums": [
+    ["96%", "discount shown on 29 Dec, with a $30/mo example price"],
+    ["93%", "the other rate, shown with a $65/mo example price"],
+    ["33", "real pricing changes Pulse has logged at Intercom since Nov 2023"],
+    ["343", "discount changes across 183 companies Pulse tracked in 180 days"]
+   ],
+   "why": "Startups applying to Early Stage should get the discount confirmed in writing, since the same page is currently showing two different prices."
+  },
+  {
+   "id": "mistral-max-plan",
+   "lead": false,
+   "src": "PricingSaaS Pulse",
+   "by": "Rob Litterst",
+   "date": "23 Dec",
+   "topic": "Packaging",
+   "rel": true,
+   "title": "Mistral launched a new Max plan",
+   "url": "https://pricingsaas.com/news/article/mistral-launched-a-new-max-plan",
+   "gist": "Mistral added a self-serve Max plan with a public price and took Enterprise off its comparison page, which PricingSaaS calls a packaging reset that moves enterprise-level capacity into a tier anyone can buy.",
+   "points": [
+    "The missing column shows only that Enterprise is no longer listed publicly, not that larger contracts have ended",
+    "Mistral tends to bundle several moves into infrequent updates, so the author expects no faster pace of change",
+    "Earlier in December Mistral cut Pro and Team project folders and removed a discount",
+    "Buyers are told to check whether they actually hit Pro’s limits before paying for Max"
+   ],
+   "nums": [
+    ["$74.99", "monthly price of the new Max plan"],
+    ["5x", "Max’s usage allowance compared with Pro"],
+    ["5", "Mistral pricing changes Pulse tracked in the last 90 days"],
+    ["703", "companies behind the feature-addition changes Pulse tracked in 180 days"]
+   ],
+   "why": "Le Chat teams that keep running out on Pro now have a listed step up, but should compare their monthly usage with Max’s ceiling before upgrading."
+  },
+  {
+   "id": "bolt-image-editing-test",
+   "lead": false,
+   "src": "PricingSaaS Pulse",
+   "by": "Rob Litterst",
+   "date": "28 Dec",
+   "topic": "Price testing",
+   "rel": true,
+   "title": "Bolt tested putting AI image editing back on its Pro plan",
+   "url": "https://pricingsaas.com/news/article/bolt-added-ai-image-editing-back-to-its-pro-plan",
+   "gist": "Bolt’s Pro plan listed AI image editing again two days after dropping it, and PricingSaaS reads the flip as one arm of a live experiment run through a feature-flag tool, not a settled packaging choice.",
+   "points": [
+    "Bolt made the same swap in October and reversed it in November",
+    "The feature-flag script appeared on every fresh load the author checked",
+    "Product leaders are told not to copy the move until it holds across several days",
+    "The author treats it as a hint of where Bolt’s packaging may go, not a feature rivals need to match yet"
+   ],
+   "nums": [
+    ["9", "of 12 fresh loads on 28 Dec that showed newest-model access in place of image editing"],
+    ["3", "fresh loads that showed image editing with AI on Pro"],
+    ["15", "real pricing-page changes Pulse has logged at Bolt since Jun 2026"],
+    ["12", "of those changes made in the last 90 days"]
+   ],
+   "why": "If image editing decides your Bolt plan, check the Pro card from more than one session before paying, since visitors are seeing different feature lists."
+  },
+  {
+   "id": "coderabbit-free-individual-credits",
+   "lead": false,
+   "src": "PricingSaaS Pulse",
+   "by": "Rob Litterst",
+   "date": "29 Dec",
+   "topic": "AI credits",
+   "rel": true,
+   "title": "CodeRabbit launched free monthly credits for individual developers",
+   "url": "https://pricingsaas.com/news/article/coderabbit-launched-free-monthly-credits-for-individual-developers",
+   "gist": "CodeRabbit now gives individual developers a free monthly credit allowance, which PricingSaaS reads as an acquisition play built on its new credit billing, aimed at solo users who later sway which review tool their team adopts.",
+   "points": [
+    "Only personal GitHub accounts qualify; company organizations do not",
+    "It follows the 8 Dec switch from seats to credits and a 21 Dec cap on per-review charges",
+    "The claim that the allowance covers a handful of reviews is the author’s estimate, not CodeRabbit data",
+    "The author suggests watching whether CodeRabbit widens or tightens the offer"
+   ],
+   "nums": [
+    ["50", "free Carrot credits a month for individuals, worth $50"],
+    ["$1", "price of one Carrot credit since seat pricing ended"],
+    ["10", "CodeRabbit pricing changes Pulse counted in 90 days"],
+    ["797", "pricing changes Pulse tracked across 423 companies in 180 days"]
+   ],
+   "why": "Solo developers can try CodeRabbit reviews free on a personal account, but team accounts still pay per credit, so estimate review volume before rolling it out."
+  }
+ ],
+ "patterns": [
+  {
+   "t": "AI use gets its own price tag",
+   "p": "AI features that came with the plan picked up a meter, a per-clip charge or a hard cap this week, while list prices stayed put. Buyers should price AI by expected usage, because the plan fee no longer says how much of it you get.",
+   "points": [
+    {"id": "linear-2026w53", "text": "moved Code intelligence on Business from included to usage-based"},
+    {"id": "heymarket-2026w53", "text": "started charging 0.2 credits per incoming message checked by AI Intent, AI Tone and AI Extract"},
+    {"id": "heygen-2026w53", "text": "dropped free Seedance 2.5 access on Pro and began charging credits per clip in a new Model pricing section"},
+    {"id": "heygen-2026w53-2", "text": "raised the Kling 4.5 Preview clip cost from 57 to 60 credits, so Pro’s credits cover 16 clips instead of 17"},
+    {"id": "kualitee-2026w53", "text": "capped AI credits at 20 a month on free Growth and 100 on Hypergrowth, dropping its promise of no AI usage limits"},
+    {"id": "twenty-2026w53", "text": "cut organization AI tasks from 500 to 200 per week per member and removed its 5x AI usage bullet"},
+    {"id": "vercel-2026w53-2", "text": "added a 5-hour usage limit to the $5 Token Pass"},
+    {"id": "crossbeam-2026w53", "text": "removed its add-on AI credit packs for Supernode and Enterprise"}
+   ]
+  },
+  {
+   "t": "Prices that won’t sit still",
+   "p": "Several prices this week moved and then moved back within days, from Shopify’s annual plans to a model rate and a free plan that lasted two days. A single look at a pricing page is now a weak basis for a budget or a competitive comparison.",
+   "points": [
+    {"id": "shopify-2026w53", "text": "cut annual-billing Grow from $89 to $79 a month and Advanced from $359 to $299"},
+    {"id": "shopify-2026w53-2", "text": "put annual-billing Grow back to $89 and Advanced to $359 two days later"},
+    {"id": "intercom-2026w53", "text": "cut its Early Stage startup discount from 96% to 93% off, lifting the example Essential price from $30/mo to $65/mo"},
+    {"id": "signnow-2026w53", "text": "lowered Business Premium on annual billing from $20 to $18 a month, after moving the price every week since mid-November"},
+    {"id": "fal-2026w53", "text": "switched Seedance V1 Pro Fast Image To Video from $0.049 per second to $1.00 per million tokens"},
+    {"id": "fal-2026w53-2", "text": "raised Meshy 6 Multi Image To 3D from $0.40 to $0.60 per generation and put Seedance back on per-second pricing"},
+    {"id": "constructconnect-2026w53", "text": "added a Free Profile plan with details on five projects each month"},
+    {"id": "constructconnect-2026w53-2", "text": "removed that Free Profile plan two days after it appeared"}
+   ]
+  },
+  {
+   "t": "Plan lineups get pruned",
+   "p": "Vendors cut plans more often than they added them, mostly removing a self-serve middle or top tier. The exception ran the other way: an AI vendor replaced its Enterprise card with a listed self-serve plan, so the trim does not always mean fewer public prices.",
+   "points": [
+    {"id": "gumloop-2026w53", "text": "removed its $37 Pro plan, leaving only Enterprise with custom pricing"},
+    {"id": "tyk-2026w53", "text": "dropped its Professional plan and now shows Core from $2,000 a month billed annually"},
+    {"id": "zoho-2026w53", "text": "stopped showing the Ultimate edition on its CRM pricing page"},
+    {"id": "meez-2026w53", "text": "removed its $89 Pro plan and lowered Premium from $179 to $159"},
+    {"id": "smarterqueue-2026w53", "text": "replaced three plans with Pro at $21 and Team at $42 on annual billing"},
+    {"id": "mailslurp-2026w53", "text": "replaced four tiers with Messaging APIs at $49 a month, Email previews at $79 and a $128 bundle"},
+    {"id": "workato-2026w53", "text": "replaced its usage-based editions with Business, Enterprise and Workato ONE plans billed in credits"},
+    {"id": "mistral-ai-2026w53", "text": "added a self-serve Max plan at $74.99/mo and dropped the Enterprise card"}
+   ]
+  }
+ ],
+ "stats_analysis": [
+  {
+   "t": "Rises outnumbered cuts two to one",
+   "fig": "61 vs 30",
+   "figNote": "changes that cost buyers more vs less, of 124",
+   "p": "Of 124 changes in a quiet holiday week, 61 made plans dearer and 30 cheaper, with 33 packaging moves in between. Straight price increases beat price cuts 12 to 8; many of these rest on PricingSaaS reports, including both Shopify moves.",
+   "ids": ["shopify-2026w53-2", "gitbook-2026w53", "dataforseo-2026w53", "teraswitch-2026w53", "playbook-2026w53", "shopify-2026w53", "think-cell-2026w53", "composio-2026w53"]
+  },
+  {
+   "t": "Limits tightened more than they loosened",
+   "fig": "23 vs 18",
+   "figNote": "changes that tightened vs loosened limits",
+   "p": "23 changes cut an allowance or added a cap, against 18 that raised one. The cuts often hit AI usage or free plans, while the rises were mostly small bumps to seats, storage or retention.",
+   "ids": ["twenty-2026w53", "port-2026w53", "chromatic-2026w53", "airops-2026w53", "filebase-2026w53", "kualitee-2026w53", "blaze-2026w53", "templafy-2026w53", "livereacting-2026w53"]
+  },
+  {
+   "t": "Features left plans more than they joined",
+   "fig": "11 vs 6",
+   "figNote": "unbundling vs bundling changes",
+   "p": "11 changes took a feature out of a plan or turned it into an add-on, while 6 folded one in. Most of the unbundling records come from PricingSaaS reports, and one of Bolt’s removals was later shown to be a live test.",
+   "ids": ["bolt-2026w53", "bolt-2026w53-2", "chameleon-2026w53", "gitguardian-2026w53", "time-doctor-2026w53", "tray-ai-2026w53", "datadog-2026w53", "modal-2026w53", "storylane-2026w53"]
+  },
+  {
+   "t": "Big vendors leaned dearer",
+   "fig": "3 of 5",
+   "figNote": "changes at our largest tracked vendors that cost buyers more",
+   "p": "Of the 5 changes at our largest tracked vendors, 3 cost buyers more and 2 gave something back. Both Shopify records, one cut and one rise, rest on PricingSaaS reports, and Intercom’s page was flagged as unstable in our own capture.",
+   "ids": ["shopify-2026w53-2", "linear-2026w53", "intercom-2026w53", "shopify-2026w53", "datadog-2026w53"]
+  },
+  {
+   "t": "AI touched fewer changes than usual",
+   "fig": "35 of 124",
+   "figNote": "changes involving an AI feature, model or credit",
+   "p": "35 of the 124 changes involved AI. AI-specific moves were few but pointed one way: 3 gave AI its own meter, 4 moved AI between tiers and 1 passed a model cost through to customers.",
+   "ids": ["linear-2026w53", "heymarket-2026w53", "heygen-2026w53", "heygen-2026w53-2", "hiver-2026w53", "enso-connect-2026w53", "prismatic-2026w53", "rankability-2026w53"]
+  },
+  {
+   "t": "More plans cut than launched",
+   "fig": "9 vs 6",
+   "figNote": "tier consolidations vs new tiers",
+   "p": "9 changes merged or removed plans and 6 added one. Removals ranged from a self-serve Pro plan to a CRM’s top edition, while new tiers were mostly cheaper entry options, plus one self-serve top plan.",
+   "ids": ["gumloop-2026w53", "tyk-2026w53", "zoho-2026w53", "meez-2026w53", "smarterqueue-2026w53", "mistral-ai-2026w53", "sanebox-2026w53", "myob-2026w53", "lorikeet-2026w53"]
+  }
+ ],
+ "news_trends": [
+  {
+   "t": "Public price tests are now routine",
+   "p": "Since October, PricingSaaS has caught Shopify, Intercom, Slack, Mintlify and now Bolt showing different visitors different prices or features, often reversing within days. A single capture of a rival’s page is increasingly one arm of a test, not a decision.",
+   "nums": [
+    ["6 of 8", "fresh page loads that showed Slack’s Enterprise+ price in November"],
+    ["$19", "Essential seat price Intercom showed its test group in October"],
+    ["3", "of 12 page fetches that showed Mintlify’s paid Starter plan"]
+   ],
+   "news": ["shopify-reinstates-grow-advanced", "shopify-price-flip", "intercom-early-stage-test", "intercom-startup-discount-test", "intercom-seat-test", "slack-enterprise-plus-test", "mintlify-starter-test", "bolt-image-editing-test"],
+   "changes": ["shopify-2026w53", "shopify-2026w53-2", "shopify-2026w43", "intercom-2026w53", "intercom-2026w51", "intercom-2026w49", "intercom-2026w47", "bolt-2026w53", "bolt-2026w44"]
+  },
+  {
+   "t": "Credit costs move model by model",
+   "p": "AI video and image vendors keep plan prices fixed and change what each credit buys: HeyGen raised one model’s clip cost, Krea halved a video allowance after a model upgrade and Luma rebalanced image credits. monday.com changed how credits are handed out instead, tying them to seats.",
+   "nums": [
+    ["60", "credits HeyGen now charges per Kling 4.5 Preview clip, up from 57"],
+    ["16", "Seedance videos a month on Krea Basic after its model upgrade, down from about 31"],
+    ["12", "Luma credits per Low-1K GPT Image generation, up from 3"]
+   ],
+   "news": ["heygen-kling-credit-cost", "krea-seedance-cut", "lumaai-gpt-image-rebalance", "monday-seat-credits", "gbb-nine-lessons-ai-leaders"],
+   "changes": ["heygen-2026w53", "heygen-2026w53-2", "fal-2026w53-2", "krea-2026w48", "krea-2026w46", "synthesia-2026w53"]
+  },
+  {
+   "t": "Top tiers get a listed price",
+   "p": "Mistral’s Max plan follows Attio’s self-serve Ultra and Anthropic’s Ultra in putting high-capacity plans on the page with a public price instead of behind a sales call. Gumloop went the other way this week, leaving only Enterprise with custom pricing.",
+   "nums": [
+    ["$74.99", "monthly price of Mistral’s new Max plan"],
+    ["$1,000", "monthly price of Attio’s self-serve Ultra plan, which replaced a custom quote"],
+    ["$200", "monthly price of Anthropic’s Ultra plan"]
+   ],
+   "news": ["mistral-max-plan", "attio-ultra-self-serve", "anthropic-max-ultra"],
+   "changes": ["mistral-ai-2026w53", "attio-2026w47", "anthropic-2026w45", "gumloop-2026w53"]
+  },
+  {
+   "t": "Dev tools swap seats for credits",
+   "p": "CodeRabbit went from agent minutes to credits, then from seats to credits, and is now giving solo developers free credits to win them over. It fits a wider move covered in the newsletter, where credit systems have spread fast and vendors such as Braintrust keep simplifying how overage is billed.",
+   "nums": [
+    ["$0.40", "CodeRabbit’s old rate per Agent minute before credits"],
+    ["50", "free CodeRabbit credits a month for individual developers"],
+    ["10%", "share of companies PricingSaaS tracks that now run a credit system"]
+   ],
+   "news": ["coderabbit-free-individual-credits", "coderabbit-agent-credits", "braintrust-flat-overage", "gbb-nine-lessons-ai-leaders"],
+   "changes": ["coderabbit-2026w49", "coderabbit-2026w51", "coderabbit-2026w52", "linear-2026w53", "workato-2026w53"]
+  }
+ ],
+ "missed": []
+}
