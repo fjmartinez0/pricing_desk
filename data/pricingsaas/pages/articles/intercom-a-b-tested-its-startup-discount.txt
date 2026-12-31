@@ -1,0 +1,56 @@
+Skip to content
+Sign in
+⌘K
+Sign inGet started
+Back
+Pricing briefing
+I
+Intercom
+A/B TEST
+Intercom A/B tested its startup discount
+By Rob Litterst, Co-founder, PricingSaaS
+Published Dec 31, 2026
+Intercom ran a live pricing test on its startup discount.
+See before and after
+Enlarge
+Intercom’s pricing page · Change detected Dec 31, 2026
+What changed
+Intercom's Early Stage startup discount showed at 96% off, with a $30/mo example price, on the page Pulse saved Dec 31, 2026. Pulse's own saved pages show this same discount alternating between 93% and 96% off on nearly every page saved since Dec 13, 2026. A same-day check of Intercom's pricing page found an experiment-tracking script with control and treatment variants, including a marker named team-web-early-stage-claim-offer-cta — confirming this is one arm of a live pricing test, not a sequence of real discount decisions.
+Why it matters
+For a product leader benchmarking competitor discounts, this is a reminder that a single page save can show one arm of a live experiment rather than the company's actual policy: Pulse recorded both 93% and 96% off on Intercom's Early Stage program across pages saved since Dec 13, 2026, and a same-day check found an experiment-tracking script with separate control and treatment assignments, confirming visitors are being split into variants rather than seeing a single, stable number.
+Treat any single save of a heavily tested page — especially a startup or early-stage discount, which several companies use as a growth lever — as a sample, not a policy: pull multiple fetches or wait for the test to conclude before using a competitor's discount depth as a benchmark for your own. Watch whether Intercom settles on a single discount level once the test ends, which will be the real signal worth tracking.
+In context
+Pulse has tracked 35 real pricing changes from Intercom since Nov 14, 2023, and recorded 9 flips between 93% and 96% off on its Early Stage program on pages saved from Dec 13, 2026 through Dec 31, 2026, including this one the swap Pulse saved most recently before this one. Pulse tracked 344 pricing changes at 183 companies that involved a discount change in the last 180 days across the market, and Intercom's own 14 discount-pattern changes outnumber OpenArt's 12 and KodeKloud's 10, the next two most active. The sharper read: this isn't Intercom repeatedly changing its mind about a discount — an experiment-tracking script points to a live split test, so each ‘change’ Pulse's daily page save shows is really just which variant that day's save landed in, not a real pricing decision.
+Common questions
+How can I tell if a pricing page I'm checking is mid-experiment?
+Look for the same signals this probe found: an experiment-tracking script in the page's source and control/treatment assignment cookies that change between fresh visits — if a competitor's price or discount shifts between back-to-back checks with no announcement, that pattern is a stronger clue than any single number you see.
+Should we assume a 96% startup discount is Intercom's real policy going forward?
+No — Pulse recorded this program flipping between 93% and 96% off repeatedly on pages saved since Dec 13, 2026, so neither number has held long enough to call it Intercom's settled policy; check back once the test concludes before quoting either figure as a benchmark.
+What people are saying
+@chiburabuildsX
+“PricingSaaS just spotted Intercom running a live A/B test on its startup discount: 93% off ($65/mo) vs 96% off ($30/mo)
+Same pricing page, two versions served at once via a PostHog flag:
+→ 93% off ($65/mo) with "Claim startup offer"
+→ 96% off ($30/mo) with "Apply now"
+They've flipped between 93% and 96% three times since November. Meanwhile most small businesses pick a price once, feel weird about it, and don't touch it for two years
+When's the last time you tested a new price or button on your offer page?”
+View original
+@rivaleadX
+“Intercom cuts Early Stage startup price from $65/mo to $30/mo (pricing page, Dec 16):
+• Early Stage plan price: $65/mo → $30/mo
+• Early Stage startup discount: Startups save 93% with Early Stage → Startups save 96% with Early Stage”
+View original
+Sources
+Pulse: Intercom pricing changes, Dec 31, 2026pricingsaas.com/companies/intercom/diffs/2026D365
+Intercom pricing pageintercom.com/pricing
+Keep exploring
+All changes from IntercomAll pricing news
+O
+Openart
+Openart added a Seedance Flash discount to its paid plans
+I
+Intercom
+Intercom A/B tested its Early Stage startup discount
+I
+Intercom
+Intercom A/B tested its Early Stage discount

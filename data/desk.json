@@ -1,6 +1,6 @@
 {
  "current_week": "2026-W53",
- "today": "2026-12-30",
+ "today": "2026-12-31",
  "edition_date": "2026-12-29",
  "period": "21–27 Dec",
  "week_order": [
@@ -70322,7 +70322,7 @@
   {
    "id": "lobbypms-2027w01",
    "week": "2027-W01",
-   "rank": 2,
+   "rank": 4,
    "co": "LobbyPMS",
    "company": "lobbypms",
    "tier": 3,
@@ -70351,7 +70351,7 @@
   {
    "id": "browserling-2027w01",
    "week": "2027-W01",
-   "rank": 3,
+   "rank": 5,
    "co": "Browserling",
    "company": "browserling",
    "tier": 3,
@@ -70380,7 +70380,7 @@
   {
    "id": "pinecone-2027w01",
    "week": "2027-W01",
-   "rank": 7,
+   "rank": 10,
    "co": "Pinecone",
    "company": "pinecone",
    "tier": 3,
@@ -70415,7 +70415,7 @@
   {
    "id": "coderabbit-2027w01",
    "week": "2027-W01",
-   "rank": 4,
+   "rank": 6,
    "co": "CodeRabbit",
    "company": "coderabbit",
    "tier": 3,
@@ -70444,7 +70444,7 @@
   {
    "id": "predis-ai-2027w01",
    "week": "2027-W01",
-   "rank": 8,
+   "rank": 11,
    "co": "Predis.ai",
    "company": "predis-ai",
    "tier": 3,
@@ -70473,7 +70473,7 @@
   {
    "id": "warp-2027w01",
    "week": "2027-W01",
-   "rank": 1,
+   "rank": 3,
    "co": "Warp",
    "company": "warp",
    "tier": 2,
@@ -70529,7 +70529,7 @@
   {
    "id": "assemblyai-2027w01",
    "week": "2027-W01",
-   "rank": 5,
+   "rank": 7,
    "co": "AssemblyAI",
    "company": "assemblyai",
    "tier": 3,
@@ -70558,7 +70558,7 @@
   {
    "id": "blaze-2027w01",
    "week": "2027-W01",
-   "rank": 6,
+   "rank": 8,
    "co": "Blaze",
    "company": "blaze",
    "tier": 3,
@@ -70710,7 +70710,7 @@
   {
    "id": "landingi-2027w01",
    "week": "2027-W01",
-   "rank": 9,
+   "rank": 12,
    "co": "Landingi",
    "company": "landingi",
    "tier": 3,
@@ -70939,6 +70939,209 @@
    "reported": true,
    "detail": "line",
    "score": 25.0
+  },
+  {
+   "id": "bird-2027w01",
+   "week": "2027-W01",
+   "rank": 13,
+   "co": "Bird",
+   "company": "bird",
+   "tier": 3,
+   "group": "pack",
+   "delta": "Unit renamed",
+   "short": "Competitive Insights usage rates move from per watched brand and request to per watched brand and research unit.",
+   "pattern": "New billing units",
+   "seg": "B2B",
+   "ai": false,
+   "planLevel": "add-on",
+   "reach": 1,
+   "magnitude": null,
+   "seen": "2026-12-28",
+   "seenLabel": "28 Dec–3 Jan",
+   "when": "30 Dec",
+   "src": "Pricing Desk capture",
+   "url": "https://bird.com/en-us/pricing",
+   "evidence": {
+    "before": "data/snapshots/bird/2026-12-23T19.txt",
+    "after": "data/snapshots/bird/2026-12-31T07.txt",
+    "diff": "bird-2026-12-31T07"
+   },
+   "detail": "line",
+   "score": 12.5
+  },
+  {
+   "id": "fal-2027w01",
+   "week": "2027-W01",
+   "rank": 2,
+   "co": "fal",
+   "company": "fal",
+   "tier": 2,
+   "group": "down",
+   "delta": "−37.5%",
+   "short": "H3 Max video models drop from $0.08 to $0.05 per second; H3 Max Turbo from $0.04 to $0.025.",
+   "pattern": "Price cut",
+   "seg": "B2B",
+   "ai": true,
+   "planLevel": "all",
+   "reach": 2,
+   "magnitude": {
+    "low": -37.5,
+    "high": -37.5,
+    "basis": "unit price"
+   },
+   "seen": "2026-12-28",
+   "seenLabel": "28 Dec–3 Jan",
+   "when": "30 Dec",
+   "src": "Pricing Desk capture",
+   "url": "https://fal.ai/pricing",
+   "evidence": {
+    "before": "data/snapshots/fal/2026-12-29T07.txt",
+    "after": "data/snapshots/fal/2026-12-31T07.txt",
+    "diff": "fal-2026-12-31T07"
+   },
+   "plan": "Video Model APIs",
+   "deltaSub": "H3 Max video, per second",
+   "headline": "fal cut the per-second price of its H3 Max and H3 Max Turbo video models by 37.5%.",
+   "rows": [
+    [
+     "H3 Max Reference/Image/Text to Video, per second",
+     "$0.08",
+     "$0.05"
+    ],
+    [
+     "H3 Max Turbo Image/Text to Video, per second",
+     "$0.04",
+     "$0.025"
+    ]
+   ],
+   "who": "Anyone calling these video models through fal’s pay-per-use API.",
+   "stated": null,
+   "read": "A uniform cut across the H3 Max family looks like a push for video-generation volume, possibly passing on a lower upstream rate. Our inference; fal gave no reason on the page.",
+   "model": "Usage",
+   "modelBefore": "Usage",
+   "modelAfter": "Usage",
+   "appliesTo": "all",
+   "caveat": "The same diff also removes two listings (Bytedance Seedance V1 Pro Fast Image To Video and Meshy 6 Multi Image To 3D), which may be page changes rather than retirements. An earlier W44 record shows a different H3 Max price history, so check that the before price of $0.08 is current.",
+   "score": 142.5
+  },
+  {
+   "id": "quriobot-2027w01",
+   "week": "2027-W01",
+   "rank": 14,
+   "co": "Quriobot",
+   "company": "quriobot",
+   "tier": 3,
+   "group": "down",
+   "delta": "−0.4%",
+   "short": "Agency plan starting price goes from $531/month to $529/month.",
+   "pattern": "Price cut",
+   "seg": "B2B",
+   "ai": false,
+   "planLevel": "top",
+   "reach": 1,
+   "magnitude": null,
+   "seen": "2026-12-28",
+   "seenLabel": "28 Dec–3 Jan",
+   "when": "30 Dec",
+   "src": "Pricing Desk capture",
+   "url": "https://quriobot.com/pricing",
+   "evidence": {
+    "before": "data/snapshots/quriobot/2026-12-30T07.txt",
+    "after": "data/snapshots/quriobot/2026-12-31T07.txt",
+    "diff": "quriobot-2026-12-31T07"
+   },
+   "detail": "line",
+   "score": 12.5
+  },
+  {
+   "id": "otter-ai-2027w01",
+   "week": "2027-W01",
+   "rank": 9,
+   "co": "Otter.ai",
+   "company": "otter-ai",
+   "tier": 3,
+   "group": "down",
+   "delta": "17 → 25 languages",
+   "short": "AI transcription language coverage grows from 17 to 25 languages, with no price change shown.",
+   "pattern": "Limits loosen",
+   "seg": "Both",
+   "ai": true,
+   "planLevel": "all",
+   "reach": 2,
+   "magnitude": null,
+   "seen": "2026-12-28",
+   "seenLabel": "28 Dec–3 Jan",
+   "when": "30 Dec",
+   "src": "Pricing Desk capture",
+   "url": "https://otter.ai/pricing",
+   "evidence": {
+    "before": "data/snapshots/otter-ai/2026-12-15T19.txt",
+    "after": "data/snapshots/otter-ai/2026-12-31T07.txt",
+    "diff": "otter-ai-2026-12-31T07"
+   },
+   "detail": "line",
+   "score": 25.0
+  },
+  {
+   "id": "intercom-2027w01",
+   "week": "2027-W01",
+   "rank": 1,
+   "co": "Intercom",
+   "company": "intercom",
+   "tier": 1,
+   "group": "down",
+   "delta": "93% → 96% off",
+   "short": "Intercom’s Early Stage startup discount reads 96% off instead of 93%, taking the example Essential price from $65/mo to $30/mo, but the page appears to be running a test.",
+   "pattern": "Price cut",
+   "seg": "B2B",
+   "ai": false,
+   "planLevel": "entry",
+   "reach": 1,
+   "magnitude": {
+    "low": -54,
+    "high": -54,
+    "basis": "list price"
+   },
+   "seen": "2026-12-28",
+   "seenLabel": "28 Dec–3 Jan",
+   "when": "29 Dec",
+   "src": "PricingSaaS report",
+   "url": "https://pricingsaas.com/companies/intercom/diffs/2026D363",
+   "evidence": {
+    "report": "intercom:2027-W01",
+    "files": [
+     "data/pricingsaas/pages/diffs/intercom__2026D363.txt",
+     "data/pricingsaas/pages/articles/intercom-ran-a-pricing-test-on-its-early-stage-startup-discount.txt"
+    ],
+    "source": [
+     "https://pricingsaas.com/companies/intercom/diffs/2026D363"
+    ]
+   },
+   "reported": true,
+   "plan": "Early Stage (startup program)",
+   "deltaSub": "startup discount, example price",
+   "headline": "Intercom’s pricing page showed a deeper Early Stage startup discount of 96% off, with the example price at $30/mo instead of $65/mo, in what looks like a live test.",
+   "rows": [
+    [
+     "Early Stage startup discount",
+     "93%",
+     "96%"
+    ],
+    [
+     "Example price with Early Stage",
+     "$65/mo",
+     "$30/mo"
+    ]
+   ],
+   "who": "Early-stage startups that qualify for Intercom’s startup program and see this arm of the page.",
+   "stated": null,
+   "read": "The rate has moved between 93% and 96% on consecutive days, and different page loads show different values, so this looks like a pricing experiment rather than a settled decision. Treat the 96% as one arm of a test until it holds for a few weeks.",
+   "model": "Hybrid",
+   "modelBefore": "Hybrid",
+   "modelAfter": "Hybrid",
+   "appliesTo": "new",
+   "caveat": "Likely A/B test: the page flipped back from 93% the day before and PricingSaaS reports an experiment flag and a split across page loads. Our existing record for 2026-W53 covers the 96% → 93% move.",
+   "score": 96.0
   }
  ],
  "categories": [

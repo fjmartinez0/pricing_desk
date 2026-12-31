@@ -145157,7 +145157,7 @@
    ],
    "title": "Intercom boosts early-stage startup discount to 96%, cutting example to $30/mo — Dec 29, 2026 · PricingSaaS Pulse",
    "first_seen_run": "2026-12-29T07",
-   "status": "decided",
+   "status": "done",
    "attempts": 0,
    "waits": 4,
    "company": "intercom",
@@ -145206,7 +145206,7 @@
     },
     "promo": null
    },
-   "outcome": null,
+   "outcome": "added intercom-2027w01",
    "decided_run": "2026-12-29T07"
   },
   {
@@ -145346,6 +145346,171 @@
    },
    "outcome": "dropped (new_feature)",
    "decided_run": "2026-12-30T07"
+  },
+  {
+   "report_id": "fal:2027-W01",
+   "ps_slug": "fal",
+   "week": "2027-W01",
+   "change_date": "2026-12-31",
+   "urls": [
+    "https://pricingsaas.com/companies/fal/diffs/2026D365"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/fal__2026D365.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/fal-cut-its-h3-max-video-model-prices.txt"
+   ],
+   "title": "fal cuts H3 Max video model prices 37.5% and drops Meshy 6 Multi Image To 3D — Dec 31, 2026 · PricingSaaS Pulse",
+   "first_seen_run": "2026-12-31T07",
+   "status": "done",
+   "attempts": 0,
+   "waits": 0,
+   "company": "fal",
+   "decision": {
+    "kind": "price_cut",
+    "why": "H3 Max video price fell from $0.08 to $0.05 per second and H3 Max Turbo from $0.04 to $0.025; Meshy 6 Multi Image To 3D was also dropped from the catalog.",
+    "detail": "card",
+    "record": {
+     "group": "down",
+     "delta": "−37.5%",
+     "short": "fal cut H3 Max video from $0.08 to $0.05 per second and H3 Max Turbo from $0.04 to $0.025, and dropped Meshy 6 Multi Image To 3D ($0.60 per generation).",
+     "pattern": "Price cut",
+     "seg": "B2B",
+     "ai": true,
+     "planLevel": "all",
+     "reach": 2,
+     "plan": "Video Model APIs",
+     "deltaSub": "H3 Max video, per second",
+     "headline": "fal cut per-second prices on its H3 Max and H3 Max Turbo video models by 37.5%, and removed the Meshy 6 Multi Image To 3D model from its 3D catalog.",
+     "rows": [
+      [
+       "H3 Max video, per second",
+       "$0.08",
+       "$0.05"
+      ],
+      [
+       "H3 Max Turbo video, per second",
+       "$0.04",
+       "$0.025"
+      ],
+      [
+       "Meshy 6 Multi Image To 3D, per generation",
+       "$0.60",
+       "Removed"
+      ]
+     ],
+     "who": "Anyone calling the H3 Max or H3 Max Turbo video endpoints (usage billed); users of the Meshy 6 Multi Image To 3D endpoint lose it.",
+     "stated": null,
+     "statedUrl": null,
+     "read": "This reverses most of the H3 Max rise seen earlier in December, so fal’s video rates are moving both ways quickly. Dropping Meshy 6 Multi Image To 3D days after its price rise suggests the model is being retired rather than repriced again.",
+     "caveat": "The H3 Max Turbo cut and the Meshy 6 removal rest on the PricingSaaS write-up of fal’s page; we have not yet captured the page ourselves.",
+     "model": "Usage",
+     "modelBefore": "Usage",
+     "modelAfter": "Usage",
+     "appliesTo": "all",
+     "magnitude": {
+      "low": -37.5,
+      "high": -37.5,
+      "basis": "unit price"
+     }
+    },
+    "promo": null
+   },
+   "outcome": "corroborates fal-2027w01",
+   "decided_run": "2026-12-31T07"
+  },
+  {
+   "report_id": "pika:2027-W01",
+   "ps_slug": "pika",
+   "week": "2027-W01",
+   "change_date": "2026-12-31",
+   "urls": [
+    "https://pricingsaas.com/companies/pika/diffs/2026D365"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/pika__2026D365.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/pika-added-new-models-to-its-credit-cost-table.txt"
+   ],
+   "title": "Pika adds Muse Image 2 and SAM 3.1 to its credit cost table — Dec 31, 2026 · PricingSaaS Pulse",
+   "first_seen_run": "2026-12-31T07",
+   "status": "done",
+   "attempts": 0,
+   "waits": 0,
+   "company": "pika",
+   "decision": {
+    "kind": "new_feature",
+    "why": "Two models (Muse Image 2, SAM 3.1) were added to the credit cost table; no existing price or credit cost changed.",
+    "detail": "line",
+    "record": null,
+    "promo": null
+   },
+   "outcome": "dropped (new_feature)",
+   "decided_run": "2026-12-31T07"
+  },
+  {
+   "report_id": "intercom:2027-W01#2",
+   "ps_slug": "intercom",
+   "week": "2027-W01",
+   "change_date": "2026-12-30",
+   "urls": [
+    "https://pricingsaas.com/companies/intercom/diffs/2026D365",
+    "https://pricingsaas.com/companies/intercom/diffs/2026D364"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/intercom__2026D365.txt",
+    "data/pricingsaas/pages/diffs/intercom__2026D364.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/intercom-a-b-tested-its-startup-discount.txt"
+   ],
+   "title": "Intercom slashes Early Stage startup price to $30/mo with 96% discount — Dec 31, 2026 · PricingSaaS Pulse",
+   "first_seen_run": "2026-12-31T07",
+   "status": "done",
+   "attempts": 0,
+   "waits": 0,
+   "company": "intercom",
+   "decision": {
+    "kind": "duplicate",
+    "why": "The 93%/96% Early Stage startup discount flip is one live A/B test, already recorded in intercom-2026w53; this report is the same test flipping back to 96% ($30/mo).",
+    "detail": "card",
+    "record": null,
+    "promo": null
+   },
+   "outcome": "dropped (duplicate)",
+   "decided_run": "2026-12-31T07"
+  },
+  {
+   "report_id": "otter:2027-W01",
+   "ps_slug": "otter",
+   "week": "2027-W01",
+   "change_date": "2026-12-31",
+   "urls": [
+    "https://pricingsaas.com/companies/otter/diffs/2026D365"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/otter__2026D365.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/otter-broadened-ai-transcription-language-support.txt"
+   ],
+   "title": "Otter expands AI transcription to 25 languages, adding Arabic and Hindi — Dec 31, 2026 · PricingSaaS Pulse",
+   "first_seen_run": "2026-12-31T07",
+   "status": "done",
+   "attempts": 0,
+   "waits": 0,
+   "company": "otter-ai",
+   "decision": {
+    "kind": "new_feature",
+    "why": "AI transcription language support grew from 17 to 25 languages with no price, plan or allowance change.",
+    "detail": "line",
+    "record": null,
+    "promo": null
+   },
+   "outcome": "dropped (new_feature)",
+   "decided_run": "2026-12-31T07"
   }
  ]
 }

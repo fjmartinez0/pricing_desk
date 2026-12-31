@@ -1,0 +1,89 @@
+{
+ "type": "reports",
+ "run": "2026-12-31T07",
+ "items": [
+  {
+   "report_id": "pika:2027-W01",
+   "company": "pika",
+   "new_company": null,
+   "kind": "new_feature",
+   "why": "Two models (Muse Image 2, SAM 3.1) were added to the credit cost table; no existing price or credit cost changed.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "otter:2027-W01",
+   "company": "otter-ai",
+   "new_company": null,
+   "kind": "new_feature",
+   "why": "AI transcription language support grew from 17 to 25 languages with no price, plan or allowance change.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "intercom:2027-W01#2",
+   "company": "intercom",
+   "new_company": null,
+   "kind": "duplicate",
+   "why": "The 93%/96% Early Stage startup discount flip is one live A/B test, already recorded in intercom-2026w53; this report is the same test flipping back to 96% ($30/mo).",
+   "detail": "card",
+   "record": null,
+   "promo": null
+  },
+  {
+   "report_id": "fal:2027-W01",
+   "company": "fal",
+   "new_company": null,
+   "kind": "price_cut",
+   "why": "H3 Max video price fell from $0.08 to $0.05 per second and H3 Max Turbo from $0.04 to $0.025; Meshy 6 Multi Image To 3D was also dropped from the catalog.",
+   "detail": "card",
+   "record": {
+    "group": "down",
+    "delta": "−37.5%",
+    "short": "fal cut H3 Max video from $0.08 to $0.05 per second and H3 Max Turbo from $0.04 to $0.025, and dropped Meshy 6 Multi Image To 3D ($0.60 per generation).",
+    "pattern": "Price cut",
+    "seg": "B2B",
+    "ai": true,
+    "planLevel": "all",
+    "reach": 2,
+    "plan": "Video Model APIs",
+    "deltaSub": "H3 Max video, per second",
+    "headline": "fal cut per-second prices on its H3 Max and H3 Max Turbo video models by 37.5%, and removed the Meshy 6 Multi Image To 3D model from its 3D catalog.",
+    "rows": [
+     [
+      "H3 Max video, per second",
+      "$0.08",
+      "$0.05"
+     ],
+     [
+      "H3 Max Turbo video, per second",
+      "$0.04",
+      "$0.025"
+     ],
+     [
+      "Meshy 6 Multi Image To 3D, per generation",
+      "$0.60",
+      "Removed"
+     ]
+    ],
+    "who": "Anyone calling the H3 Max or H3 Max Turbo video endpoints (usage billed); users of the Meshy 6 Multi Image To 3D endpoint lose it.",
+    "stated": null,
+    "statedUrl": null,
+    "read": "This reverses most of the H3 Max rise seen earlier in December, so fal’s video rates are moving both ways quickly. Dropping Meshy 6 Multi Image To 3D days after its price rise suggests the model is being retired rather than repriced again.",
+    "caveat": "The H3 Max Turbo cut and the Meshy 6 removal rest on the PricingSaaS write-up of fal’s page; we have not yet captured the page ourselves.",
+    "model": "Usage",
+    "modelBefore": "Usage",
+    "modelAfter": "Usage",
+    "appliesTo": "all",
+    "magnitude": {
+     "low": -37.5,
+     "high": -37.5,
+     "basis": "unit price"
+    }
+   },
+   "promo": null
+  }
+ ]
+}

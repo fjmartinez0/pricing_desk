@@ -59210,7 +59210,8 @@
    "first_seen": "2026-12-25T07",
    "found_via": [],
    "articles": [
-    "https://pricingsaas.com/news/article/fal-raised-its-meshy-multi-image-to-3d-price"
+    "https://pricingsaas.com/news/article/fal-raised-its-meshy-multi-image-to-3d-price",
+    "https://pricingsaas.com/news/article/fal-cut-its-h3-max-video-model-prices"
    ],
    "fetched_at": "2026-12-25T07:52:31-05:00",
    "file": "data/pricingsaas/pages/diffs/fal__2026D359.txt",
@@ -60605,7 +60606,10 @@
    "fetched_at": "2026-12-28T07:52:15-05:00",
    "file": "data/pricingsaas/pages/diffs/pika__2026W53.txt",
    "title": "Pika launches Team plans from $35/seat with shared credit pools — Dec 28, 2026 · PricingSaaS Pulse",
-   "report_id": "pika:2026-W53#2"
+   "report_id": "pika:2026-W53#2",
+   "articles": [
+    "https://pricingsaas.com/news/article/pika-added-new-models-to-its-credit-cost-table"
+   ]
   },
   "https://pricingsaas.com/companies/papayaglobal/diffs/2026W53": {
    "type": "diff",
@@ -62434,6 +62438,134 @@
    "file": "data/pricingsaas/pages/diffs/mindsdb__2026D364.txt",
    "title": "MindsDB adds Claude Sonnet 5.6 and Jev 1.16.0 to its model rate card — Dec 30, 2026 · PricingSaaS Pulse",
    "report_id": "mindsdb:2027-W01"
+  },
+  "https://pricingsaas.com/news/article/fal-cut-its-h3-max-video-model-prices": {
+   "type": "article",
+   "status": "fetched",
+   "first_seen": "2026-12-31T07",
+   "found_via": [
+    "news"
+   ],
+   "fetched_at": "2026-12-31T07:55:13-05:00",
+   "file": "data/pricingsaas/pages/articles/fal-cut-its-h3-max-video-model-prices.txt",
+   "title": "fal cut its H3 Max video model prices",
+   "published": "2026-12-31T07:36:36.82594+00:00",
+   "diffs": [
+    "https://pricingsaas.com/companies/fal/diffs/2026D365",
+    "https://pricingsaas.com/companies/fal/diffs/2026D359"
+   ]
+  },
+  "https://pricingsaas.com/news/article/pika-added-new-models-to-its-credit-cost-table": {
+   "type": "article",
+   "status": "fetched",
+   "first_seen": "2026-12-31T07",
+   "found_via": [
+    "news"
+   ],
+   "fetched_at": "2026-12-31T07:55:13-05:00",
+   "file": "data/pricingsaas/pages/articles/pika-added-new-models-to-its-credit-cost-table.txt",
+   "title": "Pika added new models to its credit cost table",
+   "published": "2026-12-31T07:19:17.087615+00:00",
+   "diffs": [
+    "https://pricingsaas.com/companies/pika/diffs/2026D365",
+    "https://pricingsaas.com/companies/pika/diffs/2026W53"
+   ]
+  },
+  "https://pricingsaas.com/news/article/intercom-a-b-tested-its-startup-discount": {
+   "type": "article",
+   "status": "fetched",
+   "first_seen": "2026-12-31T07",
+   "found_via": [
+    "news"
+   ],
+   "fetched_at": "2026-12-31T07:55:13-05:00",
+   "file": "data/pricingsaas/pages/articles/intercom-a-b-tested-its-startup-discount.txt",
+   "title": "Intercom A/B tested its startup discount",
+   "published": "2026-12-31T07:18:21.547748+00:00",
+   "diffs": [
+    "https://pricingsaas.com/companies/intercom/diffs/2026D365",
+    "https://pricingsaas.com/companies/intercom/diffs/2026D364"
+   ]
+  },
+  "https://pricingsaas.com/news/article/otter-broadened-ai-transcription-language-support": {
+   "type": "article",
+   "status": "fetched",
+   "first_seen": "2026-12-31T07",
+   "found_via": [
+    "news"
+   ],
+   "fetched_at": "2026-12-31T07:55:13-05:00",
+   "file": "data/pricingsaas/pages/articles/otter-broadened-ai-transcription-language-support.txt",
+   "title": "Otter broadened AI transcription language support",
+   "published": "2026-12-31T07:07:09.185974+00:00",
+   "diffs": [
+    "https://pricingsaas.com/companies/otter/diffs/2026D365"
+   ]
+  },
+  "https://pricingsaas.com/companies/fal/diffs/2026D365": {
+   "type": "diff",
+   "status": "fetched",
+   "first_seen": "2026-12-31T07",
+   "found_via": [],
+   "articles": [
+    "https://pricingsaas.com/news/article/fal-cut-its-h3-max-video-model-prices"
+   ],
+   "fetched_at": "2026-12-31T07:55:13-05:00",
+   "file": "data/pricingsaas/pages/diffs/fal__2026D365.txt",
+   "title": "fal cuts H3 Max video model prices 37.5% and drops Meshy 6 Multi Image To 3D — Dec 31, 2026 · PricingSaaS Pulse",
+   "report_id": "fal:2027-W01"
+  },
+  "https://pricingsaas.com/companies/pika/diffs/2026D365": {
+   "type": "diff",
+   "status": "fetched",
+   "first_seen": "2026-12-31T07",
+   "found_via": [],
+   "articles": [
+    "https://pricingsaas.com/news/article/pika-added-new-models-to-its-credit-cost-table"
+   ],
+   "fetched_at": "2026-12-31T07:55:13-05:00",
+   "file": "data/pricingsaas/pages/diffs/pika__2026D365.txt",
+   "title": "Pika adds Muse Image 2 and SAM 3.1 to its credit cost table — Dec 31, 2026 · PricingSaaS Pulse",
+   "report_id": "pika:2027-W01"
+  },
+  "https://pricingsaas.com/companies/intercom/diffs/2026D365": {
+   "type": "diff",
+   "status": "fetched",
+   "first_seen": "2026-12-31T07",
+   "found_via": [],
+   "articles": [
+    "https://pricingsaas.com/news/article/intercom-a-b-tested-its-startup-discount"
+   ],
+   "fetched_at": "2026-12-31T07:55:13-05:00",
+   "file": "data/pricingsaas/pages/diffs/intercom__2026D365.txt",
+   "title": "Intercom slashes Early Stage startup price to $30/mo with 96% discount — Dec 31, 2026 · PricingSaaS Pulse",
+   "report_id": "intercom:2027-W01#2"
+  },
+  "https://pricingsaas.com/companies/intercom/diffs/2026D364": {
+   "type": "diff",
+   "status": "fetched",
+   "first_seen": "2026-12-31T07",
+   "found_via": [],
+   "articles": [
+    "https://pricingsaas.com/news/article/intercom-a-b-tested-its-startup-discount"
+   ],
+   "fetched_at": "2026-12-31T07:55:13-05:00",
+   "file": "data/pricingsaas/pages/diffs/intercom__2026D364.txt",
+   "title": "Intercom cuts startup discount to 93% from 96%, example cost hits $65/mo — Dec 30, 2026 · PricingSaaS Pulse",
+   "report_id": "intercom:2027-W01#2"
+  },
+  "https://pricingsaas.com/companies/otter/diffs/2026D365": {
+   "type": "diff",
+   "status": "fetched",
+   "first_seen": "2026-12-31T07",
+   "found_via": [],
+   "articles": [
+    "https://pricingsaas.com/news/article/otter-broadened-ai-transcription-language-support"
+   ],
+   "fetched_at": "2026-12-31T07:55:13-05:00",
+   "file": "data/pricingsaas/pages/diffs/otter__2026D365.txt",
+   "title": "Otter expands AI transcription to 25 languages, adding Arabic and Hindi — Dec 31, 2026 · PricingSaaS Pulse",
+   "report_id": "otter:2027-W01"
   }
  }
 }

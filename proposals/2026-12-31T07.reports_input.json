@@ -1,0 +1,99 @@
+{
+ "run": "2026-12-31T07",
+ "reports": [
+  {
+   "report_id": "pika:2027-W01",
+   "week": "2027-W01",
+   "change_date": "2026-12-31",
+   "urls": [
+    "https://pricingsaas.com/companies/pika/diffs/2026D365"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/pika__2026D365.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/pika-added-new-models-to-its-credit-cost-table.txt"
+   ],
+   "title": "Pika adds Muse Image 2 and SAM 3.1 to its credit cost table — Dec 31, 2026 · PricingSaaS Pulse",
+   "registry_guess": "pika",
+   "registry_name": "Pika",
+   "existing_records": []
+  },
+  {
+   "report_id": "otter:2027-W01",
+   "week": "2027-W01",
+   "change_date": "2026-12-31",
+   "urls": [
+    "https://pricingsaas.com/companies/otter/diffs/2026D365"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/otter__2026D365.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/otter-broadened-ai-transcription-language-support.txt"
+   ],
+   "title": "Otter expands AI transcription to 25 languages, adding Arabic and Hindi — Dec 31, 2026 · PricingSaaS Pulse",
+   "registry_guess": "otter-ai",
+   "registry_name": "Otter.ai",
+   "existing_records": []
+  },
+  {
+   "report_id": "intercom:2027-W01#2",
+   "week": "2027-W01",
+   "change_date": "2026-12-30",
+   "urls": [
+    "https://pricingsaas.com/companies/intercom/diffs/2026D365",
+    "https://pricingsaas.com/companies/intercom/diffs/2026D364"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/intercom__2026D365.txt",
+    "data/pricingsaas/pages/diffs/intercom__2026D364.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/intercom-a-b-tested-its-startup-discount.txt"
+   ],
+   "title": "Intercom slashes Early Stage startup price to $30/mo with 96% discount — Dec 31, 2026 · PricingSaaS Pulse",
+   "registry_guess": "intercom",
+   "registry_name": "Intercom",
+   "existing_records": [
+    {
+     "id": "intercom-2026w53",
+     "week": "2026-W53",
+     "short": "Intercom’s Early Stage startup discount falls from 96% to 93% off, and the example Essential price with it goes from $30/mo to $65/mo.",
+     "src": "Pricing Desk capture"
+    }
+   ]
+  },
+  {
+   "report_id": "fal:2027-W01",
+   "week": "2027-W01",
+   "change_date": "2026-12-31",
+   "urls": [
+    "https://pricingsaas.com/companies/fal/diffs/2026D365"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/fal__2026D365.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/fal-cut-its-h3-max-video-model-prices.txt"
+   ],
+   "title": "fal cuts H3 Max video model prices 37.5% and drops Meshy 6 Multi Image To 3D — Dec 31, 2026 · PricingSaaS Pulse",
+   "registry_guess": "fal",
+   "registry_name": "fal",
+   "existing_records": [
+    {
+     "id": "fal-2026w53",
+     "week": "2026-W53",
+     "short": "Seedance V1 Pro Fast Image To Video moves from $0.049 / second to $1.00 / m token.",
+     "src": "Pricing Desk capture"
+    },
+    {
+     "id": "fal-2026w53-2",
+     "week": "2026-W53",
+     "short": "fal raised Meshy 6 Multi Image To 3D from $0.40 to $0.60 per generation.",
+     "src": "Pricing Desk capture"
+    }
+   ]
+  }
+ ]
+}
