@@ -145511,6 +145511,132 @@
    },
    "outcome": "dropped (new_feature)",
    "decided_run": "2026-12-31T07"
+  },
+  {
+   "report_id": "langchain:2027-W01",
+   "ps_slug": "langchain",
+   "week": "2027-W01",
+   "change_date": "2027-01-01",
+   "urls": [
+    "https://pricingsaas.com/companies/langchain/diffs/2027D1"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/langchain__2027D1.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/langchain-launched-usage-based-pricing-for-raven-1.txt"
+   ],
+   "title": "LangChain pricing: free plan, from $39/seat/mo | PricingSaaS",
+   "first_seen_run": "2027-01-01T07",
+   "status": "decided",
+   "attempts": 0,
+   "waits": 1,
+   "company": "langchain",
+   "decision": {
+    "kind": "promo",
+    "why": "LangChain's limited-time offer of Plus free for new users until 12/31 (normally $39/seat/month) is gone from the page; the new raven-1 usage rate is a new product that changes no existing price.",
+    "detail": "line",
+    "record": null,
+    "promo": {
+     "kind": "ended",
+     "text": "Plus plan free for new users until 12/31 (normally $39/seat/month) ended"
+    }
+   },
+   "outcome": null,
+   "decided_run": "2027-01-01T07"
+  },
+  {
+   "report_id": "wiz:2027-W01",
+   "ps_slug": "wiz",
+   "week": "2027-W01",
+   "change_date": "2027-01-01",
+   "urls": [
+    "https://pricingsaas.com/companies/wiz/diffs/2027D1"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/wiz__2027D1.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/wiz-gated-its-pricing-page-behind-a-quote-request.txt"
+   ],
+   "title": "Wiz pricing history | PricingSaaS",
+   "first_seen_run": "2027-01-01T07",
+   "status": "done",
+   "attempts": 0,
+   "waits": 0,
+   "company": "wiz",
+   "decision": {
+    "kind": "price_hidden",
+    "why": "Wiz again put its plan details and comparison table behind a work-email quote form; no prices were shown before or after, and no numbers changed.",
+    "detail": "line",
+    "record": null,
+    "promo": null
+   },
+   "outcome": "dropped (price_hidden)",
+   "decided_run": "2027-01-01T07"
+  },
+  {
+   "report_id": "pinecone:2027-W01#2",
+   "ps_slug": "pinecone",
+   "week": "2027-W01",
+   "change_date": "2027-01-01",
+   "urls": [
+    "https://pricingsaas.com/companies/pinecone/diffs/2027D1"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/pinecone__2027D1.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/pinecone-ended-its-doubled-embedding-token-promo-for-starter-and-builder.txt"
+   ],
+   "title": "Pinecone pricing: free plan, from $20/mo | PricingSaaS",
+   "first_seen_run": "2027-01-01T07",
+   "status": "done",
+   "attempts": 0,
+   "waits": 0,
+   "company": "pinecone",
+   "decision": {
+    "kind": "promo",
+    "why": "Pinecone's limited-time doubling of included monthly embedding tokens on Starter and Builder (5M to 10M for llama-text-embed-v2 on Starter) ended after 31 Dec 2026; this is a different change from the hybrid-search billing record already on file.",
+    "detail": "line",
+    "record": null,
+    "promo": {
+     "kind": "ended",
+     "text": "Doubled included monthly embedding tokens on Starter and Builder (e.g. 5M to 10M on Starter) ended after 31 Dec 2026"
+    }
+   },
+   "outcome": "promo pinecone-promo-2027w01",
+   "decided_run": "2027-01-01T07"
+  },
+  {
+   "report_id": "fireworks:2027-W01",
+   "ps_slug": "fireworks",
+   "week": "2027-W01",
+   "change_date": "2027-01-01",
+   "urls": [
+    "https://pricingsaas.com/companies/fireworks/diffs/2027D1"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/fireworks__2027D1.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/fireworks-added-kimi-k3-2-flash-to-its-serverless-pricing.txt"
+   ],
+   "title": "Fireworks pricing history | PricingSaaS",
+   "first_seen_run": "2027-01-01T07",
+   "status": "done",
+   "attempts": 0,
+   "waits": 0,
+   "company": "fireworks-ai",
+   "decision": {
+    "kind": "new_feature",
+    "why": "Fireworks added the new Kimi K3.2 Flash model (and Muse Spark Open preview) to its rate tables without changing any existing model's price.",
+    "detail": "line",
+    "record": null,
+    "promo": null
+   },
+   "outcome": "dropped (new_feature)",
+   "decided_run": "2027-01-01T07"
   }
  ]
 }

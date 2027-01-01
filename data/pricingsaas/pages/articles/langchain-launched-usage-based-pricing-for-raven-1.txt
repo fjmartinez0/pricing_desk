@@ -1,0 +1,46 @@
+Skip to content
+Sign in
+⌘K
+Sign inGet started
+Back
+Pricing briefing
+L
+LangChain
+DISCOUNT ENDED
+LangChain launched usage-based pricing for raven-1
+By Rob Litterst, Co-founder, PricingSaaS
+Published Jan 1, 2027
+LangChain launched usage-based pricing for a new raven-1 product.
+See before and after
+Enlarge
+LangChain’s pricing page · Change detected Jan 1, 2027
+RAVEN-1·first seen Jan 1, 2027
+What changed
+On Jan 1, 2027, per LangChain's pricing page, LangChain added a new pay-as-you-go product called raven-1 to its Plus and Enterprise pricing tables — the first time raven-1 has appeared there. It is metered at 0.00075 LSU per request plus 0.0025 LSU per 1M input tokens for the first 200K input tokens in a request, dropping to 0.0005 LSU per 1M input tokens beyond that — an 80% discount — per LangChain's pricing page on Jan 1, 2027.
+The same update removed the Plus plan's “Free for new users until 12/31” banner, per LangChain's pricing page on Jan 1, 2027. Pulse has tracked that banner on LangChain's page since Dec 14, 2026, advertising Plus — normally $39/seat — free for new signups through the end of 2026, and it is gone as of Pulse's Jan 1, 2027 check.
+Why it matters
+For a product leader, this update pairs a new usage-metered product with an expiring discount, and reading them together matters more than either alone: LangChain is layering raven-1 onto its plans right as Plus's time-boxed discount expires, making Plus marginally more expensive to start on than it was a day earlier. Per LangChain's pricing page on Jan 1, 2027, raven-1's rate drops 80% past the first 200K input tokens on a request — the same volume-discount shape LangChain has used across its LangSmith metering since it overhauled billing around LSUs in July 2026. Teams already metering usage with LangChain should expect new line items like this to keep appearing inside existing plans rather than as separate upsells.
+Watch whether LangChain runs another time-boxed discount soon: its Plus free-trial banner was a first for the company — Pulse's tracked history shows no earlier mention of it — and pairing a new paid product with an expiring freebie is a common way to backfill lost trial signups with usage-based revenue instead.
+In context
+Pulse has tracked 20 real pricing changes from LangChain since Jan 3, 2025 — about one every 34 days — and this is its first move since opening Engine access to the free Developer plan on Dec 15, 2026, 17 days earlier. Usage-based and credit pricing is the single most common kind of change Pulse sees right now: 798 of the 6,130 pricing changes tracked in the last 180 days, across 423 companies, touched credits or usage billing, led by Pika and Lambdatest. The sharper read: raven-1 extends a pattern rather than starting one — Pulse counts 7 earlier LangChain moves in this same credits-and-usage-billing lens, from LangSmith Fleet's usage pricing in Mar 2026 through opening Engine access in Dec 2026 — so a new per-token product the same week a free-trial promo expires is a continuation of how LangChain monetizes, not a one-off.
+Common questions
+How would I size what raven-1 actually costs my team?
+Pull your own request and token volumes and apply LangChain's published raven-1 rate card directly from its pricing page — the cost is usage-based, not a flat per-seat number the way Plus and Enterprise are priced, so there's no fixed monthly total to quote without your own usage data.
+Is this a one-off or part of a pattern for LangChain?
+Part of a pattern, but with a twist: raven-1 itself is new — its name and rate structure don't appear anywhere in LangChain's pricing history before Jan 1, 2027, unlike earlier changes that renamed or re-metered existing products.
+Should we price our own new product this way — a flat per-call fee plus a declining per-token rate?
+It's a common shape in AI tooling; the design choice to copy is where you set your own free-to-full-price threshold and how steep a discount kicks in beyond it, not LangChain's specific cutoff or discount rate, which will depend on your own cost structure.
+Sources
+Pulse: LangChain pricing changes, Jan 1, 2027pricingsaas.com/companies/langchain/diffs/2027D1
+LangChain pricing pagelangchain.com/pricing-langsmith
+Keep exploring
+All changes from LangChainAll pricing news
+W
+Warp
+Warp disclosed Factories compute limits by plan
+M
+MindsDB
+MindsDB launched automatic model routing for Pro at no added fee
+W
+Wiz
+Wiz gated its pricing page behind a quote request

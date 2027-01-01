@@ -1,0 +1,84 @@
+{
+ "run": "2027-01-01T07",
+ "reports": [
+  {
+   "report_id": "wiz:2027-W01",
+   "week": "2027-W01",
+   "change_date": "2027-01-01",
+   "urls": [
+    "https://pricingsaas.com/companies/wiz/diffs/2027D1"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/wiz__2027D1.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/wiz-gated-its-pricing-page-behind-a-quote-request.txt"
+   ],
+   "title": "Wiz pricing history | PricingSaaS",
+   "registry_guess": "wiz",
+   "registry_name": "Wiz",
+   "existing_records": []
+  },
+  {
+   "report_id": "pinecone:2027-W01#2",
+   "week": "2027-W01",
+   "change_date": "2027-01-01",
+   "urls": [
+    "https://pricingsaas.com/companies/pinecone/diffs/2027D1"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/pinecone__2027D1.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/pinecone-ended-its-doubled-embedding-token-promo-for-starter-and-builder.txt"
+   ],
+   "title": "Pinecone pricing: free plan, from $20/mo | PricingSaaS",
+   "registry_guess": "pinecone",
+   "registry_name": "Pinecone",
+   "existing_records": [
+    {
+     "id": "pinecone-2027w01",
+     "week": "2027-W01",
+     "short": "Pinecone’s pricing page now says a hybrid search that merges two rankings counts twice for read units, even when Pinecone does the merge in one request, while filter plus rank counts once.",
+     "src": "PricingSaaS report"
+    }
+   ]
+  },
+  {
+   "report_id": "langchain:2027-W01",
+   "week": "2027-W01",
+   "change_date": "2027-01-01",
+   "urls": [
+    "https://pricingsaas.com/companies/langchain/diffs/2027D1"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/langchain__2027D1.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/langchain-launched-usage-based-pricing-for-raven-1.txt"
+   ],
+   "title": "LangChain pricing: free plan, from $39/seat/mo | PricingSaaS",
+   "registry_guess": "langchain",
+   "registry_name": "LangChain",
+   "existing_records": []
+  },
+  {
+   "report_id": "fireworks:2027-W01",
+   "week": "2027-W01",
+   "change_date": "2027-01-01",
+   "urls": [
+    "https://pricingsaas.com/companies/fireworks/diffs/2027D1"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/fireworks__2027D1.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/fireworks-added-kimi-k3-2-flash-to-its-serverless-pricing.txt"
+   ],
+   "title": "Fireworks pricing history | PricingSaaS",
+   "registry_guess": "fireworks-ai",
+   "registry_name": "Fireworks AI",
+   "existing_records": []
+  }
+ ]
+}
