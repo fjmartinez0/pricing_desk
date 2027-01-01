@@ -70380,7 +70380,7 @@
   {
    "id": "pinecone-2027w01",
    "week": "2027-W01",
-   "rank": 10,
+   "rank": 11,
    "co": "Pinecone",
    "company": "pinecone",
    "tier": 3,
@@ -70444,7 +70444,7 @@
   {
    "id": "predis-ai-2027w01",
    "week": "2027-W01",
-   "rank": 11,
+   "rank": 12,
    "co": "Predis.ai",
    "company": "predis-ai",
    "tier": 3,
@@ -70710,7 +70710,7 @@
   {
    "id": "landingi-2027w01",
    "week": "2027-W01",
-   "rank": 12,
+   "rank": 13,
    "co": "Landingi",
    "company": "landingi",
    "tier": 3,
@@ -70943,7 +70943,7 @@
   {
    "id": "bird-2027w01",
    "week": "2027-W01",
-   "rank": 13,
+   "rank": 14,
    "co": "Bird",
    "company": "bird",
    "tier": 3,
@@ -71027,7 +71027,7 @@
   {
    "id": "quriobot-2027w01",
    "week": "2027-W01",
-   "rank": 14,
+   "rank": 15,
    "co": "Quriobot",
    "company": "quriobot",
    "tier": 3,
@@ -71142,6 +71142,35 @@
    "appliesTo": "new",
    "caveat": "Likely A/B test: the page flipped back from 93% the day before and PricingSaaS reports an experiment flag and a split across page loads. Our existing record for 2026-W53 covers the 96% → 93% move.",
    "score": 96.0
+  },
+  {
+   "id": "aikido-security-2027w01",
+   "week": "2027-W01",
+   "rank": 10,
+   "co": "Aikido Security",
+   "company": "aikido-security",
+   "tier": 3,
+   "group": "up",
+   "delta": "DAST removed",
+   "short": "DAST is no longer listed among the Developer (free) plan features.",
+   "pattern": "Free plans as funnels",
+   "seg": "B2B",
+   "ai": false,
+   "planLevel": "free",
+   "reach": 2,
+   "magnitude": null,
+   "seen": "2026-12-28",
+   "seenLabel": "28 Dec–3 Jan",
+   "when": "31 Dec",
+   "src": "Pricing Desk capture",
+   "url": "https://www.aikido.dev/pricing",
+   "evidence": {
+    "before": "data/snapshots/aikido-security/2026-12-29T07.txt",
+    "after": "data/snapshots/aikido-security/2026-12-31T19.txt",
+    "diff": "aikido-security-2026-12-31T19"
+   },
+   "detail": "line",
+   "score": 25.0
   }
  ],
  "categories": [
@@ -92750,6 +92779,15 @@
    "text": "Special Price promo ended: DataCamp Premium and Teams annual plans go back from $14 to $28 per month",
    "src": "PricingSaaS report",
    "reported": true
+  },
+  {
+   "id": "plaud-ai-promo-2027w01",
+   "week": "2027-W01",
+   "company": "plaud-ai",
+   "co": "Plaud AI",
+   "kind": "ended",
+   "text": "Up to 54% off annual AI Membership badge removed",
+   "src": "Pricing Desk capture"
   }
  ],
  "news": [
