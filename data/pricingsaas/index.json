@@ -62526,7 +62526,8 @@
    "first_seen": "2026-12-31T07",
    "found_via": [],
    "articles": [
-    "https://pricingsaas.com/news/article/pika-added-new-models-to-its-credit-cost-table"
+    "https://pricingsaas.com/news/article/pika-added-new-models-to-its-credit-cost-table",
+    "https://pricingsaas.com/news/article/pika-ended-its-free-fish-audio-s3-pro-promo"
    ],
    "fetched_at": "2026-12-31T07:55:13-05:00",
    "file": "data/pricingsaas/pages/diffs/pika__2026D365.txt",
@@ -62686,6 +62687,91 @@
    "file": "data/pricingsaas/pages/diffs/fireworks__2027D1.txt",
    "title": "Fireworks pricing history | PricingSaaS",
    "report_id": "fireworks:2027-W01"
+  },
+  "https://pricingsaas.com/news/article/openart-removed-its-seedance-discount-from-pro-and-wonder": {
+   "type": "article",
+   "status": "fetched",
+   "first_seen": "2027-01-02T07",
+   "found_via": [
+    "news"
+   ],
+   "fetched_at": "2027-01-02T07:53:34-05:00",
+   "file": "data/pricingsaas/pages/articles/openart-removed-its-seedance-discount-from-pro-and-wonder.txt",
+   "title": "OpenArt removed its Seedance discount from Pro and Wonder",
+   "published": "2027-01-02T08:14:27.830395+00:00",
+   "diffs": [
+    "https://pricingsaas.com/companies/openart/diffs/2027D2"
+   ]
+  },
+  "https://pricingsaas.com/news/article/fal-raised-its-h3-max-video-model-prices": {
+   "type": "article",
+   "status": "fetched",
+   "first_seen": "2027-01-02T07",
+   "found_via": [
+    "news"
+   ],
+   "fetched_at": "2027-01-02T07:53:34-05:00",
+   "file": "data/pricingsaas/pages/articles/fal-raised-its-h3-max-video-model-prices.txt",
+   "title": "fal raised its H3 Max video model prices",
+   "published": "2027-01-02T07:18:26.597263+00:00",
+   "diffs": [
+    "https://pricingsaas.com/companies/fal/diffs/2027D2"
+   ]
+  },
+  "https://pricingsaas.com/news/article/pika-ended-its-free-fish-audio-s3-pro-promo": {
+   "type": "article",
+   "status": "fetched",
+   "first_seen": "2027-01-02T07",
+   "found_via": [
+    "news"
+   ],
+   "fetched_at": "2027-01-02T07:53:34-05:00",
+   "file": "data/pricingsaas/pages/articles/pika-ended-its-free-fish-audio-s3-pro-promo.txt",
+   "title": "Pika ended its free Fish Audio S3 Pro promo",
+   "published": "2027-01-02T06:40:59.782988+00:00",
+   "diffs": [
+    "https://pricingsaas.com/companies/pika/diffs/2027D2",
+    "https://pricingsaas.com/companies/pika/diffs/2026D365"
+   ]
+  },
+  "https://pricingsaas.com/companies/openart/diffs/2027D2": {
+   "type": "diff",
+   "status": "fetched",
+   "first_seen": "2027-01-02T07",
+   "found_via": [],
+   "articles": [
+    "https://pricingsaas.com/news/article/openart-removed-its-seedance-discount-from-pro-and-wonder"
+   ],
+   "fetched_at": "2027-01-02T07:53:34-05:00",
+   "file": "data/pricingsaas/pages/diffs/openart__2027D2.txt",
+   "title": "OpenArt pricing: free plan, from $13/seat/mo | PricingSaaS",
+   "report_id": "openart:2027-W01"
+  },
+  "https://pricingsaas.com/companies/fal/diffs/2027D2": {
+   "type": "diff",
+   "status": "fetched",
+   "first_seen": "2027-01-02T07",
+   "found_via": [],
+   "articles": [
+    "https://pricingsaas.com/news/article/fal-raised-its-h3-max-video-model-prices"
+   ],
+   "fetched_at": "2027-01-02T07:53:34-05:00",
+   "file": "data/pricingsaas/pages/diffs/fal__2027D2.txt",
+   "title": "fal pricing history | PricingSaaS",
+   "report_id": "fal:2027-W01#2"
+  },
+  "https://pricingsaas.com/companies/pika/diffs/2027D2": {
+   "type": "diff",
+   "status": "fetched",
+   "first_seen": "2027-01-02T07",
+   "found_via": [],
+   "articles": [
+    "https://pricingsaas.com/news/article/pika-ended-its-free-fish-audio-s3-pro-promo"
+   ],
+   "fetched_at": "2027-01-02T07:53:34-05:00",
+   "file": "data/pricingsaas/pages/diffs/pika__2027D2.txt",
+   "title": "Pika pricing history: free plan, from $8/mo | PricingSaaS",
+   "report_id": "pika:2027-W01#2"
   }
  }
 }

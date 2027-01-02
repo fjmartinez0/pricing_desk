@@ -1,0 +1,43 @@
+Skip to content
+Sign in
+⌘K
+Sign inGet started
+Back
+Pricing briefing
+f
+fal
+PRICE INCREASE
+fal raised its H3 Max video model prices
+By Rob Litterst, Co-founder, PricingSaaS
+Published Jan 2, 2027
+fal raised prices on its H3 Max video models by 60%.
+See before and after
+Enlarge
+fal’s pricing page · Change detected Jan 2, 2027
+What changed
+fal raised H3 Max (Reference/Image/Text to Video) pricing from $0.05 to $0.08 per second and H3 Max Turbo (Image/Text to Video) from $0.025 to $0.04 per second, a 60% increase on both tiers, per Pulse's detection of the change on Jan 2, 2027. The move follows a 37.5% cut Pulse tracked on Dec 31, 2026, when fal also dropped Meshy 6 Multi Image to 3D — so both tiers are now back at the per-second rates they held before that cut.
+Why it matters
+For teams building products on fal's video generation API, the headline 60% increase matters less than the pattern behind it: fal touched H3 Max and H3 Max Turbo pricing twice within two days — Pulse tracked a 37.5% cut on Dec 31, 2026, then a 60% increase back on Jan 2, 2027. Usage-based infrastructure pricing is often pitched as the stable alternative to seat pricing, but fal's cadence — Pulse tracked 11 separate pricing changes in the past year, about one every 15 days — shows per-second video rates can move just as fast as a seat price, and faster than most product teams reprice their own output. Any product that resells or passes through fal's video pricing should build in a buffer or a pass-through clause rather than hard-coding a current rate. Watch whether fal settles at these levels or adjusts H3 Max pricing again before its next billing cycle closes.
+In context
+Pulse has recorded 24 pricing-page comparisons for fal since it began tracking the company on Jul 27, 2026, including 11 real pricing changes with a typical gap of about 15 days between them. This move landed just two days after fal's Dec 31, 2026 cut, when Pulse tracked H3 Max and Turbo falling 37.5% [[fal/2026D365]]. Price increases aren't new for fal: Pulse tracked a 50% hike to Meshy 6 multi-image-to-3D pricing on Dec 25, 2026 [[fal/2026D359]] and an H100 GPU list-price increase on Aug 3, 2026 [[fal/2026W32]]. Pulse tracked 98 price increases among 6,131 pricing changes across 86 companies in the last 180 days, with Xways [[xways]], Hostman [[hostman]] and Together [[together]] seeing them most often. For fal's video models specifically, the net effect after both moves is a wash: two days at a lower rate, then back to the price that stood before Dec 31, 2026.
+Common questions
+How should we size this for our own usage on fal?
+Multiply the new per-second rate by your typical monthly render time on H3 Max or Turbo to estimate the added cost, then compare it against what you budgeted before Dec 31, 2026.
+Is this kind of swing normal for AI infrastructure pricing right now?
+Sharp, frequent moves aren't unique to fal — Pulse tracked Baseten raising its GLM-5.4 cache input price to $0.18 from $0.14 on Dec 5, 2026.
+Does fal explain why it cut and then raised these prices?
+No — fal hasn't published a rationale for either the Dec 31, 2026 cut or this increase; Pulse's tracking shows only the price changes themselves, not the reasoning behind them.
+Sources
+Pulse: fal pricing changes, Jan 2, 2027pricingsaas.com/companies/fal/diffs/2027D2
+fal pricing pagefal.ai/pricing
+Keep exploring
+All changes from falAll pricing news
+S
+Synthesia
+Synthesia cut its Pro plan price for a New Year offer
+B
+Bolt
+Bolt tested swapping Pro's AI image editing for model access
+I
+Intercom
+Intercom ran a pricing test on its early-stage startup discount

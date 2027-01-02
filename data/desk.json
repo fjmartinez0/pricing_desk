@@ -1,6 +1,6 @@
 {
  "current_week": "2026-W53",
- "today": "2027-01-01",
+ "today": "2027-01-02",
  "edition_date": "2026-12-29",
  "period": "21–27 Dec",
  "week_order": [
@@ -71287,6 +71287,35 @@
    },
    "detail": "line",
    "score": 25.0
+  },
+  {
+   "id": "checkly-2027w01",
+   "week": "2027-W01",
+   "rank": 19,
+   "co": "Checkly",
+   "company": "checkly",
+   "tier": 3,
+   "group": "up",
+   "delta": "50% off, fewer plans",
+   "short": "Checkly’s 50% nonprofit discount narrowed from all plans to the Starter and Team plans only.",
+   "pattern": "Limits tighten",
+   "seg": "B2B",
+   "ai": false,
+   "planLevel": "all",
+   "reach": 1,
+   "magnitude": null,
+   "seen": "2026-12-28",
+   "seenLabel": "28 Dec–3 Jan",
+   "when": "1 Jan",
+   "src": "Pricing Desk capture",
+   "url": "https://www.checklyhq.com/pricing/",
+   "evidence": {
+    "before": "data/snapshots/checkly/2026-12-30T07.txt",
+    "after": "data/snapshots/checkly/2027-01-02T07.txt",
+    "diff": "checkly-2027-01-02T07"
+   },
+   "detail": "line",
+   "score": 12.5
   }
  ],
  "categories": [
@@ -84289,6 +84318,16 @@
    "hq": null,
    "funding": null,
    "employees": null
+  },
+  "1password": {
+   "name": "1Password",
+   "tier": null,
+   "category": "Cybersecurity & Identity Management",
+   "aiNative": null,
+   "ownership": null,
+   "hq": null,
+   "funding": null,
+   "employees": null
   }
  },
  "promos": [
@@ -93022,6 +93061,53 @@
    "kind": "changed",
    "text": "Annual plan $9.99 per month per 1000 contacts, buy before January 8 to lock the price (was before January 1)",
    "src": "Pricing Desk capture"
+  },
+  {
+   "id": "1password-promo-2027w01",
+   "week": "2027-W01",
+   "company": "1password",
+   "co": "1Password",
+   "kind": "ended",
+   "text": "Extra 25% off the first 12 months ended: Individual was $2.99 (list $3.99), Families was $4.49 (list $5.99)",
+   "src": "Pricing Desk capture"
+  },
+  {
+   "id": "zapier-promo-2027w01",
+   "week": "2027-W01",
+   "company": "zapier",
+   "co": "Zapier",
+   "kind": "changed",
+   "text": "Zapier MCP tool calls free for a limited time (previously free through noon Eastern time on Jan. 5, 2027; then 1 task per successful call)",
+   "src": "Pricing Desk capture"
+  },
+  {
+   "id": "mercury-promo-2027w01",
+   "week": "2027-W01",
+   "company": "mercury",
+   "co": "Mercury",
+   "kind": "ended",
+   "text": "Mercury Payroll fees ($100/mo + $50 per person paid/mo) no longer waived; waiver ran until Dec 31, 2026",
+   "src": "Pricing Desk capture"
+  },
+  {
+   "id": "openart-promo-2027w01",
+   "week": "2027-W01",
+   "company": "openart",
+   "co": "OpenArt",
+   "kind": "ended",
+   "text": "30% off Seedance 2.6 and Seedance 2.6 Flash on Pro and Wonder ended",
+   "src": "PricingSaaS report",
+   "reported": true
+  },
+  {
+   "id": "pika-promo-2027w01",
+   "week": "2027-W01",
+   "company": "pika",
+   "co": "Pika",
+   "kind": "ended",
+   "text": "Free Fish Audio S3 Pro generations (4 free, until Dec 31) on Free, Starter and Creator plans ended",
+   "src": "PricingSaaS report",
+   "reported": true
   }
  ],
  "news": [

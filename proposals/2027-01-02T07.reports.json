@@ -1,0 +1,80 @@
+{
+ "type": "reports",
+ "run": "2027-01-02T07",
+ "items": [
+  {
+   "report_id": "pika:2027-W01#2",
+   "company": "pika",
+   "new_company": null,
+   "kind": "promo",
+   "why": "Pika removed its limited-time “Fish Audio S3 Pro — 4 free (until Dec 31)” offer from the Free, Starter and Creator plan cards, the FAQ and a footer note after the deadline passed.",
+   "detail": "line",
+   "record": null,
+   "promo": {
+    "kind": "ended",
+    "text": "Free Fish Audio S3 Pro generations (4 free, until Dec 31) on Free, Starter and Creator plans ended"
+   }
+  },
+  {
+   "report_id": "openart:2027-W01",
+   "company": "openart",
+   "new_company": null,
+   "kind": "promo",
+   "why": "OpenArt dropped the 30% OFF badges on Seedance 2.6 and Seedance 2.6 Flash from the Pro and Wonder “Exclusive model discounts” section; list prices did not change.",
+   "detail": "line",
+   "record": null,
+   "promo": {
+    "kind": "ended",
+    "text": "30% off Seedance 2.6 and Seedance 2.6 Flash on Pro and Wonder ended"
+   }
+  },
+  {
+   "report_id": "fal:2027-W01#2",
+   "company": "fal",
+   "new_company": null,
+   "kind": "price_increase",
+   "why": "fal raised H3 Max video models from $0.05 to $0.08 per second and H3 Max Turbo from $0.025 to $0.04 per second, reversing the Dec 31 cut; this is a different change from the existing Dec 31 cut record.",
+   "detail": "card",
+   "record": {
+    "group": "up",
+    "delta": "+60%",
+    "short": "fal raised H3 Max video models from $0.05 to $0.08 per second and H3 Max Turbo from $0.025 to $0.04 per second.",
+    "pattern": "Price increase",
+    "seg": "B2B",
+    "ai": true,
+    "planLevel": "add-on",
+    "reach": 2,
+    "plan": "Video Model APIs: H3 Max, H3 Max Turbo",
+    "deltaSub": "H3 Max video, per second",
+    "headline": "fal raised its H3 Max video model prices by 60%, taking both tiers back to the rates they had before the Dec 31 cut.",
+    "rows": [
+     [
+      "H3 Max (Reference/Image/Text to Video), per second",
+      "$0.05",
+      "$0.08"
+     ],
+     [
+      "H3 Max Turbo (Image/Text to Video), per second",
+      "$0.025",
+      "$0.04"
+     ]
+    ],
+    "who": "Anyone calling the H3 Max or H3 Max Turbo video endpoints on fal’s usage-based API.",
+    "stated": null,
+    "statedUrl": null,
+    "read": "The rates are back where they stood before the Dec 31 cut, so the cut lasted about two days. The cut may have been a short-lived mispricing or a test, but that is our guess. Teams that pass fal’s video costs through to customers should not hard-code these rates.",
+    "caveat": "Comes from a PricingSaaS article only; its own diff page lists no Jan 2 change and still shows the $0.05 rate. Treat as unconfirmed until our own capture sees it.",
+    "model": "Usage",
+    "modelBefore": "Usage",
+    "modelAfter": "Usage",
+    "appliesTo": "all",
+    "magnitude": {
+     "low": 60,
+     "high": 60,
+     "basis": "unit price"
+    }
+   },
+   "promo": null
+  }
+ ]
+}

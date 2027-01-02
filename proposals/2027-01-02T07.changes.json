@@ -1,0 +1,143 @@
+{
+ "type": "changes",
+ "run": "2027-01-02T07",
+ "items": [
+  {
+   "diff_id": "1password-2027-01-02T07",
+   "kind": "promo",
+   "why": "The 25% first-year discount on Individual ($2.99 vs $3.99) and Families ($4.49 vs $5.99) was removed and list prices are unchanged; recorded as an ended promo.",
+   "detail": "card",
+   "record": null,
+   "promo": {"kind": "ended", "text": "Extra 25% off the first 12 months ended: Individual was $2.99 (list $3.99), Families was $4.49 (list $5.99)"}
+  },
+  {
+   "diff_id": "fal-2027-01-02T07",
+   "kind": "duplicate",
+   "why": "H3 Max and H3 Max Turbo returned to $0.08 and $0.04 per second, the levels already recorded in fal-2026w52 (snapshots show $0.08 from 18 Dec to 29 Dec); the $0.05 seen on 1 Jan looks like a brief reversal, so there is no new change.",
+   "detail": "card",
+   "record": null,
+   "promo": null
+  },
+  {
+   "diff_id": "n8n-2027-01-02T07",
+   "kind": "noise",
+   "why": "Only the community GitHub counter changed (216,124 → 216,201); no pricing content changed.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "diff_id": "render-2027-01-02T07",
+   "kind": "noise",
+   "why": "Page layout was rebuilt: plan cards, compute tables and comparison table reordered and \"Included\"/\"Not included\" filler text dropped; all prices ($0, $25, $499, compute rates) and limits match before and after.",
+   "detail": "card",
+   "record": null,
+   "promo": null
+  },
+  {
+   "diff_id": "zapier-2027-01-02T07",
+   "kind": "promo",
+   "why": "The Zapier MCP free-tool-calls period, previously stated as ending noon Eastern on 5 Jan 2027, is now described only as free for a limited time.",
+   "detail": "card",
+   "record": null,
+   "promo": {"kind": "changed", "text": "Zapier MCP tool calls free for a limited time (previously free through noon Eastern time on Jan. 5, 2027; then 1 task per successful call)"}
+  },
+  {
+   "diff_id": "mercury-2027-01-02T07",
+   "kind": "promo",
+   "why": "The Mercury Payroll fee waiver (\"waived until Dec 31, 2026\") was removed, so $100/mo + $50 per person paid now applies; Treasury yield figure moves are variable rates, not pricing.",
+   "detail": "line",
+   "record": null,
+   "promo": {"kind": "ended", "text": "Mercury Payroll fees ($100/mo + $50 per person paid/mo) no longer waived; waiver ran until Dec 31, 2026"}
+  },
+  {
+   "diff_id": "kinsta-2027-01-02T07",
+   "kind": "noise",
+   "why": "Only the rotating customer testimonials changed; no prices or plan details.",
+   "detail": "card",
+   "record": null,
+   "promo": null
+  },
+  {
+   "diff_id": "webflow-2027-01-02T07",
+   "kind": "noise",
+   "why": "The \"Ask AI about us\" block was repeated several times (rendering duplication); no pricing content changed.",
+   "detail": "card",
+   "record": null,
+   "promo": null
+  },
+  {
+   "diff_id": "airwallex-2027-01-02T07",
+   "kind": "noise",
+   "why": "Only the floating Yield rates (3.76% → 3.78%, 3.91% → 3.93%, 4.03% → 4.05%) and the as-of date in the footnote changed; these are market returns, not fees or plan prices.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "diff_id": "agilehero-2027-01-02T07",
+   "kind": "new_feature",
+   "why": "\"AI grouping of notes\" was added to the description of the Guided retrospectives feature; no price, limit or plan placement changed.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "diff_id": "name-com-2027-01-02T07",
+   "kind": "noise",
+   "why": "All CA$ prices on the page fell by the same ~7.6% (e.g. CA$8.93 → CA$8.25, CA$26.79 → CA$24.76) while the SAVE percentages stayed identical, which indicates a currency-conversion rendering difference, not a repricing.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "diff_id": "ollama-2027-01-02T07",
+   "kind": "noise",
+   "why": "Only the GitHub star counter changed (192.1K → 192.2K).",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "diff_id": "checkly-2027-01-02T07",
+   "kind": "limit_change",
+   "why": "The nonprofit discount of 50% now applies only to the Starter and Team plans instead of all plans.",
+   "detail": "line",
+   "record": {
+    "group": "up",
+    "delta": "50% off, fewer plans",
+    "short": "Checkly’s 50% nonprofit discount narrowed from all plans to the Starter and Team plans only.",
+    "pattern": "Limits tighten",
+    "seg": "B2B",
+    "ai": false,
+    "planLevel": "all",
+    "reach": 1
+   },
+   "promo": null
+  },
+  {
+   "diff_id": "browserling-2027-01-02T07",
+   "kind": "wording",
+   "why": "The FAQ section was rewritten and reorganised (plans, billing, refunds, security); the free sandbox allowance (10 sessions per month, 3 per day, 3 minutes) and plan descriptions carry the same numbers and no plan table or price changed.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "diff_id": "apyhub-2027-01-02T07",
+   "kind": "duplicate",
+   "why": "The plan cards became a comparison table, but Team at $86/mo, Scale at $270/mo and Enterprise are already recorded in desk.json for ApyHub, and the Starter daily call cap appears in snapshots from 23 Dec; existing Starter, Pro and Pro+ numbers are unchanged.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  },
+  {
+   "diff_id": "seahawk-media-2027-01-02T07",
+   "kind": "wording",
+   "why": "Seahawk VIP was renamed WP Services and the order links now read See ... on WP Services; WP Care prices ($29, $99, $179, $299) are unchanged.",
+   "detail": "line",
+   "record": null,
+   "promo": null
+  }
+ ]
+}

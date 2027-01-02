@@ -145637,6 +145637,140 @@
    },
    "outcome": "dropped (new_feature)",
    "decided_run": "2027-01-01T07"
+  },
+  {
+   "report_id": "openart:2027-W01",
+   "ps_slug": "openart",
+   "week": "2027-W01",
+   "change_date": "2027-01-02",
+   "urls": [
+    "https://pricingsaas.com/companies/openart/diffs/2027D2"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/openart__2027D2.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/openart-removed-its-seedance-discount-from-pro-and-wonder.txt"
+   ],
+   "title": "OpenArt pricing: free plan, from $13/seat/mo | PricingSaaS",
+   "first_seen_run": "2027-01-02T07",
+   "status": "done",
+   "attempts": 0,
+   "waits": 0,
+   "company": "openart",
+   "decision": {
+    "kind": "promo",
+    "why": "OpenArt dropped the 30% OFF badges on Seedance 2.6 and Seedance 2.6 Flash from the Pro and Wonder “Exclusive model discounts” section; list prices did not change.",
+    "detail": "line",
+    "record": null,
+    "promo": {
+     "kind": "ended",
+     "text": "30% off Seedance 2.6 and Seedance 2.6 Flash on Pro and Wonder ended"
+    }
+   },
+   "outcome": "promo openart-promo-2027w01",
+   "decided_run": "2027-01-02T07"
+  },
+  {
+   "report_id": "fal:2027-W01#2",
+   "ps_slug": "fal",
+   "week": "2027-W01",
+   "change_date": "2027-01-02",
+   "urls": [
+    "https://pricingsaas.com/companies/fal/diffs/2027D2"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/fal__2027D2.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/fal-raised-its-h3-max-video-model-prices.txt"
+   ],
+   "title": "fal pricing history | PricingSaaS",
+   "first_seen_run": "2027-01-02T07",
+   "status": "done",
+   "attempts": 0,
+   "waits": 0,
+   "company": "fal",
+   "decision": {
+    "kind": "price_increase",
+    "why": "fal raised H3 Max video models from $0.05 to $0.08 per second and H3 Max Turbo from $0.025 to $0.04 per second, reversing the Dec 31 cut; this is a different change from the existing Dec 31 cut record.",
+    "detail": "card",
+    "record": {
+     "group": "up",
+     "delta": "+60%",
+     "short": "fal raised H3 Max video models from $0.05 to $0.08 per second and H3 Max Turbo from $0.025 to $0.04 per second.",
+     "pattern": "Price increase",
+     "seg": "B2B",
+     "ai": true,
+     "planLevel": "add-on",
+     "reach": 2,
+     "plan": "Video Model APIs: H3 Max, H3 Max Turbo",
+     "deltaSub": "H3 Max video, per second",
+     "headline": "fal raised its H3 Max video model prices by 60%, taking both tiers back to the rates they had before the Dec 31 cut.",
+     "rows": [
+      [
+       "H3 Max (Reference/Image/Text to Video), per second",
+       "$0.05",
+       "$0.08"
+      ],
+      [
+       "H3 Max Turbo (Image/Text to Video), per second",
+       "$0.025",
+       "$0.04"
+      ]
+     ],
+     "who": "Anyone calling the H3 Max or H3 Max Turbo video endpoints on fal’s usage-based API.",
+     "stated": null,
+     "statedUrl": null,
+     "read": "The rates are back where they stood before the Dec 31 cut, so the cut lasted about two days. The cut may have been a short-lived mispricing or a test, but that is our guess. Teams that pass fal’s video costs through to customers should not hard-code these rates.",
+     "caveat": "Comes from a PricingSaaS article only; its own diff page lists no Jan 2 change and still shows the $0.05 rate. Treat as unconfirmed until our own capture sees it.",
+     "model": "Usage",
+     "modelBefore": "Usage",
+     "modelAfter": "Usage",
+     "appliesTo": "all",
+     "magnitude": {
+      "low": 60,
+      "high": 60,
+      "basis": "unit price"
+     }
+    },
+    "promo": null
+   },
+   "outcome": "corroborates fal-2027w01",
+   "decided_run": "2027-01-02T07"
+  },
+  {
+   "report_id": "pika:2027-W01#2",
+   "ps_slug": "pika",
+   "week": "2027-W01",
+   "change_date": "2027-01-02",
+   "urls": [
+    "https://pricingsaas.com/companies/pika/diffs/2027D2"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/pika__2027D2.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/pika-ended-its-free-fish-audio-s3-pro-promo.txt"
+   ],
+   "title": "Pika pricing history: free plan, from $8/mo | PricingSaaS",
+   "first_seen_run": "2027-01-02T07",
+   "status": "done",
+   "attempts": 0,
+   "waits": 0,
+   "company": "pika",
+   "decision": {
+    "kind": "promo",
+    "why": "Pika removed its limited-time “Fish Audio S3 Pro — 4 free (until Dec 31)” offer from the Free, Starter and Creator plan cards, the FAQ and a footer note after the deadline passed.",
+    "detail": "line",
+    "record": null,
+    "promo": {
+     "kind": "ended",
+     "text": "Free Fish Audio S3 Pro generations (4 free, until Dec 31) on Free, Starter and Creator plans ended"
+    }
+   },
+   "outcome": "promo pika-promo-2027w01",
+   "decided_run": "2027-01-02T07"
   }
  ]
 }

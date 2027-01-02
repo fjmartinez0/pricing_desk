@@ -1,0 +1,78 @@
+{
+ "run": "2027-01-02T07",
+ "reports": [
+  {
+   "report_id": "pika:2027-W01#2",
+   "week": "2027-W01",
+   "change_date": "2027-01-02",
+   "urls": [
+    "https://pricingsaas.com/companies/pika/diffs/2027D2"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/pika__2027D2.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/pika-ended-its-free-fish-audio-s3-pro-promo.txt"
+   ],
+   "title": "Pika pricing history: free plan, from $8/mo | PricingSaaS",
+   "registry_guess": "pika",
+   "registry_name": "Pika",
+   "existing_records": []
+  },
+  {
+   "report_id": "openart:2027-W01",
+   "week": "2027-W01",
+   "change_date": "2027-01-02",
+   "urls": [
+    "https://pricingsaas.com/companies/openart/diffs/2027D2"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/openart__2027D2.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/openart-removed-its-seedance-discount-from-pro-and-wonder.txt"
+   ],
+   "title": "OpenArt pricing: free plan, from $13/seat/mo | PricingSaaS",
+   "registry_guess": "openart",
+   "registry_name": "OpenArt",
+   "existing_records": []
+  },
+  {
+   "report_id": "fal:2027-W01#2",
+   "week": "2027-W01",
+   "change_date": "2027-01-02",
+   "urls": [
+    "https://pricingsaas.com/companies/fal/diffs/2027D2"
+   ],
+   "files": [
+    "data/pricingsaas/pages/diffs/fal__2027D2.txt"
+   ],
+   "article_files": [
+    "data/pricingsaas/pages/articles/fal-raised-its-h3-max-video-model-prices.txt"
+   ],
+   "title": "fal pricing history | PricingSaaS",
+   "registry_guess": "fal",
+   "registry_name": "fal",
+   "existing_records": [
+    {
+     "id": "fal-2026w53",
+     "week": "2026-W53",
+     "short": "Seedance V1 Pro Fast Image To Video moves from $0.049 / second to $1.00 / m token.",
+     "src": "Pricing Desk capture"
+    },
+    {
+     "id": "fal-2026w53-2",
+     "week": "2026-W53",
+     "short": "fal raised Meshy 6 Multi Image To 3D from $0.40 to $0.60 per generation.",
+     "src": "Pricing Desk capture"
+    },
+    {
+     "id": "fal-2027w01",
+     "week": "2027-W01",
+     "short": "H3 Max video models drop from $0.08 to $0.05 per second; H3 Max Turbo from $0.04 to $0.025.",
+     "src": "Pricing Desk capture"
+    }
+   ]
+  }
+ ]
+}
